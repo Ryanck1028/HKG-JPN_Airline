@@ -1,6 +1,5 @@
 from datetime import datetime, timedelta, timezone
 import json
-import os
 from pathlib import Path
 import random
 import re
@@ -11,71 +10,89 @@ from playwright.sync_api import sync_playwright
 # ==============================================================================
 # 1. 路徑與專案參數設定區 (Paths & Configuration)
 # ==============================================================================
-# 永遠精準指向最外層專案根目錄 (HKG-JPN_Airline)
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 LAKE_DIR = PROJECT_ROOT / "data" / "lake"
 
-ORIGIN = "HKG"  # 出發地：香港國際機場
-DESTINATIONS = [
-    "NRT",  # 東京成田 (Narita)
-    "HND",  # 東京羽田 (Haneda)
-    "KIX",  # 大阪關西 (Kansai)
-    "CTS",  # 札幌新千歲 (New Chitose)
-    "FUK",  # 福岡 (Fukuoka)
-]
-# 前兩週每天抓（觀察臨近起飛跳價）+ 15~45天每3天抓 + 45~90天每5天抓
+ORIGIN = "HKG"
+DESTINATIONS = ["NRT", "HND", "KIX", "CTS", "FUK"]
 LEAD_DAYS = sorted(
-      list(range(3, 15)) + list(range(15, 45, 3)) + list(range(45, 91, 5))
-  )
-TRIP_DURATIONS = [4,6]# 日本停留天數 (5日4夜、7日6夜)
-CURRENCY = "HKD"  # 強制向 Google Flights 請求港幣報價
+    list(range(3, 15)) + list(range(15, 45, 3)) + list(range(45, 91, 5))
+)
+TRIP_DURATIONS =  [4,6]# 4 = 5日4夜, 6 = 7日6夜
+CURRENCY = "HKD"
+MAX_RETRIES = 5  # 總嘗試次數設為 5 次（首次查詢 + 最多 4 次重試）
 
-# 鎖定香港時區 (UTC+8)
 HKT = timezone(timedelta(hours=8))
 now_hkt = datetime.now(HKT)
 scrape_date = now_hkt.strftime("%Y-%m-%d")
 
-# 分段組合基礎網址，確保路徑完整不被截斷
 BASE_FLIGHTS_URL = "https://google.com" + "/travel/flights"
 
 
 # ==============================================================================
-# 2. Playwright 頁面解析器（完整抓取綠色最佳航班 + 一般航班）
+# 2. 強化版 Playwright 頁面解析器（5次漸進重試 + 自動重刷 + 防 Cookie 遮擋）
 # ==============================================================================
-def scrape_google_flights_page(page, url: str, max_retries: int = 2):
+def handle_consent_banner(page):
+  """自動處理 Google 隱私權／Cookie 同意視窗，避免遮擋航班列表"""
+  try:
+    for btn_text in ["Accept all", "Reject all", "全部接受", "全部拒絕"]:
+      btn = page.get_by_role("button", name=btn_text).first
+      if btn.is_visible(timeout=1000):
+        btn.click()
+        time.sleep(1.5)
+        break
+  except Exception:
+    pass
+
+
+def scrape_google_flights_page(page, url: str, max_retries: int = MAX_RETRIES):
   """
-    使用 Playwright 無頭瀏覽器開啟 Google Flights 搜尋頁面，完整解析所有航班卡片。
-    優點：
-    1) 同時抓得到網頁最上方「最佳航班（綠色金額）」與下方「其他航班（黑色金額）」。
-    2) 內建頁面捲動與重試機制，確保回程列表完整渲染不漏抓。
+    強化版抓取器：
+    - 最多嘗試 5 次，每次重試都會漸進拉長冷卻時間 (5s -> 8s -> 12s -> 16s) 並執行重新載入。
+    - 同時支援 li.pIav2d 與通用 role='listitem' 選擇器，確保抓齊綠色最低價與一般航班。
     """
   for attempt in range(1, max_retries + 1):
     try:
-      page.goto(url, wait_until="domcontentloaded", timeout=45000)
+      if attempt == 1:
+        page.goto(url, wait_until="domcontentloaded", timeout=45000)
+      else:
+        # 重試時先重新導向並強制重新整理頁面，清除卡住的前端狀態
+        page.goto(url, wait_until="domcontentloaded", timeout=45000)
+        page.reload(wait_until="domcontentloaded", timeout=45000)
 
-      # 等待航班列表卡片 (li.pIav2d) 載入
-      page.wait_for_selector("li.pIav2d", timeout=15000)
+      handle_consent_banner(page)
 
-      # 模擬向下捲動並稍作等待，確保動態價格與下方列表完全渲染
+      # 漸進增加頁面渲染等待時間（首次等 3.5 秒，重試時逐次加長）
+      render_wait = 3.0 + (attempt * 1.0)
+      time.sleep(render_wait)
+
+      # 分兩段向下捲動，確保懶載入 (Lazy-load) 的航班卡片全部渲染出來
       page.mouse.wheel(0, 800)
-      time.sleep(2.0)
+      time.sleep(1.0)
+      page.mouse.wheel(0, 1200)
+      time.sleep(1.0)
+
+      # 優先抓取 li.pIav2d，若無則退回抓取包含 HK$ 的列表項目
+      cards = page.locator("li.pIav2d").all()
+      if not cards:
+        cards = [
+            c
+            for c in page.locator("div[role='listitem'], li").all()
+            if "HK$" in c.inner_text()
+        ]
 
       flights_data = []
-      cards = page.locator("li.pIav2d").all()
-
       for card in cards:
         text = card.inner_text()
         lines = [line.strip() for line in text.split("\n") if line.strip()]
         if not lines:
           continue
 
-        # 提取價格 (格式如 "HK$2,450"，涵蓋綠色最低價與一般價格)
         price_match = re.search(r"HK\$\s?([\d,]+)", text)
         if not price_match:
           continue
         price_val = float(price_match.group(1).replace(",", ""))
 
-        # 提取總旅程耗時並換算為分鐘 (格式如 "4 hr 10 min" 或 "6 hr")
         dur_match = re.search(r"(\d+)\s?hr(?:\s?(\d+)\s?min)?", text)
         if dur_match:
           hrs = int(dur_match.group(1))
@@ -84,7 +101,6 @@ def scrape_google_flights_page(page, url: str, max_retries: int = 2):
         else:
           duration_mins = 0
 
-        # 提取轉機次數 ("Nonstop" -> 0, "1 stop" -> 1)
         if "Nonstop" in text:
           stops = 0
         else:
@@ -95,42 +111,56 @@ def scrape_google_flights_page(page, url: str, max_retries: int = 2):
             "price": price_val,
             "duration_mins": duration_mins,
             "stops": stops,
-            "raw_card_lines": lines,  # 完整保留卡片文字行，供 Warehouse 精準解析時間與航空公司
+            "raw_card_lines": lines,
         })
 
-      return flights_data
+      # 若成功抓到有效航班資料，立刻回傳
+      if len(flights_data) > 0:
+        return flights_data
+
+      # 若抓到 0 筆且尚未達重試上限，執行漸進式冷卻等待後重試
+      if attempt < max_retries:
+        cooldown = 3 + (attempt * 3)  # 第1次等6秒, 第2次等9秒, 第3次等12秒, 第4次等15秒
+        print(
+            f"    [空結果重試 {attempt}/{max_retries - 1}] 頁面未顯示航班，冷卻"
+            f" {cooldown} 秒後重新載入..."
+        )
+        time.sleep(cooldown)
 
     except Exception as e:
       if attempt < max_retries:
-        print(f"    [頁面重試 {attempt}/{max_retries-1}] 載入超時或未渲染，3秒後重試...")
-        time.sleep(3)
-      else:
-        return []
+        cooldown = 3 + (attempt * 3)
+        print(
+            f"    [異常重試 {attempt}/{max_retries - 1}] {e}，冷卻 {cooldown}"
+            " 秒後重新載入..."
+        )
+        time.sleep(cooldown)
+
+  return []
 
 
 # ==============================================================================
-# 3. 核心擷取流程 (去程來回總價 + 單程回程班表 + 快取去重)
+# 3. 核心擷取流程
 # ==============================================================================
 lake_records = []
 total_flights_found = 0
-
-# 回程查詢快取：key = (目的地機場, 回程日期), value = 該日返港單程航班列表
-# 目的：避免不同去程組合碰到同一天回程時重複發送請求，大幅提升執行速度
 inbound_cache = {}
 
 print(
-    f"=== [Step 1] 啟動 Playwright 擷取【去程來回總價＋單程回程班表】({scrape_date}"
-    " HKT) ==="
+    f"=== [Step 1] 啟動高耐受版 Playwright 擷取 (最多 {MAX_RETRIES} 次嘗試) ==="
 )
 
 with sync_playwright() as p:
-  browser = p.chromium.launch(headless=True)
+  browser = p.chromium.launch(
+      headless=True, args=["--disable-blink-features=AutomationControlled"]
+  )
   context = browser.new_context(
       locale="en-US",
       timezone_id="Asia/Hong_Kong",
+      viewport={"width": 1280, "height": 900},
       user_agent=(
           "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
-          " (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          " (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"
       ),
   )
   page = context.new_page()
@@ -146,9 +176,7 @@ with sync_playwright() as p:
         route_label = f"{ORIGIN}<->{dest} ({dep_date_str} ~ {ret_date_str})"
 
         try:
-          # ------------------------------------------------------------------
-          # 步驟 3A：去程搜尋 (Round-trip 模式) -> 取得「來回總價」與「去程時間明細」
-          # ------------------------------------------------------------------
+          # 1. 去程來回查詢
           out_params = urlencode({
               "q": (
                   f"Flights to {dest} from {ORIGIN} on {dep_date_str} through"
@@ -160,11 +188,9 @@ with sync_playwright() as p:
           out_url = f"{BASE_FLIGHTS_URL}?{out_params}"
           out_flights = scrape_google_flights_page(page, out_url)
 
-          time.sleep(random.uniform(1.0, 1.8))
+          time.sleep(random.uniform(1.5, 2.5))
 
-          # ------------------------------------------------------------------
-          # 步驟 3B：單程回程搜尋 (One-way 模式) -> 取得「回程班表起降與轉機明細」
-          # ------------------------------------------------------------------
+          # 2. 單程回程查詢（僅快取 > 0 筆的有效結果）
           cache_key = (dest, ret_date_str)
           if cache_key in inbound_cache:
             in_flights = inbound_cache[cache_key]
@@ -177,13 +203,13 @@ with sync_playwright() as p:
             })
             in_url = f"{BASE_FLIGHTS_URL}?{in_params}"
             in_flights = scrape_google_flights_page(page, in_url)
-            inbound_cache[cache_key] = in_flights
+            if len(in_flights) > 0:
+              inbound_cache[cache_key] = in_flights
             cache_tag = "(新抓取)"
-            time.sleep(random.uniform(1.0, 1.8))
+            time.sleep(random.uniform(1.5, 2.5))
 
           total_flights_found += len(out_flights) + len(in_flights)
 
-          # 寫入 Data Lake 結構
           lake_records.append({
               "meta": {
                   "scrape_date": scrape_date,
@@ -210,12 +236,12 @@ with sync_playwright() as p:
 
         except Exception as e:
           print(f"[警告] {route_label} 擷取失敗: {e}")
-          time.sleep(2)
+          time.sleep(4)
 
   browser.close()
 
 # ==============================================================================
-# 4. 防呆寫入 Data Lake (Idempotent Snapshot Storage)
+# 4. 防呆寫入 Data Lake
 # ==============================================================================
 LAKE_DIR.mkdir(parents=True, exist_ok=True)
 lake_path = LAKE_DIR / f"{scrape_date}_roundtrip.json"
