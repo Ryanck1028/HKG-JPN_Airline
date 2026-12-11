@@ -420,25 +420,27 @@ if total_flights_found > 0:
       f"\n[Data Lake] 寫入成功！共 {total_flights_found} 筆航班快照已儲存至"
       f" {lake_path}"
   )
-  # 缺失清單一併寫入，方便之後對數（workflow 會一併 commit data/）
-  missing_path = LAKE_DIR / f"{scrape_date}_missing.json"
-  with open(missing_path, "w", encoding="utf-8") as f:
-    json.dump(
-        {
-            "scrape_date": scrape_date,
-            "total_combos": len(lake_records_list),
-            "missing_outbound_count": len(missing_out),
-            "missing_outbound_ratio": round(missing_ratio, 4),
-            "missing_inbound_count": len(missing_in),
-            "missing_outbound": missing_out,
-            "missing_inbound": missing_in,
-        },
-        f,
-        ensure_ascii=False,
-        indent=2,
-    )
-  print(f"[Data Lake] 缺失清單已儲存至 {missing_path}")
 else:
   print(
       "\n[Data Lake] 警告：本次擷取結果為 0 筆，為保護歷史數據，不覆蓋既有檔案。"
   )
+
+# 缺失清單無論如何都寫入，方便之後對數（workflow 會一併 commit data/）。
+# 0 隻結果嗰日更加要留底，唔可以因為 total_flights_found == 0 就冇咗份清單。
+missing_path = LAKE_DIR / f"{scrape_date}_missing.json"
+with open(missing_path, "w", encoding="utf-8") as f:
+  json.dump(
+      {
+          "scrape_date": scrape_date,
+          "total_combos": len(lake_records_list),
+          "missing_outbound_count": len(missing_out),
+          "missing_outbound_ratio": round(missing_ratio, 4),
+          "missing_inbound_count": len(missing_in),
+          "missing_outbound": missing_out,
+          "missing_inbound": missing_in,
+      },
+      f,
+      ensure_ascii=False,
+      indent=2,
+  )
+print(f"[Data Lake] 缺失清單已儲存至 {missing_path}")
