@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write # 開啟寫入權限，讓機器人能將 Data Lake 與 Data Warehouse 推回 Repo
+  actions: read # Guard 需要讀返今次 run 嘅 created_at，判斷係邊一日嘅 run
 
 jobs:
   run-elt-pipeline:
@@ -18,24 +19,65 @@ jobs:
       - name: 1. 下載儲存庫程式碼
         uses: actions/checkout@v4
 
+      # Guard：如果今次 run 所屬嗰日嘅 data 已經喺 main，就 skip 成個 pipeline，
+      # 唔好重複 scrape 同覆蓋。例如朝早 scheduled run 排隊排到夜晚，
+      # 但下晝已經手動 run 完嗰日嘅 data，scheduled run 之後開始嗰陣就會喺度 skip。
+      # 「所屬嗰日」用 run 嘅 created_at 換算做香港日期計，唔係用開始跑嗰日：
+      # scheduled run 12-17 朝早建立、12-18 凌晨先開始，查嘅仍然係 12-17 嘅檔案。
+      # 檔案要查最新 main，唔可以查 checkout 嗰個 commit，因為排隊期間
+      # 手動 run 可能已經 commit 咗新 data 去 main，舊 commit 係睇唔到嘅。
+      - name: 1b. Guard：嗰日 data 已有就 skip
+        id: guard
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          created_at="$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}" --jq '.created_at' || true)"
+          if [ -n "$created_at" ]; then
+            target_date="$(TZ=Asia/Hong_Kong date -d "$created_at" +%F)"
+          else
+            target_date="$(TZ=Asia/Hong_Kong date +%F)"
+            echo "::warning::讀唔到 run created_at，改用今日香港日期 $target_date 做 guard 檢查"
+          fi
+          echo "今次 run 所屬日期（HKT）：$target_date"
+          echo "target_date=$target_date" >> "$GITHUB_OUTPUT"
+          if ! git fetch --depth=1 origin main; then
+            echo "::warning::fetch 最新 main 失敗，guard 查唔到，照常跑 pipeline"
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if git cat-file -e "FETCH_HEAD:data/lake/${target_date}_roundtrip.json" 2>/dev/null \
+             && git cat-file -e "FETCH_HEAD:data/lake/${target_date}_missing.json" 2>/dev/null; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "$target_date 嘅 data 已經喺 main，skip 今次 pipeline，唔重複 scrape。"
+            echo "### Guard skip：$target_date 嘅 data 已喺 main，今次 run 唔重複 scrape。" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            echo "$target_date 嘅 data 未齊喺 main，照常跑 pipeline。"
+          fi
+
       - name: 2. 設定 Python 3.11 環境
+        if: steps.guard.outputs.skip != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
       - name: 3. 安裝 Python 套件與 Playwright Chromium 瀏覽器
+        if: steps.guard.outputs.skip != 'true'
         run: |
           pip install --upgrade pip
           pip install -r requirements.txt
           playwright install chromium --with-deps
 
       - name: 4. Extract & Load to Data Lake (擷取去回程原始快照)
+        if: steps.guard.outputs.skip != 'true'
         run: python src/1_extract_to_lake.py
 
       - name: 5. Transform & Load to Data Warehouse (配對最佳航班並重建資料庫)
+        if: steps.guard.outputs.skip != 'true'
         run: python src/2_lake_to_warehouse.py
 
       - name: 6. 自動提交並推送更新後的數據檔案
+        if: steps.guard.outputs.skip != 'true'
         run: |
           git config --local user.email "github-actions[bot]@://github.com"
           git config --local user.name "github-actions[bot]"
