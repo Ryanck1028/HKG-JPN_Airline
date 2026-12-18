@@ -1,7 +1,9 @@
 from datetime import datetime, timedelta, timezone
 import json
 from pathlib import Path
+import os
 import random
+import subprocess
 import re
 import time
 from urllib.parse import urlencode
@@ -32,6 +34,55 @@ INTER_QUERY_SLEEP = (3.0, 5.0)
 SWEEP_WAITS = [600, 900]
 # 缺失比例目標：去程完全冇數據的組合 / 320
 MISSING_TARGET = 0.05
+# Incremental checkpoint (2026-12-18: runs #34/#35/#36 hit GitHub's 6-hour
+# job limit in Extract and lost the whole day because results were only
+# written at the very end). Persist partial results to disk periodically so
+# the workflow's always() Transform/commit steps can land whatever completed
+# before a timeout. Checkpoint every N combos or X seconds, whichever first.
+CHECKPOINT_EVERY_COMBOS = 20
+CHECKPOINT_EVERY_SECS = 600
+# Self time-budget: stop scraping gracefully well before GitHub's 360-min
+# job cap so Transform/commit steps still run with partial data, instead
+# of the whole job being cancelled. Default 320 min from script start.
+MAX_RUNTIME_SECS = int(os.environ.get("EXTRACT_MAX_RUNTIME_SECS", 320 * 60))
+START_MONOTONIC = time.monotonic()
+
+
+def _budget_exceeded():
+  return time.monotonic() - START_MONOTONIC >= MAX_RUNTIME_SECS
+
+
+def _checkpoint_git_commit():
+  """In GitHub Actions, commit+push checkpointed lake files immediately.
+
+  This is the literal incremental commit: even if the job is later
+  cancelled at the 360-min cap, already-pushed partial data survives.
+  No-op outside Actions. Failures are logged, never fatal.
+  """
+  if os.environ.get("GITHUB_ACTIONS") != "true":
+    return
+  branch = os.environ.get("GITHUB_REF_NAME", "main")
+  try:
+    subprocess.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"], check=False)
+    subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=False)
+    subprocess.run(["git", "add", "data/lake/"], check=False)
+    diff = subprocess.run(["git", "diff", "--staged", "--quiet"])
+    if diff.returncode == 0:
+      return
+    subprocess.run(
+        ["git", "commit", "-m", f"data: checkpoint partial lake ({scrape_date})"],
+        check=False,
+    )
+    push = subprocess.run(
+        ["git", "push", "origin", f"HEAD:{branch}"],
+        capture_output=True, text=True,
+    )
+    if push.returncode != 0:
+      print(f"[checkpoint] git push 失敗（唔致命，完場 commit 會再試）: {push.stderr.strip()[:300]}")
+    else:
+      print("[checkpoint] 部分數據已 commit + push。")
+  except Exception as e:
+    print(f"[checkpoint] git commit 例外（唔致命）: {e}")
 
 HKT = timezone(timedelta(hours=8))
 now_hkt = datetime.now(HKT)
@@ -288,6 +339,127 @@ def merge_records(old, new):
   return merged
 
 
+
+def _atomic_write_json(path, payload):
+  """Write JSON via a temp file + rename so a kill mid-write cannot
+  leave a truncated lake/manifest file behind."""
+  tmp_path = path.with_suffix(path.suffix + ".tmp")
+  with open(tmp_path, "w", encoding="utf-8") as f:
+    json.dump(payload, f, ensure_ascii=False, indent=2)
+  tmp_path.replace(path)
+
+
+def _existing_nonempty_outbound_count(lake_path):
+  """Non-empty outbound combos in an existing same-day lake file (0 if none)."""
+  try:
+    with open(lake_path, encoding="utf-8") as f:
+      existing = json.load(f)
+    return sum(1 for r in existing if r.get("outbound_raw"))
+  except Exception:
+    return 0
+
+
+def persist_results(lake_records, all_work_items, complete):
+  """Write lake + missing manifest for whatever has completed so far.
+
+  - Lake file holds attempted records only.
+  - Manifest total_combos is always the full day (320); combos not yet
+    attempted count as missing (outbound and inbound), so a partial day
+    is reported honestly instead of looking complete.
+  - "complete" is False for checkpoints, True only after the final sweep.
+    The workflow guard only skips a rerun when the manifest is complete
+    (or a legacy manifest without the field), so a partial day can still
+    be re-run to completion.
+  - Overwrite protection: never replace an existing same-day lake file
+    that has MORE non-empty outbound combos than this write (e.g. a
+    partial rerun must not clobber a good complete day), and never write
+    a zero-flight lake file.
+  Returns True if files were written.
+  """
+  LAKE_DIR.mkdir(parents=True, exist_ok=True)
+  lake_path = LAKE_DIR / f"{scrape_date}_roundtrip.json"
+  # Partial manifests use a different filename so the PR #2 guard (which
+  # skips when _roundtrip + _missing both exist) does not block a same-day
+  # rerun from completing a partial day. Only a complete run writes
+  # _missing.json.
+  missing_path = LAKE_DIR / (
+      f"{scrape_date}_missing.json" if complete
+      else f"{scrape_date}_missing_partial.json"
+  )
+
+  records_list = sorted(
+      lake_records.values(),
+      key=lambda r: (
+          r["meta"]["destination"],
+          r["meta"]["departure_date"],
+          r["meta"]["return_date"],
+      ),
+  )
+  attempted_keys = set(lake_records.keys())
+  total_combos = len(all_work_items)
+
+  def _missing_entry(dest, dep, ret, days, duration):
+    return {
+        "destination": dest,
+        "departure_date": dep,
+        "return_date": ret,
+        "days_left": days,
+        "trip_duration_days": duration,
+    }
+
+  missing_out, missing_in = [], []
+  for dest, days, duration in all_work_items:
+    dep = (now_hkt + timedelta(days=days)).strftime("%Y-%m-%d")
+    ret = (now_hkt + timedelta(days=days + duration)).strftime("%Y-%m-%d")
+    rec = lake_records.get((dest, dep, ret))
+    if rec is None or not rec.get("outbound_raw"):
+      missing_out.append(_missing_entry(dest, dep, ret, days, duration))
+    if rec is None or not rec.get("inbound_raw"):
+      missing_in.append(_missing_entry(dest, dep, ret, days, duration))
+
+  total_flights = sum(
+      len(r.get("outbound_raw") or []) + len(r.get("inbound_raw") or [])
+      for r in records_list
+  )
+  nonempty_out = sum(1 for r in records_list if r.get("outbound_raw"))
+  existing_nonempty = _existing_nonempty_outbound_count(lake_path)
+  if existing_nonempty > nonempty_out:
+    print(
+        f"[checkpoint] 既有同日 lake 已有 {existing_nonempty} 個有數據組合，"
+        f"多過今次 {nonempty_out} 個，唔覆蓋（保護較好嘅數據）。"
+    )
+    return False
+
+  if total_flights > 0:
+    _atomic_write_json(lake_path, records_list)
+  else:
+    print("[checkpoint] 暫時 0 筆航班，唔寫 lake 檔（保護歷史數據）。")
+
+  missing_ratio = len(missing_out) / total_combos if total_combos else 1.0
+  _atomic_write_json(missing_path, {
+      "scrape_date": scrape_date,
+      "complete": complete,
+      "attempted_combos": len(attempted_keys),
+      "total_combos": total_combos,
+      "missing_outbound_count": len(missing_out),
+      "missing_outbound_ratio": round(missing_ratio, 4),
+      "missing_inbound_count": len(missing_in),
+      "missing_outbound": missing_out,
+      "missing_inbound": missing_in,
+  })
+  print(
+      f"[checkpoint] 已寫入部分結果：已嘗試 {len(attempted_keys)}/{total_combos} "
+      f"組合，去程缺失 {len(missing_out)}/{total_combos} = {missing_ratio:.1%}，"
+      f"complete={complete}"
+  )
+  if complete:
+    partial_path = LAKE_DIR / f"{scrape_date}_missing_partial.json"
+    if partial_path.exists():
+      partial_path.unlink()
+  _checkpoint_git_commit()
+  return True
+
+
 print(
     f"=== [Step 1] 啟動高耐受版 Playwright 擷取 (最多 {MAX_RETRIES} 次嘗試) ==="
 )
@@ -312,7 +484,12 @@ with sync_playwright() as p:
   page = context.new_page()
 
   # --- 第一輪：320 個組合 ---
-  for dest, days, duration in build_work_items():
+  all_work_items = build_work_items()
+  last_checkpoint = time.monotonic()
+  for done_count, (dest, days, duration) in enumerate(all_work_items, start=1):
+    if _budget_exceeded():
+      print(f"=== [時間預算] 已跑 {MAX_RUNTIME_SECS // 60} 分鐘，停低保住部分數據（{len(lake_records)}/320 已嘗試）===")
+      break
     record = scrape_combo(page, dest, days, duration, inbound_cache, inbound_empty)
     key = (
         record["meta"]["destination"],
@@ -320,6 +497,12 @@ with sync_playwright() as p:
         record["meta"]["return_date"],
     )
     lake_records[key] = record
+    if (
+        done_count % CHECKPOINT_EVERY_COMBOS == 0
+        or time.monotonic() - last_checkpoint >= CHECKPOINT_EVERY_SECS
+    ):
+      persist_results(lake_records, all_work_items, complete=False)
+      last_checkpoint = time.monotonic()
 
   # --- 完場補查：重查去程或回程未齊的組合 ---
   # 即時重試救唔到被擋窗口（窗口通常維持幾分鐘），隔 10 / 15 分鐘
@@ -332,6 +515,9 @@ with sync_playwright() as p:
     ]
     if not failed_keys:
       print(f"=== [補查] 全部 320 個組合齊晒，唔使補查 ===")
+      break
+    if _budget_exceeded():
+      print("=== [時間預算] 已超時，跳過補查，保住部分數據 ===")
       break
     print(
         f"=== [補查第 {sweep_no} 輪] {len(failed_keys)} 個組合未齊，"
@@ -356,91 +542,10 @@ with sync_playwright() as p:
         recovered += 1
       lake_records[(dest, dep_date_str, ret_date_str)] = merged
     print(f"=== [補查第 {sweep_no} 輪] 救返 {recovered}/{len(failed_keys)} 個組合 ===")
+    persist_results(lake_records, all_work_items, complete=False)
 
   browser.close()
 
-lake_records_list = sorted(
-    lake_records.values(),
-    key=lambda r: (
-        r["meta"]["destination"],
-        r["meta"]["departure_date"],
-        r["meta"]["return_date"],
-    ),
-)
-total_flights_found = sum(
-    len(r.get("outbound_raw") or []) + len(r.get("inbound_raw") or [])
-    for r in lake_records_list
-)
-
-# ==============================================================================
-# 4. 缺失比例閘門 + 防呆寫入 Data Lake
-# ==============================================================================
-
-missing_out = [
-    {
-        "destination": r["meta"]["destination"],
-        "departure_date": r["meta"]["departure_date"],
-        "return_date": r["meta"]["return_date"],
-        "days_left": r["meta"]["days_left"],
-        "trip_duration_days": r["meta"]["trip_duration_days"],
-    }
-    for r in lake_records_list
-    if not r.get("outbound_raw")
-]
-missing_in = [
-    {
-        "destination": r["meta"]["destination"],
-        "departure_date": r["meta"]["departure_date"],
-        "return_date": r["meta"]["return_date"],
-        "days_left": r["meta"]["days_left"],
-        "trip_duration_days": r["meta"]["trip_duration_days"],
-    }
-    for r in lake_records_list
-    if not r.get("inbound_raw")
-]
-missing_ratio = len(missing_out) / len(lake_records_list) if lake_records_list else 1.0
-print(
-    f"\n[缺失比例] 去程缺失 {len(missing_out)}/{len(lake_records_list)} "
-    f"= {missing_ratio:.1%}（目標 <= {MISSING_TARGET:.0%}），"
-    f"回程缺失 {len(missing_in)}/{len(lake_records_list)}"
-)
-if missing_ratio > MISSING_TARGET:
-  print(
-      f"[警告] 缺失比例 {missing_ratio:.1%} 高過 {MISSING_TARGET:.0%} 目標，"
-      "請檢查 GitHub Actions 記錄或考慮再加一輪補查。"
-  )
-
-LAKE_DIR.mkdir(parents=True, exist_ok=True)
-lake_path = LAKE_DIR / f"{scrape_date}_roundtrip.json"
-
-if total_flights_found > 0:
-  with open(lake_path, "w", encoding="utf-8") as f:
-    json.dump(lake_records_list, f, ensure_ascii=False, indent=2)
-  print(
-      f"\n[Data Lake] 寫入成功！共 {total_flights_found} 筆航班快照已儲存至"
-      f" {lake_path}"
-  )
-else:
-  print(
-      "\n[Data Lake] 警告：本次擷取結果為 0 筆，為保護歷史數據，不覆蓋既有檔案。"
-  )
-
-# 缺失清單無論如何都寫入，方便之後對數（workflow 會一併 commit data/）。
-# 0 隻結果嗰日更加要留底，唔可以因為 total_flights_found == 0 就冇咗份清單。
-missing_path = LAKE_DIR / f"{scrape_date}_missing.json"
-with open(missing_path, "w", encoding="utf-8") as f:
-  json.dump(
-      {
-          "scrape_date": scrape_date,
-          "total_combos": len(lake_records_list),
-          "missing_outbound_count": len(missing_out),
-          "missing_outbound_ratio": round(missing_ratio, 4),
-          "missing_inbound_count": len(missing_in),
-          "missing_outbound": missing_out,
-          "missing_inbound": missing_in,
-      },
-      f,
-      ensure_ascii=False,
-      indent=2,
-  )
-print(f"[Data Lake] 缺失清單已儲存至 {missing_path}")
+# Final write: complete=True. persist_results keeps the zero-result and
+# don't-clobber-better-data protections and always writes the manifest.
+persist_results(lake_records, all_work_items, complete=len(lake_records) >= len(all_work_items))
