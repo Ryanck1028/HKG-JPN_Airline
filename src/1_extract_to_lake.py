@@ -1,7 +1,9 @@
 from datetime import datetime, timedelta, timezone
 import json
 from pathlib import Path
+import os
 import random
+import subprocess
 import re
 import time
 from urllib.parse import urlencode
@@ -39,6 +41,48 @@ MISSING_TARGET = 0.05
 # before a timeout. Checkpoint every N combos or X seconds, whichever first.
 CHECKPOINT_EVERY_COMBOS = 20
 CHECKPOINT_EVERY_SECS = 600
+# Self time-budget: stop scraping gracefully well before GitHub's 360-min
+# job cap so Transform/commit steps still run with partial data, instead
+# of the whole job being cancelled. Default 320 min from script start.
+MAX_RUNTIME_SECS = int(os.environ.get("EXTRACT_MAX_RUNTIME_SECS", 320 * 60))
+START_MONOTONIC = time.monotonic()
+
+
+def _budget_exceeded():
+  return time.monotonic() - START_MONOTONIC >= MAX_RUNTIME_SECS
+
+
+def _checkpoint_git_commit():
+  """In GitHub Actions, commit+push checkpointed lake files immediately.
+
+  This is the literal incremental commit: even if the job is later
+  cancelled at the 360-min cap, already-pushed partial data survives.
+  No-op outside Actions. Failures are logged, never fatal.
+  """
+  if os.environ.get("GITHUB_ACTIONS") != "true":
+    return
+  branch = os.environ.get("GITHUB_REF_NAME", "main")
+  try:
+    subprocess.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"], check=False)
+    subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=False)
+    subprocess.run(["git", "add", "data/lake/"], check=False)
+    diff = subprocess.run(["git", "diff", "--staged", "--quiet"])
+    if diff.returncode == 0:
+      return
+    subprocess.run(
+        ["git", "commit", "-m", f"data: checkpoint partial lake ({scrape_date})"],
+        check=False,
+    )
+    push = subprocess.run(
+        ["git", "push", "origin", f"HEAD:{branch}"],
+        capture_output=True, text=True,
+    )
+    if push.returncode != 0:
+      print(f"[checkpoint] git push 失敗（唔致命，完場 commit 會再試）: {push.stderr.strip()[:300]}")
+    else:
+      print("[checkpoint] 部分數據已 commit + push。")
+  except Exception as e:
+    print(f"[checkpoint] git commit 例外（唔致命）: {e}")
 
 HKT = timezone(timedelta(hours=8))
 now_hkt = datetime.now(HKT)
@@ -334,7 +378,14 @@ def persist_results(lake_records, all_work_items, complete):
   """
   LAKE_DIR.mkdir(parents=True, exist_ok=True)
   lake_path = LAKE_DIR / f"{scrape_date}_roundtrip.json"
-  missing_path = LAKE_DIR / f"{scrape_date}_missing.json"
+  # Partial manifests use a different filename so the PR #2 guard (which
+  # skips when _roundtrip + _missing both exist) does not block a same-day
+  # rerun from completing a partial day. Only a complete run writes
+  # _missing.json.
+  missing_path = LAKE_DIR / (
+      f"{scrape_date}_missing.json" if complete
+      else f"{scrape_date}_missing_partial.json"
+  )
 
   records_list = sorted(
       lake_records.values(),
@@ -401,6 +452,11 @@ def persist_results(lake_records, all_work_items, complete):
       f"組合，去程缺失 {len(missing_out)}/{total_combos} = {missing_ratio:.1%}，"
       f"complete={complete}"
   )
+  if complete:
+    partial_path = LAKE_DIR / f"{scrape_date}_missing_partial.json"
+    if partial_path.exists():
+      partial_path.unlink()
+  _checkpoint_git_commit()
   return True
 
 
@@ -431,6 +487,9 @@ with sync_playwright() as p:
   all_work_items = build_work_items()
   last_checkpoint = time.monotonic()
   for done_count, (dest, days, duration) in enumerate(all_work_items, start=1):
+    if _budget_exceeded():
+      print(f"=== [時間預算] 已跑 {MAX_RUNTIME_SECS // 60} 分鐘，停低保住部分數據（{len(lake_records)}/320 已嘗試）===")
+      break
     record = scrape_combo(page, dest, days, duration, inbound_cache, inbound_empty)
     key = (
         record["meta"]["destination"],
@@ -456,6 +515,9 @@ with sync_playwright() as p:
     ]
     if not failed_keys:
       print(f"=== [補查] 全部 320 個組合齊晒，唔使補查 ===")
+      break
+    if _budget_exceeded():
+      print("=== [時間預算] 已超時，跳過補查，保住部分數據 ===")
       break
     print(
         f"=== [補查第 {sweep_no} 輪] {len(failed_keys)} 個組合未齊，"
@@ -486,4 +548,4 @@ with sync_playwright() as p:
 
 # Final write: complete=True. persist_results keeps the zero-result and
 # don't-clobber-better-data protections and always writes the manifest.
-persist_results(lake_records, all_work_items, complete=True)
+persist_results(lake_records, all_work_items, complete=len(lake_records) >= len(all_work_items))
