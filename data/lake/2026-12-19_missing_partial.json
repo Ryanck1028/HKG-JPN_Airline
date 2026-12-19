@@ -1,11 +1,11 @@
 {
   "scrape_date": "2026-12-19",
   "complete": false,
-  "attempted_combos": 29,
+  "attempted_combos": 32,
   "total_combos": 320,
-  "missing_outbound_count": 311,
-  "missing_outbound_ratio": 0.9719,
-  "missing_inbound_count": 311,
+  "missing_outbound_count": 310,
+  "missing_outbound_ratio": 0.9688,
+  "missing_inbound_count": 310,
   "missing_outbound": [
     {
       "destination": "HND",
@@ -146,13 +146,6 @@
       "return_date": "2027-02-06",
       "days_left": 45,
       "trip_duration_days": 4
-    },
-    {
-      "destination": "CTS",
-      "departure_date": "2027-01-24",
-      "return_date": "2027-01-30",
-      "days_left": 36,
-      "trip_duration_days": 6
     },
     {
       "destination": "HND",
@@ -2325,13 +2318,6 @@
       "return_date": "2027-01-03",
       "days_left": 11,
       "trip_duration_days": 4
-    },
-    {
-      "destination": "CTS",
-      "departure_date": "2027-01-24",
-      "return_date": "2027-01-30",
-      "days_left": 36,
-      "trip_duration_days": 6
     },
     {
       "destination": "HND",
