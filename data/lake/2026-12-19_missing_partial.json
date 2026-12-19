@@ -1,11 +1,11 @@
 {
   "scrape_date": "2026-12-19",
   "complete": false,
-  "attempted_combos": 43,
+  "attempted_combos": 47,
   "total_combos": 320,
-  "missing_outbound_count": 304,
-  "missing_outbound_ratio": 0.95,
-  "missing_inbound_count": 302,
+  "missing_outbound_count": 301,
+  "missing_outbound_ratio": 0.9406,
+  "missing_inbound_count": 300,
   "missing_outbound": [
     {
       "destination": "HND",
@@ -202,27 +202,6 @@
       "return_date": "2026-12-27",
       "days_left": 4,
       "trip_duration_days": 4
-    },
-    {
-      "destination": "CTS",
-      "departure_date": "2026-12-25",
-      "return_date": "2026-12-29",
-      "days_left": 6,
-      "trip_duration_days": 4
-    },
-    {
-      "destination": "FUK",
-      "departure_date": "2027-03-04",
-      "return_date": "2027-03-10",
-      "days_left": 75,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "CTS",
-      "departure_date": "2026-12-25",
-      "return_date": "2026-12-31",
-      "days_left": 6,
-      "trip_duration_days": 6
     },
     {
       "destination": "KIX",
@@ -2314,24 +2293,10 @@
     },
     {
       "destination": "CTS",
-      "departure_date": "2026-12-23",
-      "return_date": "2026-12-27",
-      "days_left": 4,
-      "trip_duration_days": 4
-    },
-    {
-      "destination": "CTS",
       "departure_date": "2026-12-25",
       "return_date": "2026-12-29",
       "days_left": 6,
       "trip_duration_days": 4
-    },
-    {
-      "destination": "FUK",
-      "departure_date": "2027-03-04",
-      "return_date": "2027-03-10",
-      "days_left": 75,
-      "trip_duration_days": 6
     },
     {
       "destination": "CTS",
