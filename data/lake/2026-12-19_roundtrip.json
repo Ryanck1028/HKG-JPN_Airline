@@ -1413,6 +1413,21 @@
       "scrape_date": "2026-12-19",
       "scrape_timestamp": "2026-12-19T17:51:38.685648+08:00",
       "origin": "HKG",
+      "destination": "CTS",
+      "departure_date": "2027-02-22",
+      "return_date": "2027-02-28",
+      "days_left": 65,
+      "trip_duration_days": 6,
+      "currency_requested": "HKD"
+    },
+    "outbound_raw": [],
+    "inbound_raw": []
+  },
+  {
+    "meta": {
+      "scrape_date": "2026-12-19",
+      "scrape_timestamp": "2026-12-19T17:51:38.685648+08:00",
+      "origin": "HKG",
       "destination": "FUK",
       "departure_date": "2026-12-22",
       "return_date": "2026-12-26",
@@ -6433,6 +6448,21 @@
         ]
       }
     ]
+  },
+  {
+    "meta": {
+      "scrape_date": "2026-12-19",
+      "scrape_timestamp": "2026-12-19T17:51:38.685648+08:00",
+      "origin": "HKG",
+      "destination": "NRT",
+      "departure_date": "2027-01-09",
+      "return_date": "2027-01-15",
+      "days_left": 21,
+      "trip_duration_days": 6,
+      "currency_requested": "HKD"
+    },
+    "outbound_raw": [],
+    "inbound_raw": []
   },
   {
     "meta": {

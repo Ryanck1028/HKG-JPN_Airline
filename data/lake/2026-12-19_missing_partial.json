@@ -1,7 +1,7 @@
 {
   "scrape_date": "2026-12-19",
   "complete": false,
-  "attempted_combos": 65,
+  "attempted_combos": 67,
   "total_combos": 320,
   "missing_outbound_count": 294,
   "missing_outbound_ratio": 0.9187,
