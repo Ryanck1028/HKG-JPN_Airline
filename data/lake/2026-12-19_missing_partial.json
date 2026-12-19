@@ -1,11 +1,11 @@
 {
   "scrape_date": "2026-12-19",
   "complete": false,
-  "attempted_combos": 23,
+  "attempted_combos": 26,
   "total_combos": 320,
-  "missing_outbound_count": 314,
-  "missing_outbound_ratio": 0.9812,
-  "missing_inbound_count": 313,
+  "missing_outbound_count": 313,
+  "missing_outbound_ratio": 0.9781,
+  "missing_inbound_count": 312,
   "missing_outbound": [
     {
       "destination": "HND",
@@ -131,13 +131,6 @@
       "departure_date": "2027-01-27",
       "return_date": "2027-01-31",
       "days_left": 39,
-      "trip_duration_days": 4
-    },
-    {
-      "destination": "NRT",
-      "departure_date": "2027-02-27",
-      "return_date": "2027-03-03",
-      "days_left": 70,
       "trip_duration_days": 4
     },
     {
@@ -2331,13 +2324,6 @@
       "departure_date": "2027-02-27",
       "return_date": "2027-03-03",
       "days_left": 70,
-      "trip_duration_days": 4
-    },
-    {
-      "destination": "KIX",
-      "departure_date": "2026-12-31",
-      "return_date": "2027-01-04",
-      "days_left": 12,
       "trip_duration_days": 4
     },
     {
