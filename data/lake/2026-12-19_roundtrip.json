@@ -1018,6 +1018,21 @@
       "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
       "origin": "HKG",
       "destination": "HND",
+      "departure_date": "2027-02-02",
+      "return_date": "2027-02-06",
+      "days_left": 45,
+      "trip_duration_days": 4,
+      "currency_requested": "HKD"
+    },
+    "outbound_raw": [],
+    "inbound_raw": []
+  },
+  {
+    "meta": {
+      "scrape_date": "2026-12-19",
+      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
+      "origin": "HKG",
+      "destination": "HND",
       "departure_date": "2027-03-09",
       "return_date": "2027-03-13",
       "days_left": 80,
@@ -1081,6 +1096,21 @@
       "departure_date": "2026-12-27",
       "return_date": "2026-12-31",
       "days_left": 8,
+      "trip_duration_days": 4,
+      "currency_requested": "HKD"
+    },
+    "outbound_raw": [],
+    "inbound_raw": []
+  },
+  {
+    "meta": {
+      "scrape_date": "2026-12-19",
+      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
+      "origin": "HKG",
+      "destination": "NRT",
+      "departure_date": "2026-12-30",
+      "return_date": "2027-01-03",
+      "days_left": 11,
       "trip_duration_days": 4,
       "currency_requested": "HKD"
     },
