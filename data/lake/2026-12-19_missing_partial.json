@@ -1,10 +1,10 @@
 {
   "scrape_date": "2026-12-19",
   "complete": false,
-  "attempted_combos": 38,
+  "attempted_combos": 40,
   "total_combos": 320,
-  "missing_outbound_count": 317,
-  "missing_outbound_ratio": 0.9906,
+  "missing_outbound_count": 316,
+  "missing_outbound_ratio": 0.9875,
   "missing_inbound_count": 315,
   "missing_outbound": [
     {
@@ -250,13 +250,6 @@
       "departure_date": "2027-01-12",
       "return_date": "2027-01-18",
       "days_left": 24,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "FUK",
-      "departure_date": "2026-12-24",
-      "return_date": "2026-12-30",
-      "days_left": 5,
       "trip_duration_days": 6
     },
     {
