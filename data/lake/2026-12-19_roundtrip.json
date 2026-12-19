@@ -2,7 +2,7 @@
   {
     "meta": {
       "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
+      "scrape_timestamp": "2026-12-19T17:51:38.685648+08:00",
       "origin": "HKG",
       "destination": "CTS",
       "departure_date": "2026-12-26",
@@ -11,13 +11,122 @@
       "trip_duration_days": 6,
       "currency_requested": "HKD"
     },
-    "outbound_raw": [],
+    "outbound_raw": [
+      {
+        "price": 1144.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "Chicago",
+          "Los Angeles",
+          "Feb 20 — Feb 27",
+          "Nonstop",
+          "from HK$1,144"
+        ]
+      },
+      {
+        "price": 1800.0,
+        "duration_mins": 0,
+        "stops": 1,
+        "raw_card_lines": [
+          "Chicago",
+          "San Francisco",
+          "Feb 20 — Feb 27",
+          "1 stop",
+          "from HK$1,800"
+        ]
+      },
+      {
+        "price": 1134.0,
+        "duration_mins": 0,
+        "stops": 1,
+        "raw_card_lines": [
+          "Chicago",
+          "Las Vegas",
+          "Feb 6 — Feb 13",
+          "1 stop",
+          "from HK$1,134"
+        ]
+      },
+      {
+        "price": 337.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "DallasLas VegasJan 28 — Feb 3Nonstopfrom HK$337"
+        ]
+      },
+      {
+        "price": 856.0,
+        "duration_mins": 0,
+        "stops": 91,
+        "raw_card_lines": [
+          "DallasLos AngelesFeb 1 — Feb 91 stopfrom HK$856"
+        ]
+      },
+      {
+        "price": 298.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "DallasDenverFeb 27 — Mar 6Nonstopfrom HK$298"
+        ]
+      },
+      {
+        "price": 962.0,
+        "duration_mins": 0,
+        "stops": 31,
+        "raw_card_lines": [
+          "AtlantaLas VegasJan 28 — Feb 31 stopfrom HK$962"
+        ]
+      },
+      {
+        "price": 1479.0,
+        "duration_mins": 0,
+        "stops": 91,
+        "raw_card_lines": [
+          "AtlantaLos AngelesFeb 1 — Feb 91 stopfrom HK$1,479"
+        ]
+      },
+      {
+        "price": 298.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "AtlantaTampaJan 23 — Jan 30Nonstopfrom HK$298"
+        ]
+      },
+      {
+        "price": 298.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "Los AngelesSan FranciscoJan 23 — Jan 30Nonstopfrom HK$298"
+        ]
+      },
+      {
+        "price": 431.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "Los AngelesLas VegasJan 11 — Jan 19Nonstopfrom HK$431"
+        ]
+      },
+      {
+        "price": 3104.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "Los AngelesHonoluluFeb 28 — Mar 9Nonstopfrom HK$3,104"
+        ]
+      }
+    ],
     "inbound_raw": []
   },
   {
     "meta": {
       "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
+      "scrape_timestamp": "2026-12-19T17:51:38.685648+08:00",
       "origin": "HKG",
       "destination": "CTS",
       "departure_date": "2026-12-28",
@@ -32,7 +141,7 @@
   {
     "meta": {
       "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
+      "scrape_timestamp": "2026-12-19T17:51:38.685648+08:00",
       "origin": "HKG",
       "destination": "CTS",
       "departure_date": "2027-01-03",
@@ -144,11 +253,11 @@
         ]
       },
       {
-        "price": 3067.0,
+        "price": 3104.0,
         "duration_mins": 0,
         "stops": 0,
         "raw_card_lines": [
-          "Los AngelesHonoluluJan 21 — Jan 27Nonstopfrom HK$3,067"
+          "Los AngelesHonoluluFeb 28 — Mar 9Nonstopfrom HK$3,104"
         ]
       }
     ]
@@ -156,37 +265,7 @@
   {
     "meta": {
       "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "CTS",
-      "departure_date": "2027-01-06",
-      "return_date": "2027-01-12",
-      "days_left": 18,
-      "trip_duration_days": 6,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": []
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "CTS",
-      "departure_date": "2027-01-24",
-      "return_date": "2027-01-30",
-      "days_left": 36,
-      "trip_duration_days": 6,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": []
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
+      "scrape_timestamp": "2026-12-19T17:51:38.685648+08:00",
       "origin": "HKG",
       "destination": "CTS",
       "departure_date": "2027-01-27",
@@ -196,373 +275,121 @@
       "currency_requested": "HKD"
     },
     "outbound_raw": [],
-    "inbound_raw": []
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "CTS",
-      "departure_date": "2027-02-12",
-      "return_date": "2027-02-18",
-      "days_left": 55,
-      "trip_duration_days": 6,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": []
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "FUK",
-      "departure_date": "2026-12-22",
-      "return_date": "2026-12-26",
-      "days_left": 3,
-      "trip_duration_days": 4,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": []
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "FUK",
-      "departure_date": "2026-12-24",
-      "return_date": "2026-12-30",
-      "days_left": 5,
-      "trip_duration_days": 6,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [
+    "inbound_raw": [
       {
-        "price": 2511.0,
-        "duration_mins": 185,
+        "price": 1144.0,
+        "duration_mins": 0,
         "stops": 0,
         "raw_card_lines": [
-          "11:05 AM",
-          "–",
-          "3:10 PM",
-          "Hong Kong Express",
-          "3 hr 5 min",
-          "HKG–FUK",
+          "Chicago",
+          "Los Angeles",
+          "Feb 20 — Feb 27",
           "Nonstop",
-          "159 kg CO2e",
-          "-35% emissions",
-          "HK$2,511",
-          "round trip"
+          "from HK$1,144"
         ]
       },
       {
-        "price": 2801.0,
-        "duration_mins": 195,
-        "stops": 0,
-        "raw_card_lines": [
-          "2:55 AM",
-          "–",
-          "7:10 AM",
-          "Hong Kong Express",
-          "3 hr 15 min",
-          "HKG–FUK",
-          "Nonstop",
-          "159 kg CO2e",
-          "-35% emissions",
-          "HK$2,801",
-          "round trip"
-        ]
-      },
-      {
-        "price": 2801.0,
-        "duration_mins": 185,
-        "stops": 0,
-        "raw_card_lines": [
-          "12:55 PM",
-          "–",
-          "5:00 PM",
-          "Hong Kong Express",
-          "3 hr 5 min",
-          "HKG–FUK",
-          "Nonstop",
-          "209 kg CO2e",
-          "-14% emissions",
-          "HK$2,801",
-          "round trip"
-        ]
-      },
-      {
-        "price": 2821.0,
-        "duration_mins": 185,
-        "stops": 0,
-        "raw_card_lines": [
-          "7:50 AM",
-          "–",
-          "11:55 AM",
-          "Hong Kong Express",
-          "3 hr 5 min",
-          "HKG–FUK",
-          "Nonstop",
-          "159 kg CO2e",
-          "-35% emissions",
-          "HK$2,821",
-          "round trip"
-        ]
-      },
-      {
-        "price": 3669.0,
-        "duration_mins": 325,
+        "price": 1800.0,
+        "duration_mins": 0,
         "stops": 1,
         "raw_card_lines": [
-          "1:30 PM",
-          "–",
-          "7:55 PM",
-          "EVA Air",
-          "5 hr 25 min",
-          "HKG–FUK",
+          "Chicago",
+          "San Francisco",
+          "Feb 20 — Feb 27",
           "1 stop",
-          "1 hr 5 min TPE",
-          "263 kg CO2e",
-          "+8% emissions",
-          "HK$3,669",
-          "round trip"
+          "from HK$1,800"
         ]
       },
       {
-        "price": 3874.0,
-        "duration_mins": 445,
+        "price": 1134.0,
+        "duration_mins": 0,
         "stops": 1,
         "raw_card_lines": [
-          "11:10 AM",
-          "–",
-          "7:35 PM",
-          "China Airlines",
-          "7 hr 25 min",
-          "HKG–FUK",
+          "Chicago",
+          "Las Vegas",
+          "Feb 6 — Feb 13",
           "1 stop",
-          "3 hr 30 min TPE",
-          "232 kg CO2e",
-          "Avg emissions",
-          "HK$3,874",
-          "round trip"
+          "from HK$1,134"
         ]
       },
       {
-        "price": 3874.0,
-        "duration_mins": 710,
-        "stops": 1,
-        "raw_card_lines": [
-          "9:10 PM",
-          "–",
-          "10:00 AM+1",
-          "China Airlines",
-          "11 hr 50 min",
-          "HKG–FUK",
-          "1 stop",
-          "7 hr 55 min TPE",
-          "232 kg CO2e",
-          "Avg emissions",
-          "HK$3,874",
-          "round trip"
-        ]
-      },
-      {
-        "price": 4762.0,
-        "duration_mins": 195,
+        "price": 337.0,
+        "duration_mins": 0,
         "stops": 0,
         "raw_card_lines": [
-          "8:30 AM",
-          "–",
-          "12:45 PM",
-          "Greater Bay Airlines",
-          "3 hr 15 min",
-          "HKG–FUK",
-          "Nonstop",
-          "202 kg CO2e",
-          "-17% emissions",
-          "HK$4,762",
-          "round trip"
+          "DallasLas VegasJan 28 — Feb 3Nonstopfrom HK$337"
         ]
       },
       {
-        "price": 5302.0,
-        "duration_mins": 200,
+        "price": 856.0,
+        "duration_mins": 0,
+        "stops": 91,
+        "raw_card_lines": [
+          "DallasLos AngelesFeb 1 — Feb 91 stopfrom HK$856"
+        ]
+      },
+      {
+        "price": 298.0,
+        "duration_mins": 0,
         "stops": 0,
         "raw_card_lines": [
-          "10:35 AM",
-          "–",
-          "2:55 PM",
-          "Greater Bay Airlines",
-          "3 hr 20 min",
-          "HKG–FUK",
-          "Nonstop",
-          "202 kg CO2e",
-          "-17% emissions",
-          "HK$5,302",
-          "round trip"
+          "DallasDenverFeb 27 — Mar 6Nonstopfrom HK$298"
         ]
       },
       {
-        "price": 7408.0,
-        "duration_mins": 195,
+        "price": 962.0,
+        "duration_mins": 0,
+        "stops": 31,
+        "raw_card_lines": [
+          "AtlantaLas VegasJan 28 — Feb 31 stopfrom HK$962"
+        ]
+      },
+      {
+        "price": 1479.0,
+        "duration_mins": 0,
+        "stops": 91,
+        "raw_card_lines": [
+          "AtlantaLos AngelesFeb 1 — Feb 91 stopfrom HK$1,479"
+        ]
+      },
+      {
+        "price": 298.0,
+        "duration_mins": 0,
         "stops": 0,
         "raw_card_lines": [
-          "11:00 AM",
-          "–",
-          "3:15 PM",
-          "Cathay PacificJAL",
-          "3 hr 15 min",
-          "HKG–FUK",
-          "Nonstop",
-          "167 kg CO2e",
-          "-31% emissions",
-          "HK$7,408",
-          "round trip"
+          "AtlantaTampaJan 23 — Jan 30Nonstopfrom HK$298"
         ]
       },
       {
-        "price": 7928.0,
-        "duration_mins": 195,
+        "price": 298.0,
+        "duration_mins": 0,
         "stops": 0,
         "raw_card_lines": [
-          "3:45 PM",
-          "–",
-          "8:00 PM",
-          "Cathay PacificJAL",
-          "3 hr 15 min",
-          "HKG–FUK",
-          "Nonstop",
-          "183 kg CO2e",
-          "-25% emissions",
-          "HK$7,928",
-          "round trip"
+          "Los AngelesSan FranciscoJan 23 — Jan 30Nonstopfrom HK$298"
         ]
       },
       {
-        "price": 8648.0,
-        "duration_mins": 195,
+        "price": 431.0,
+        "duration_mins": 0,
         "stops": 0,
         "raw_card_lines": [
-          "8:45 AM",
-          "–",
-          "1:00 PM",
-          "Cathay PacificJAL",
-          "3 hr 15 min",
-          "HKG–FUK",
-          "Nonstop",
-          "183 kg CO2e",
-          "-25% emissions",
-          "HK$8,648",
-          "round trip"
+          "Los AngelesLas VegasJan 11 — Jan 19Nonstopfrom HK$431"
         ]
       },
       {
-        "price": 2511.0,
-        "duration_mins": 185,
+        "price": 3104.0,
+        "duration_mins": 0,
         "stops": 0,
         "raw_card_lines": [
-          "11:05 AM11:05 AM on Thu, Dec 24 – 3:10 PM3:10 PM on Thu, Dec 24Hong Kong Express3 hr 5 minHKGHong Kong International Airport–FUKFukuoka AirportNonstop159 kg CO2e-35% emissions-35% emissionsHK$2,511round tripDepartureThu, Dec 24159 kg CO2e-35% emissions-35% emissionsHK$2,511round trip11:05 AMHKG3:10 PMFUKHK$2,511round tripNonstopNonstop3 hr 5 minHong Kong Express159 kg CO2e-35% emissions-35% emissions"
-        ]
-      },
-      {
-        "price": 2801.0,
-        "duration_mins": 195,
-        "stops": 0,
-        "raw_card_lines": [
-          "2:55 AM2:55 AM on Thu, Dec 24 – 7:10 AM7:10 AM on Thu, Dec 24Hong Kong Express3 hr 15 minHKGHong Kong International Airport–FUKFukuoka AirportNonstop159 kg CO2e-35% emissions-35% emissionsHK$2,801round tripDepartureThu, Dec 24159 kg CO2e-35% emissions-35% emissionsHK$2,801round trip2:55 AMHKG7:10 AMFUKHK$2,801round tripNonstopNonstop3 hr 15 minHong Kong Express159 kg CO2e-35% emissions-35% emissions"
-        ]
-      },
-      {
-        "price": 2801.0,
-        "duration_mins": 185,
-        "stops": 0,
-        "raw_card_lines": [
-          "12:55 PM12:55 PM on Thu, Dec 24 – 5:00 PM5:00 PM on Thu, Dec 24Hong Kong Express3 hr 5 minHKGHong Kong International Airport–FUKFukuoka AirportNonstop209 kg CO2e-14% emissions-14% emissionsHK$2,801round tripDepartureThu, Dec 24209 kg CO2e-14% emissions-14% emissionsHK$2,801round trip12:55 PMHKG5:00 PMFUKHK$2,801round tripNonstopNonstop3 hr 5 minHong Kong Express209 kg CO2e-14% emissions-14% emissions"
-        ]
-      },
-      {
-        "price": 2821.0,
-        "duration_mins": 185,
-        "stops": 0,
-        "raw_card_lines": [
-          "7:50 AM7:50 AM on Thu, Dec 24 – 11:55 AM11:55 AM on Thu, Dec 24Hong Kong Express3 hr 5 minHKGHong Kong International Airport–FUKFukuoka AirportNonstop159 kg CO2e-35% emissions-35% emissionsHK$2,821round tripDepartureThu, Dec 24159 kg CO2e-35% emissions-35% emissionsHK$2,821round trip7:50 AMHKG11:55 AMFUKHK$2,821round tripNonstopNonstop3 hr 5 minHong Kong Express159 kg CO2e-35% emissions-35% emissions"
-        ]
-      },
-      {
-        "price": 3669.0,
-        "duration_mins": 325,
-        "stops": 1,
-        "raw_card_lines": [
-          "1:30 PM1:30 PM on Thu, Dec 24 – 7:55 PM7:55 PM on Thu, Dec 24EVA Air5 hr 25 minHKGHong Kong International Airport–FUKFukuoka Airport1 stop1 hr 5 min TPETaiwan Taoyuan International Airport263 kg CO2e+8% emissions+8% emissionsHK$3,669round tripDepartureThu, Dec 24263 kg CO2e+8% emissions+8% emissionsHK$3,669round trip1:30 PMHKG7:55 PMFUKHK$3,669round trip1 stop in TPE1 stop5 hr 25 minEVA Air263 kg CO2e+8% emissions+8% emissions"
-        ]
-      },
-      {
-        "price": 3874.0,
-        "duration_mins": 445,
-        "stops": 1,
-        "raw_card_lines": [
-          "11:10 AM11:10 AM on Thu, Dec 24 – 7:35 PM7:35 PM on Thu, Dec 24China Airlines7 hr 25 minHKGHong Kong International Airport–FUKFukuoka Airport1 stop3 hr 30 min TPETaiwan Taoyuan International Airport232 kg CO2eAvg emissionsAvg emissionsHK$3,874round tripDepartureThu, Dec 24232 kg CO2eAvg emissionsAvg emissionsHK$3,874round trip11:10 AMHKG7:35 PMFUKHK$3,874round trip1 stop in TPE1 stop7 hr 25 minChina Airlines232 kg CO2eAvg emissionsAvg emissions"
-        ]
-      },
-      {
-        "price": 3874.0,
-        "duration_mins": 710,
-        "stops": 1,
-        "raw_card_lines": [
-          "9:10 PM9:10 PM on Thu, Dec 24 – 10:00 AM+110:00 AM on Fri, Dec 25China Airlines11 hr 50 minHKGHong Kong International Airport–FUKFukuoka Airport1 stop7 hr 55 min layoverLong layover7 hr 55 min TPETaiwan Taoyuan International Airport232 kg CO2eAvg emissionsAvg emissionsHK$3,874round tripDepartureThu, Dec 24232 kg CO2eAvg emissionsAvg emissionsHK$3,874round trip9:10 PMHKG10:00 AM+1FUKHK$3,874round trip1 stop in TPE1 stop11 hr 50 minChina Airlines232 kg CO2eAvg emissionsAvg emissions"
-        ]
-      },
-      {
-        "price": 4762.0,
-        "duration_mins": 195,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:30 AM8:30 AM on Thu, Dec 24 – 12:45 PM12:45 PM on Thu, Dec 24Greater Bay Airlines3 hr 15 minHKGHong Kong International Airport–FUKFukuoka AirportNonstop202 kg CO2e-17% emissions-17% emissionsHK$4,762round tripDepartureThu, Dec 24202 kg CO2e-17% emissions-17% emissionsHK$4,762round trip8:30 AMHKG12:45 PMFUKHK$4,762round tripNonstopNonstop3 hr 15 minGreater Bay Airlines202 kg CO2e-17% emissions-17% emissions"
-        ]
-      },
-      {
-        "price": 5302.0,
-        "duration_mins": 200,
-        "stops": 0,
-        "raw_card_lines": [
-          "10:35 AM10:35 AM on Thu, Dec 24 – 2:55 PM2:55 PM on Thu, Dec 24Greater Bay Airlines3 hr 20 minHKGHong Kong International Airport–FUKFukuoka AirportNonstop202 kg CO2e-17% emissions-17% emissionsHK$5,302round tripDepartureThu, Dec 24202 kg CO2e-17% emissions-17% emissionsHK$5,302round trip10:35 AMHKG2:55 PMFUKHK$5,302round tripNonstopNonstop3 hr 20 minGreater Bay Airlines202 kg CO2e-17% emissions-17% emissions"
-        ]
-      },
-      {
-        "price": 7408.0,
-        "duration_mins": 195,
-        "stops": 0,
-        "raw_card_lines": [
-          "11:00 AM11:00 AM on Thu, Dec 24 – 3:15 PM3:15 PM on Thu, Dec 24Cathay PacificJAL3 hr 15 minHKGHong Kong International Airport–FUKFukuoka AirportNonstop167 kg CO2e-31% emissions-31% emissionsHK$7,408round tripDepartureThu, Dec 24167 kg CO2e-31% emissions-31% emissionsHK$7,408round trip11:00 AMHKG3:15 PMFUKHK$7,408round tripNonstopNonstop3 hr 15 minCathay PacificJAL167 kg CO2e-31% emissions-31% emissions"
-        ]
-      },
-      {
-        "price": 7928.0,
-        "duration_mins": 195,
-        "stops": 0,
-        "raw_card_lines": [
-          "3:45 PM3:45 PM on Thu, Dec 24 – 8:00 PM8:00 PM on Thu, Dec 24Cathay PacificJAL3 hr 15 minHKGHong Kong International Airport–FUKFukuoka AirportNonstop183 kg CO2e-25% emissions-25% emissionsHK$7,928round tripDepartureThu, Dec 24183 kg CO2e-25% emissions-25% emissionsHK$7,928round trip3:45 PMHKG8:00 PMFUKHK$7,928round tripNonstopNonstop3 hr 15 minCathay PacificJAL183 kg CO2e-25% emissions-25% emissions"
-        ]
-      },
-      {
-        "price": 8648.0,
-        "duration_mins": 195,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:45 AM8:45 AM on Thu, Dec 24 – 1:00 PM1:00 PM on Thu, Dec 24Cathay PacificJAL3 hr 15 minHKGHong Kong International Airport–FUKFukuoka AirportNonstop183 kg CO2e-25% emissions-25% emissionsHK$8,648round tripDepartureThu, Dec 24183 kg CO2e-25% emissions-25% emissionsHK$8,648round trip8:45 AMHKG1:00 PMFUKHK$8,648round tripNonstopNonstop3 hr 15 minCathay PacificJAL183 kg CO2e-25% emissions-25% emissions"
+          "Los AngelesHonoluluFeb 28 — Mar 9Nonstopfrom HK$3,104"
         ]
       }
-    ],
-    "inbound_raw": []
+    ]
   },
   {
     "meta": {
       "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
+      "scrape_timestamp": "2026-12-19T17:51:38.685648+08:00",
       "origin": "HKG",
       "destination": "FUK",
       "departure_date": "2026-12-28",
@@ -673,11 +500,11 @@
         ]
       },
       {
-        "price": 3067.0,
+        "price": 3104.0,
         "duration_mins": 0,
         "stops": 0,
         "raw_card_lines": [
-          "Los AngelesHonoluluJan 21 — Jan 27Nonstopfrom HK$3,067"
+          "Los AngelesHonoluluFeb 28 — Mar 9Nonstopfrom HK$3,104"
         ]
       }
     ],
@@ -686,22 +513,7 @@
   {
     "meta": {
       "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "FUK",
-      "departure_date": "2027-01-03",
-      "return_date": "2027-01-07",
-      "days_left": 15,
-      "trip_duration_days": 4,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": []
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
+      "scrape_timestamp": "2026-12-19T17:51:38.685648+08:00",
       "origin": "HKG",
       "destination": "FUK",
       "departure_date": "2027-01-03",
@@ -716,549 +528,13 @@
   {
     "meta": {
       "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "FUK",
-      "departure_date": "2027-01-24",
-      "return_date": "2027-01-28",
-      "days_left": 36,
-      "trip_duration_days": 4,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": []
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "FUK",
-      "departure_date": "2027-01-27",
-      "return_date": "2027-01-31",
-      "days_left": 39,
-      "trip_duration_days": 4,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [
-      {
-        "price": 1491.0,
-        "duration_mins": 185,
-        "stops": 0,
-        "raw_card_lines": [
-          "12:55 PM",
-          "–",
-          "5:00 PM",
-          "Hong Kong Express",
-          "3 hr 5 min",
-          "HKG–FUK",
-          "Nonstop",
-          "209 kg CO2e",
-          "-14% emissions",
-          "HK$1,491",
-          "round trip"
-        ]
-      },
-      {
-        "price": 1491.0,
-        "duration_mins": 185,
-        "stops": 0,
-        "raw_card_lines": [
-          "3:55 PM",
-          "–",
-          "8:00 PM",
-          "Hong Kong Express",
-          "3 hr 5 min",
-          "HKG–FUK",
-          "Nonstop",
-          "165 kg CO2e",
-          "-32% emissions",
-          "HK$1,491",
-          "round trip"
-        ]
-      },
-      {
-        "price": 1591.0,
-        "duration_mins": 185,
-        "stops": 0,
-        "raw_card_lines": [
-          "11:05 AM",
-          "–",
-          "3:10 PM",
-          "Hong Kong Express",
-          "3 hr 5 min",
-          "HKG–FUK",
-          "Nonstop",
-          "159 kg CO2e",
-          "-35% emissions",
-          "HK$1,591",
-          "round trip"
-        ]
-      },
-      {
-        "price": 2072.0,
-        "duration_mins": 205,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:35 AM",
-          "–",
-          "1:00 PM",
-          "Greater Bay Airlines",
-          "3 hr 25 min",
-          "HKG–FUK",
-          "Nonstop",
-          "202 kg CO2e",
-          "-17% emissions",
-          "HK$2,072",
-          "round trip"
-        ]
-      },
-      {
-        "price": 1901.0,
-        "duration_mins": 185,
-        "stops": 0,
-        "raw_card_lines": [
-          "7:50 AM",
-          "–",
-          "11:55 AM",
-          "Hong Kong Express",
-          "3 hr 5 min",
-          "HKG–FUK",
-          "Nonstop",
-          "159 kg CO2e",
-          "-35% emissions",
-          "HK$1,901",
-          "round trip"
-        ]
-      },
-      {
-        "price": 2072.0,
-        "duration_mins": 210,
-        "stops": 0,
-        "raw_card_lines": [
-          "9:30 AM",
-          "–",
-          "2:00 PM",
-          "Greater Bay Airlines",
-          "3 hr 30 min",
-          "HKG–FUK",
-          "Nonstop",
-          "198 kg CO2e",
-          "-19% emissions",
-          "HK$2,072",
-          "round trip"
-        ]
-      },
-      {
-        "price": 3488.0,
-        "duration_mins": 195,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:45 AM",
-          "–",
-          "1:00 PM",
-          "Cathay PacificJAL",
-          "3 hr 15 min",
-          "HKG–FUK",
-          "Nonstop",
-          "183 kg CO2e",
-          "-25% emissions",
-          "HK$3,488",
-          "round trip"
-        ]
-      },
-      {
-        "price": 3488.0,
-        "duration_mins": 195,
-        "stops": 0,
-        "raw_card_lines": [
-          "11:00 AM",
-          "–",
-          "3:15 PM",
-          "Cathay PacificJAL",
-          "3 hr 15 min",
-          "HKG–FUK",
-          "Nonstop",
-          "167 kg CO2e",
-          "-31% emissions",
-          "HK$3,488",
-          "round trip"
-        ]
-      },
-      {
-        "price": 1491.0,
-        "duration_mins": 185,
-        "stops": 0,
-        "raw_card_lines": [
-          "12:55 PM12:55 PM on Wed, Jan 27 – 5:00 PM5:00 PM on Wed, Jan 27Hong Kong Express3 hr 5 minHKGHong Kong International Airport–FUKFukuoka AirportNonstop209 kg CO2e-14% emissions-14% emissionsHK$1,491round tripDepartureWed, Jan 27209 kg CO2e-14% emissions-14% emissionsHK$1,491round trip12:55 PMHKG5:00 PMFUKHK$1,491round tripNonstopNonstop3 hr 5 minHong Kong Express209 kg CO2e-14% emissions-14% emissions"
-        ]
-      },
-      {
-        "price": 1491.0,
-        "duration_mins": 185,
-        "stops": 0,
-        "raw_card_lines": [
-          "3:55 PM3:55 PM on Wed, Jan 27 – 8:00 PM8:00 PM on Wed, Jan 27Hong Kong Express3 hr 5 minHKGHong Kong International Airport–FUKFukuoka AirportNonstop165 kg CO2e-32% emissions-32% emissionsHK$1,491round tripDepartureWed, Jan 27165 kg CO2e-32% emissions-32% emissionsHK$1,491round trip3:55 PMHKG8:00 PMFUKHK$1,491round tripNonstopNonstop3 hr 5 minHong Kong Express165 kg CO2e-32% emissions-32% emissions"
-        ]
-      },
-      {
-        "price": 1591.0,
-        "duration_mins": 185,
-        "stops": 0,
-        "raw_card_lines": [
-          "11:05 AM11:05 AM on Wed, Jan 27 – 3:10 PM3:10 PM on Wed, Jan 27Hong Kong Express3 hr 5 minHKGHong Kong International Airport–FUKFukuoka AirportNonstop159 kg CO2e-35% emissions-35% emissionsHK$1,591round tripDepartureWed, Jan 27159 kg CO2e-35% emissions-35% emissionsHK$1,591round trip11:05 AMHKG3:10 PMFUKHK$1,591round tripNonstopNonstop3 hr 5 minHong Kong Express159 kg CO2e-35% emissions-35% emissions"
-        ]
-      },
-      {
-        "price": 2072.0,
-        "duration_mins": 205,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:35 AM8:35 AM on Wed, Jan 27 – 1:00 PM1:00 PM on Wed, Jan 27Greater Bay Airlines3 hr 25 minHKGHong Kong International Airport–FUKFukuoka AirportNonstop202 kg CO2e-17% emissions-17% emissionsHK$2,072round tripDepartureWed, Jan 27202 kg CO2e-17% emissions-17% emissionsHK$2,072round trip8:35 AMHKG1:00 PMFUKHK$2,072round tripNonstopNonstop3 hr 25 minGreater Bay Airlines202 kg CO2e-17% emissions-17% emissions"
-        ]
-      },
-      {
-        "price": 1901.0,
-        "duration_mins": 185,
-        "stops": 0,
-        "raw_card_lines": [
-          "7:50 AM7:50 AM on Wed, Jan 27 – 11:55 AM11:55 AM on Wed, Jan 27Hong Kong Express3 hr 5 minHKGHong Kong International Airport–FUKFukuoka AirportNonstop159 kg CO2e-35% emissions-35% emissionsHK$1,901round tripDepartureWed, Jan 27159 kg CO2e-35% emissions-35% emissionsHK$1,901round trip7:50 AMHKG11:55 AMFUKHK$1,901round tripNonstopNonstop3 hr 5 minHong Kong Express159 kg CO2e-35% emissions-35% emissions"
-        ]
-      },
-      {
-        "price": 2072.0,
-        "duration_mins": 210,
-        "stops": 0,
-        "raw_card_lines": [
-          "9:30 AM9:30 AM on Wed, Jan 27 – 2:00 PM2:00 PM on Wed, Jan 27Greater Bay Airlines3 hr 30 minHKGHong Kong International Airport–FUKFukuoka AirportNonstop198 kg CO2e-19% emissions-19% emissionsHK$2,072round tripDepartureWed, Jan 27198 kg CO2e-19% emissions-19% emissionsHK$2,072round trip9:30 AMHKG2:00 PMFUKHK$2,072round tripNonstopNonstop3 hr 30 minGreater Bay Airlines198 kg CO2e-19% emissions-19% emissions"
-        ]
-      },
-      {
-        "price": 3488.0,
-        "duration_mins": 195,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:45 AM8:45 AM on Wed, Jan 27 – 1:00 PM1:00 PM on Wed, Jan 27Cathay PacificJAL3 hr 15 minHKGHong Kong International Airport–FUKFukuoka AirportNonstop183 kg CO2e-25% emissions-25% emissionsHK$3,488round tripDepartureWed, Jan 27183 kg CO2e-25% emissions-25% emissionsHK$3,488round trip8:45 AMHKG1:00 PMFUKHK$3,488round tripNonstopNonstop3 hr 15 minCathay PacificJAL183 kg CO2e-25% emissions-25% emissions"
-        ]
-      },
-      {
-        "price": 3488.0,
-        "duration_mins": 195,
-        "stops": 0,
-        "raw_card_lines": [
-          "11:00 AM11:00 AM on Wed, Jan 27 – 3:15 PM3:15 PM on Wed, Jan 27Cathay PacificJAL3 hr 15 minHKGHong Kong International Airport–FUKFukuoka AirportNonstop167 kg CO2e-31% emissions-31% emissionsHK$3,488round tripDepartureWed, Jan 27167 kg CO2e-31% emissions-31% emissionsHK$3,488round trip11:00 AMHKG3:15 PMFUKHK$3,488round tripNonstopNonstop3 hr 15 minCathay PacificJAL167 kg CO2e-31% emissions-31% emissions"
-        ]
-      }
-    ],
-    "inbound_raw": [
-      {
-        "price": 1064.0,
-        "duration_mins": 235,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:10 AM",
-          "–",
-          "11:05 AM",
-          "Hong Kong Express",
-          "3 hr 55 min",
-          "FUK–HKG",
-          "Nonstop",
-          "177 kg CO2e",
-          "-32% emissions",
-          "HK$1,064"
-        ]
-      },
-      {
-        "price": 1132.0,
-        "duration_mins": 240,
-        "stops": 0,
-        "raw_card_lines": [
-          "12:50 PM",
-          "–",
-          "3:50 PM",
-          "Hong Kong Express",
-          "4 hr",
-          "FUK–HKG",
-          "Nonstop",
-          "170 kg CO2e",
-          "-35% emissions",
-          "HK$1,132"
-        ]
-      },
-      {
-        "price": 1456.0,
-        "duration_mins": 245,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:00 AM",
-          "–",
-          "11:05 AM",
-          "Greater Bay Airlines",
-          "4 hr 5 min",
-          "FUK–HKG",
-          "Nonstop",
-          "213 kg CO2e",
-          "-19% emissions",
-          "HK$1,456"
-        ]
-      },
-      {
-        "price": 1568.0,
-        "duration_mins": 240,
-        "stops": 0,
-        "raw_card_lines": [
-          "6:00 PM",
-          "–",
-          "9:00 PM",
-          "Hong Kong Express",
-          "4 hr",
-          "FUK–HKG",
-          "Nonstop",
-          "225 kg CO2e",
-          "-14% emissions",
-          "HK$1,568"
-        ]
-      },
-      {
-        "price": 1568.0,
-        "duration_mins": 240,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:55 PM",
-          "–",
-          "11:55 PM",
-          "Hong Kong Express",
-          "4 hr",
-          "FUK–HKG",
-          "Nonstop",
-          "177 kg CO2e",
-          "-32% emissions",
-          "HK$1,568"
-        ]
-      },
-      {
-        "price": 1732.0,
-        "duration_mins": 250,
-        "stops": 0,
-        "raw_card_lines": [
-          "1:20 PM",
-          "–",
-          "4:30 PM",
-          "Greater Bay Airlines",
-          "4 hr 10 min",
-          "FUK–HKG",
-          "Nonstop",
-          "216 kg CO2e",
-          "-18% emissions",
-          "HK$1,732"
-        ]
-      },
-      {
-        "price": 1867.0,
-        "duration_mins": 245,
-        "stops": 0,
-        "raw_card_lines": [
-          "3:00 PM",
-          "–",
-          "6:05 PM",
-          "Greater Bay Airlines",
-          "4 hr 5 min",
-          "FUK–HKG",
-          "Nonstop",
-          "216 kg CO2e",
-          "-18% emissions",
-          "HK$1,867"
-        ]
-      },
-      {
-        "price": 1935.0,
-        "duration_mins": 790,
-        "stops": 1,
-        "raw_card_lines": [
-          "8:00 PM",
-          "–",
-          "8:10 AM+1",
-          "Cebu Pacific",
-          "13 hr 10 min",
-          "FUK–HKG",
-          "1 stop",
-          "6 hr 20 min MNL",
-          "289 kg CO2e",
-          "+10% emissions",
-          "HK$1,935"
-        ]
-      },
-      {
-        "price": 3864.0,
-        "duration_mins": 250,
-        "stops": 0,
-        "raw_card_lines": [
-          "2:15 PM",
-          "–",
-          "5:25 PM",
-          "Cathay PacificJAL",
-          "4 hr 10 min",
-          "FUK–HKG",
-          "Nonstop",
-          "196 kg CO2e",
-          "-25% emissions",
-          "HK$3,864"
-        ]
-      },
-      {
-        "price": 3864.0,
-        "duration_mins": 245,
-        "stops": 0,
-        "raw_card_lines": [
-          "4:35 PM",
-          "–",
-          "7:40 PM",
-          "Cathay PacificJAL",
-          "4 hr 5 min",
-          "FUK–HKG",
-          "Nonstop",
-          "179 kg CO2e",
-          "-32% emissions",
-          "HK$3,864"
-        ]
-      },
-      {
-        "price": 1064.0,
-        "duration_mins": 235,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:10 AM8:10 AM on Sun, Jan 31 – 11:05 AM11:05 AM on Sun, Jan 31Hong Kong Express3 hr 55 minFUKFukuoka Airport–HKGHong Kong International AirportNonstop177 kg CO2e-32% emissions-32% emissionsHK$1,064DepartureSun, Jan 31177 kg CO2e-32% emissions-32% emissionsHK$1,0648:10 AMFUK11:05 AMHKGHK$1,064NonstopNonstop3 hr 55 minHong Kong Express177 kg CO2e-32% emissions-32% emissions"
-        ]
-      },
-      {
-        "price": 1132.0,
-        "duration_mins": 240,
-        "stops": 0,
-        "raw_card_lines": [
-          "12:50 PM12:50 PM on Sun, Jan 31 – 3:50 PM3:50 PM on Sun, Jan 31Hong Kong Express4 hrFUKFukuoka Airport–HKGHong Kong International AirportNonstop170 kg CO2e-35% emissions-35% emissionsHK$1,132DepartureSun, Jan 31170 kg CO2e-35% emissions-35% emissionsHK$1,13212:50 PMFUK3:50 PMHKGHK$1,132NonstopNonstop4 hrHong Kong Express170 kg CO2e-35% emissions-35% emissions"
-        ]
-      },
-      {
-        "price": 1456.0,
-        "duration_mins": 245,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:00 AM8:00 AM on Sun, Jan 31 – 11:05 AM11:05 AM on Sun, Jan 31Greater Bay Airlines4 hr 5 minFUKFukuoka Airport–HKGHong Kong International AirportNonstop213 kg CO2e-19% emissions-19% emissionsHK$1,456DepartureSun, Jan 31213 kg CO2e-19% emissions-19% emissionsHK$1,4568:00 AMFUK11:05 AMHKGHK$1,456NonstopNonstop4 hr 5 minGreater Bay Airlines213 kg CO2e-19% emissions-19% emissions"
-        ]
-      },
-      {
-        "price": 1568.0,
-        "duration_mins": 240,
-        "stops": 0,
-        "raw_card_lines": [
-          "6:00 PM6:00 PM on Sun, Jan 31 – 9:00 PM9:00 PM on Sun, Jan 31Hong Kong Express4 hrFUKFukuoka Airport–HKGHong Kong International AirportNonstop225 kg CO2e-14% emissions-14% emissionsHK$1,568DepartureSun, Jan 31225 kg CO2e-14% emissions-14% emissionsHK$1,5686:00 PMFUK9:00 PMHKGHK$1,568NonstopNonstop4 hrHong Kong Express225 kg CO2e-14% emissions-14% emissions"
-        ]
-      },
-      {
-        "price": 1568.0,
-        "duration_mins": 240,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:55 PM8:55 PM on Sun, Jan 31 – 11:55 PM11:55 PM on Sun, Jan 31Hong Kong Express4 hrFUKFukuoka Airport–HKGHong Kong International AirportNonstop177 kg CO2e-32% emissions-32% emissionsHK$1,568DepartureSun, Jan 31177 kg CO2e-32% emissions-32% emissionsHK$1,5688:55 PMFUK11:55 PMHKGHK$1,568NonstopNonstop4 hrHong Kong Express177 kg CO2e-32% emissions-32% emissions"
-        ]
-      },
-      {
-        "price": 1732.0,
-        "duration_mins": 250,
-        "stops": 0,
-        "raw_card_lines": [
-          "1:20 PM1:20 PM on Sun, Jan 31 – 4:30 PM4:30 PM on Sun, Jan 31Greater Bay Airlines4 hr 10 minFUKFukuoka Airport–HKGHong Kong International AirportNonstop216 kg CO2e-18% emissions-18% emissionsHK$1,732DepartureSun, Jan 31216 kg CO2e-18% emissions-18% emissionsHK$1,7321:20 PMFUK4:30 PMHKGHK$1,732NonstopNonstop4 hr 10 minGreater Bay Airlines216 kg CO2e-18% emissions-18% emissions"
-        ]
-      },
-      {
-        "price": 1867.0,
-        "duration_mins": 245,
-        "stops": 0,
-        "raw_card_lines": [
-          "3:00 PM3:00 PM on Sun, Jan 31 – 6:05 PM6:05 PM on Sun, Jan 31Greater Bay Airlines4 hr 5 minFUKFukuoka Airport–HKGHong Kong International AirportNonstop216 kg CO2e-18% emissions-18% emissionsHK$1,867DepartureSun, Jan 31216 kg CO2e-18% emissions-18% emissionsHK$1,8673:00 PMFUK6:05 PMHKGHK$1,867NonstopNonstop4 hr 5 minGreater Bay Airlines216 kg CO2e-18% emissions-18% emissions"
-        ]
-      },
-      {
-        "price": 1935.0,
-        "duration_mins": 790,
-        "stops": 1,
-        "raw_card_lines": [
-          "8:00 PM8:00 PM on Sun, Jan 31 – 8:10 AM+18:10 AM on Mon, Feb 1Cebu Pacific13 hr 10 minFUKFukuoka Airport–HKGHong Kong International Airport1 stop6 hr 20 min layoverLong layover6 hr 20 min MNLNinoy Aquino International Airport289 kg CO2e+10% emissions+10% emissionsHK$1,935DepartureSun, Jan 31289 kg CO2e+10% emissions+10% emissionsHK$1,9358:00 PMFUK8:10 AM+1HKGHK$1,9351 stop in MNL1 stop13 hr 10 minCebu Pacific289 kg CO2e+10% emissions+10% emissions"
-        ]
-      },
-      {
-        "price": 3864.0,
-        "duration_mins": 250,
-        "stops": 0,
-        "raw_card_lines": [
-          "2:15 PM2:15 PM on Sun, Jan 31 – 5:25 PM5:25 PM on Sun, Jan 31Cathay PacificJAL4 hr 10 minFUKFukuoka Airport–HKGHong Kong International AirportNonstop196 kg CO2e-25% emissions-25% emissionsHK$3,864DepartureSun, Jan 31196 kg CO2e-25% emissions-25% emissionsHK$3,8642:15 PMFUK5:25 PMHKGHK$3,864NonstopNonstop4 hr 10 minCathay PacificJAL196 kg CO2e-25% emissions-25% emissions"
-        ]
-      },
-      {
-        "price": 3864.0,
-        "duration_mins": 245,
-        "stops": 0,
-        "raw_card_lines": [
-          "4:35 PM4:35 PM on Sun, Jan 31 – 7:40 PM7:40 PM on Sun, Jan 31Cathay PacificJAL4 hr 5 minFUKFukuoka Airport–HKGHong Kong International AirportNonstop179 kg CO2e-32% emissions-32% emissionsHK$3,864DepartureSun, Jan 31179 kg CO2e-32% emissions-32% emissionsHK$3,8644:35 PMFUK7:40 PMHKGHK$3,864NonstopNonstop4 hr 5 minCathay PacificJAL179 kg CO2e-32% emissions-32% emissions"
-        ]
-      }
-    ]
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
+      "scrape_timestamp": "2026-12-19T17:51:38.685648+08:00",
       "origin": "HKG",
       "destination": "FUK",
       "departure_date": "2027-02-17",
       "return_date": "2027-02-23",
       "days_left": 60,
       "trip_duration_days": 6,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": []
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "FUK",
-      "departure_date": "2027-03-14",
-      "return_date": "2027-03-18",
-      "days_left": 85,
-      "trip_duration_days": 4,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": []
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "FUK",
-      "departure_date": "2027-03-14",
-      "return_date": "2027-03-20",
-      "days_left": 85,
-      "trip_duration_days": 6,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": []
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "HND",
-      "departure_date": "2026-12-23",
-      "return_date": "2026-12-27",
-      "days_left": 4,
-      "trip_duration_days": 4,
       "currency_requested": "HKD"
     },
     "outbound_raw": [
@@ -1363,35 +639,129 @@
         ]
       },
       {
-        "price": 3067.0,
+        "price": 3104.0,
         "duration_mins": 0,
         "stops": 0,
         "raw_card_lines": [
-          "Los AngelesHonoluluJan 21 — Jan 27Nonstopfrom HK$3,067"
+          "Los AngelesHonoluluFeb 28 — Mar 9Nonstopfrom HK$3,104"
         ]
       }
     ],
-    "inbound_raw": []
+    "inbound_raw": [
+      {
+        "price": 1144.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "Chicago",
+          "Los Angeles",
+          "Feb 20 — Feb 27",
+          "Nonstop",
+          "from HK$1,144"
+        ]
+      },
+      {
+        "price": 1800.0,
+        "duration_mins": 0,
+        "stops": 1,
+        "raw_card_lines": [
+          "Chicago",
+          "San Francisco",
+          "Feb 20 — Feb 27",
+          "1 stop",
+          "from HK$1,800"
+        ]
+      },
+      {
+        "price": 1134.0,
+        "duration_mins": 0,
+        "stops": 1,
+        "raw_card_lines": [
+          "Chicago",
+          "Las Vegas",
+          "Feb 6 — Feb 13",
+          "1 stop",
+          "from HK$1,134"
+        ]
+      },
+      {
+        "price": 337.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "DallasLas VegasJan 28 — Feb 3Nonstopfrom HK$337"
+        ]
+      },
+      {
+        "price": 856.0,
+        "duration_mins": 0,
+        "stops": 91,
+        "raw_card_lines": [
+          "DallasLos AngelesFeb 1 — Feb 91 stopfrom HK$856"
+        ]
+      },
+      {
+        "price": 298.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "DallasDenverFeb 27 — Mar 6Nonstopfrom HK$298"
+        ]
+      },
+      {
+        "price": 962.0,
+        "duration_mins": 0,
+        "stops": 31,
+        "raw_card_lines": [
+          "AtlantaLas VegasJan 28 — Feb 31 stopfrom HK$962"
+        ]
+      },
+      {
+        "price": 1479.0,
+        "duration_mins": 0,
+        "stops": 91,
+        "raw_card_lines": [
+          "AtlantaLos AngelesFeb 1 — Feb 91 stopfrom HK$1,479"
+        ]
+      },
+      {
+        "price": 298.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "AtlantaTampaJan 23 — Jan 30Nonstopfrom HK$298"
+        ]
+      },
+      {
+        "price": 298.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "Los AngelesSan FranciscoJan 23 — Jan 30Nonstopfrom HK$298"
+        ]
+      },
+      {
+        "price": 431.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "Los AngelesLas VegasJan 11 — Jan 19Nonstopfrom HK$431"
+        ]
+      },
+      {
+        "price": 3104.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "Los AngelesHonoluluFeb 28 — Mar 9Nonstopfrom HK$3,104"
+        ]
+      }
+    ]
   },
   {
     "meta": {
       "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "HND",
-      "departure_date": "2026-12-28",
-      "return_date": "2027-01-01",
-      "days_left": 9,
-      "trip_duration_days": 4,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": []
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
+      "scrape_timestamp": "2026-12-19T17:51:38.685648+08:00",
       "origin": "HKG",
       "destination": "HND",
       "departure_date": "2026-12-29",
@@ -1406,359 +776,7 @@
   {
     "meta": {
       "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "HND",
-      "departure_date": "2027-01-09",
-      "return_date": "2027-01-13",
-      "days_left": 21,
-      "trip_duration_days": 4,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": [
-      {
-        "price": 1415.0,
-        "duration_mins": 315,
-        "stops": 0,
-        "raw_card_lines": [
-          "1:55 AM",
-          "–",
-          "6:10 AM",
-          "Hong Kong Express",
-          "5 hr 15 min",
-          "HND–HKG",
-          "Nonstop",
-          "223 kg CO2e",
-          "-21% emissions",
-          "HK$1,415"
-        ]
-      },
-      {
-        "price": 1415.0,
-        "duration_mins": 315,
-        "stops": 0,
-        "raw_card_lines": [
-          "6:35 AM",
-          "–",
-          "10:50 AM",
-          "Hong Kong Express",
-          "5 hr 15 min",
-          "HND–HKG",
-          "Nonstop",
-          "223 kg CO2e",
-          "-21% emissions",
-          "HK$1,415"
-        ]
-      },
-      {
-        "price": 1415.0,
-        "duration_mins": 320,
-        "stops": 0,
-        "raw_card_lines": [
-          "11:55 PM",
-          "–",
-          "4:15 AM+1",
-          "Hong Kong Express",
-          "5 hr 20 min",
-          "HND–HKG",
-          "Nonstop",
-          "223 kg CO2e",
-          "-21% emissions",
-          "HK$1,415"
-        ]
-      },
-      {
-        "price": 3002.0,
-        "duration_mins": 1240,
-        "stops": 1,
-        "raw_card_lines": [
-          "5:00 AM",
-          "–",
-          "12:40 AM+1",
-          "Trinity Airways",
-          "20 hr 40 min",
-          "HND–HKG",
-          "1 stop",
-          "14 hr 20 min PUS",
-          "328 kg CO2e",
-          "+15% emissions",
-          "HK$3,002"
-        ]
-      },
-      {
-        "price": 3218.0,
-        "duration_mins": 1330,
-        "stops": 1,
-        "raw_card_lines": [
-          "3:40 PM",
-          "–",
-          "12:50 PM+1",
-          "China Southern",
-          "22 hr 10 min",
-          "HND–HKG",
-          "1 stop",
-          "14 hr 25 min PKX",
-          "405 kg CO2e",
-          "+43% emissions",
-          "HK$3,218"
-        ]
-      },
-      {
-        "price": 3279.0,
-        "duration_mins": 640,
-        "stops": 1,
-        "raw_card_lines": [
-          "10:25 AM",
-          "–",
-          "8:05 PM",
-          "EVA Air",
-          "10 hr 40 min",
-          "HND–HKG",
-          "1 stop",
-          "Change of airport",
-          "277 kg CO2e",
-          "Avg emissions",
-          "HK$3,279"
-        ]
-      },
-      {
-        "price": 3471.0,
-        "duration_mins": 675,
-        "stops": 1,
-        "raw_card_lines": [
-          "12:25 PM",
-          "–",
-          "10:40 PM",
-          "Korean Air",
-          "11 hr 15 min",
-          "HND–HKG",
-          "1 stop",
-          "Change of airport",
-          "315 kg CO2e",
-          "+11% emissions",
-          "HK$3,471"
-        ]
-      },
-      {
-        "price": 4961.0,
-        "duration_mins": 315,
-        "stops": 0,
-        "raw_card_lines": [
-          "10:10 AM",
-          "–",
-          "2:25 PM",
-          "Cathay PacificJAL",
-          "5 hr 15 min",
-          "HND–HKG",
-          "Nonstop",
-          "233 kg CO2e",
-          "-18% emissions",
-          "HK$4,961"
-        ]
-      },
-      {
-        "price": 4961.0,
-        "duration_mins": 315,
-        "stops": 0,
-        "raw_card_lines": [
-          "4:00 PM",
-          "–",
-          "8:15 PM",
-          "Cathay PacificJAL",
-          "5 hr 15 min",
-          "HND–HKG",
-          "Nonstop",
-          "287 kg CO2e",
-          "Avg emissions",
-          "HK$4,961"
-        ]
-      },
-      {
-        "price": 6249.0,
-        "duration_mins": 315,
-        "stops": 0,
-        "raw_card_lines": [
-          "9:35 AM",
-          "–",
-          "1:50 PM",
-          "JALCathay Pacific",
-          "5 hr 15 min",
-          "HND–HKG",
-          "Nonstop",
-          "277 kg CO2e",
-          "Avg emissions",
-          "HK$6,249"
-        ]
-      },
-      {
-        "price": 8095.0,
-        "duration_mins": 300,
-        "stops": 0,
-        "raw_card_lines": [
-          "1:45 AM",
-          "–",
-          "5:45 AM",
-          "ANA",
-          "5 hr",
-          "HND–HKG",
-          "Nonstop",
-          "972 kg CO2e",
-          "+242% emissions",
-          "HK$8,095",
-          "Business Class"
-        ]
-      },
-      {
-        "price": 8337.0,
-        "duration_mins": 305,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:50 AM",
-          "–",
-          "12:55 PM",
-          "ANA",
-          "5 hr 5 min",
-          "HND–HKG",
-          "Nonstop",
-          "1,275 kg CO2e",
-          "+349% emissions",
-          "HK$8,337",
-          "Business Class"
-        ]
-      },
-      {
-        "price": 1415.0,
-        "duration_mins": 315,
-        "stops": 0,
-        "raw_card_lines": [
-          "1:55 AM1:55 AM on Wed, Jan 13 – 6:10 AM6:10 AM on Wed, Jan 13Hong Kong Express5 hr 15 minHNDHaneda Airport–HKGHong Kong International AirportNonstop223 kg CO2e-21% emissions-21% emissionsHK$1,415DepartureWed, Jan 13223 kg CO2e-21% emissions-21% emissionsHK$1,4151:55 AMHND6:10 AMHKGHK$1,415NonstopNonstop5 hr 15 minHong Kong Express223 kg CO2e-21% emissions-21% emissions"
-        ]
-      },
-      {
-        "price": 1415.0,
-        "duration_mins": 315,
-        "stops": 0,
-        "raw_card_lines": [
-          "6:35 AM6:35 AM on Wed, Jan 13 – 10:50 AM10:50 AM on Wed, Jan 13Hong Kong Express5 hr 15 minHNDHaneda Airport–HKGHong Kong International AirportNonstop223 kg CO2e-21% emissions-21% emissionsHK$1,415DepartureWed, Jan 13223 kg CO2e-21% emissions-21% emissionsHK$1,4156:35 AMHND10:50 AMHKGHK$1,415NonstopNonstop5 hr 15 minHong Kong Express223 kg CO2e-21% emissions-21% emissions"
-        ]
-      },
-      {
-        "price": 1415.0,
-        "duration_mins": 320,
-        "stops": 0,
-        "raw_card_lines": [
-          "11:55 PM11:55 PM on Wed, Jan 13 – 4:15 AM+14:15 AM on Thu, Jan 14Hong Kong Express5 hr 20 minHNDHaneda Airport–HKGHong Kong International AirportNonstop223 kg CO2e-21% emissions-21% emissionsHK$1,415DepartureWed, Jan 13223 kg CO2e-21% emissions-21% emissionsHK$1,41511:55 PMHND4:15 AM+1HKGHK$1,415NonstopNonstop5 hr 20 minHong Kong Express223 kg CO2e-21% emissions-21% emissions"
-        ]
-      },
-      {
-        "price": 3002.0,
-        "duration_mins": 1240,
-        "stops": 1,
-        "raw_card_lines": [
-          "5:00 AM5:00 AM on Wed, Jan 13 – 12:40 AM+112:40 AM on Thu, Jan 14Trinity Airways20 hr 40 minHNDHaneda Airport–HKGHong Kong International Airport1 stop14 hr 20 min layoverLong layover14 hr 20 min PUSGimhae International Airport328 kg CO2e+15% emissions+15% emissionsHK$3,002DepartureWed, Jan 13328 kg CO2e+15% emissions+15% emissionsHK$3,0025:00 AMHND12:40 AM+1HKGHK$3,0021 stop in PUS1 stop20 hr 40 minTrinity Airways328 kg CO2e+15% emissions+15% emissions"
-        ]
-      },
-      {
-        "price": 3218.0,
-        "duration_mins": 1330,
-        "stops": 1,
-        "raw_card_lines": [
-          "3:40 PM3:40 PM on Wed, Jan 13 – 12:50 PM+112:50 PM on Thu, Jan 14China Southern22 hr 10 minHNDHaneda Airport–HKGHong Kong International Airport1 stop14 hr 25 min layoverLong layover14 hr 25 min PKXBeijing Daxing International Airport405 kg CO2e+43% emissions+43% emissionsHK$3,218DepartureWed, Jan 13405 kg CO2e+43% emissions+43% emissionsHK$3,2183:40 PMHND12:50 PM+1HKGHK$3,2181 stop in PKX1 stop22 hr 10 minChina Southern405 kg CO2e+43% emissions+43% emissions"
-        ]
-      },
-      {
-        "price": 3279.0,
-        "duration_mins": 640,
-        "stops": 1,
-        "raw_card_lines": [
-          "10:25 AM10:25 AM on Wed, Jan 13 – 8:05 PM8:05 PM on Wed, Jan 13EVA Air10 hr 40 minHNDHaneda Airport–HKGHong Kong International Airport1 stop4 hr 45 min layoverTransfer from TSA to TPEChange of airport277 kg CO2eAvg emissionsAvg emissionsHK$3,279DepartureWed, Jan 13277 kg CO2eAvg emissionsAvg emissionsHK$3,27910:25 AMHND8:05 PMHKGHK$3,2791 stop in TPE1 stop10 hr 40 minEVA Air277 kg CO2eAvg emissionsAvg emissions"
-        ]
-      },
-      {
-        "price": 3471.0,
-        "duration_mins": 675,
-        "stops": 1,
-        "raw_card_lines": [
-          "12:25 PM12:25 PM on Wed, Jan 13 – 10:40 PM10:40 PM on Wed, Jan 13Korean Air11 hr 15 minHNDHaneda Airport–HKGHong Kong International Airport1 stop4 hr 25 min layoverTransfer from GMP to ICNChange of airport315 kg CO2e+11% emissions+11% emissionsHK$3,471DepartureWed, Jan 13315 kg CO2e+11% emissions+11% emissionsHK$3,47112:25 PMHND10:40 PMHKGHK$3,4711 stop in ICN1 stop11 hr 15 minKorean Air315 kg CO2e+11% emissions+11% emissions"
-        ]
-      },
-      {
-        "price": 4961.0,
-        "duration_mins": 315,
-        "stops": 0,
-        "raw_card_lines": [
-          "10:10 AM10:10 AM on Wed, Jan 13 – 2:25 PM2:25 PM on Wed, Jan 13Cathay PacificJAL5 hr 15 minHNDHaneda Airport–HKGHong Kong International AirportNonstop233 kg CO2e-18% emissions-18% emissionsHK$4,961DepartureWed, Jan 13233 kg CO2e-18% emissions-18% emissionsHK$4,96110:10 AMHND2:25 PMHKGHK$4,961NonstopNonstop5 hr 15 minCathay PacificJAL233 kg CO2e-18% emissions-18% emissions"
-        ]
-      },
-      {
-        "price": 4961.0,
-        "duration_mins": 315,
-        "stops": 0,
-        "raw_card_lines": [
-          "4:00 PM4:00 PM on Wed, Jan 13 – 8:15 PM8:15 PM on Wed, Jan 13Cathay PacificJAL5 hr 15 minHNDHaneda Airport–HKGHong Kong International AirportNonstop287 kg CO2eAvg emissionsAvg emissionsHK$4,961DepartureWed, Jan 13287 kg CO2eAvg emissionsAvg emissionsHK$4,9614:00 PMHND8:15 PMHKGHK$4,961NonstopNonstop5 hr 15 minCathay PacificJAL287 kg CO2eAvg emissionsAvg emissions"
-        ]
-      },
-      {
-        "price": 6249.0,
-        "duration_mins": 315,
-        "stops": 0,
-        "raw_card_lines": [
-          "9:35 AM9:35 AM on Wed, Jan 13 – 1:50 PM1:50 PM on Wed, Jan 13JALCathay Pacific5 hr 15 minHNDHaneda Airport–HKGHong Kong International AirportNonstop277 kg CO2eAvg emissionsAvg emissionsHK$6,249DepartureWed, Jan 13277 kg CO2eAvg emissionsAvg emissionsHK$6,2499:35 AMHND1:50 PMHKGHK$6,249NonstopNonstop5 hr 15 minJALCathay Pacific277 kg CO2eAvg emissionsAvg emissions"
-        ]
-      },
-      {
-        "price": 8095.0,
-        "duration_mins": 300,
-        "stops": 0,
-        "raw_card_lines": [
-          "1:45 AM1:45 AM on Wed, Jan 13 – 5:45 AM5:45 AM on Wed, Jan 13ANA5 hrHNDHaneda Airport–HKGHong Kong International AirportNonstop972 kg CO2e+242% emissions+242% emissionsHK$8,095Business ClassDepartureWed, Jan 13972 kg CO2e+242% emissions+242% emissionsHK$8,0951:45 AMHND5:45 AMHKGBusiness ClassHK$8,095NonstopNonstop5 hrANA972 kg CO2e+242% emissions+242% emissions"
-        ]
-      },
-      {
-        "price": 8337.0,
-        "duration_mins": 305,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:50 AM8:50 AM on Wed, Jan 13 – 12:55 PM12:55 PM on Wed, Jan 13ANA5 hr 5 minHNDHaneda Airport–HKGHong Kong International AirportNonstop1,275 kg CO2e+349% emissions+349% emissionsHK$8,337Business ClassDepartureWed, Jan 131,275 kg CO2e+349% emissions+349% emissionsHK$8,3378:50 AMHND12:55 PMHKGBusiness ClassHK$8,337NonstopNonstop5 hr 5 minANA1,275 kg CO2e+349% emissions+349% emissions"
-        ]
-      }
-    ]
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "HND",
-      "departure_date": "2027-01-12",
-      "return_date": "2027-01-18",
-      "days_left": 24,
-      "trip_duration_days": 6,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": []
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "HND",
-      "departure_date": "2027-02-02",
-      "return_date": "2027-02-06",
-      "days_left": 45,
-      "trip_duration_days": 4,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": []
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
+      "scrape_timestamp": "2026-12-19T17:51:38.685648+08:00",
       "origin": "HKG",
       "destination": "HND",
       "departure_date": "2027-03-09",
@@ -1773,54 +791,242 @@
   {
     "meta": {
       "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
+      "scrape_timestamp": "2026-12-19T17:51:38.685648+08:00",
       "origin": "HKG",
-      "destination": "KIX",
-      "departure_date": "2026-12-29",
-      "return_date": "2027-01-02",
-      "days_left": 10,
+      "destination": "NRT",
+      "departure_date": "2026-12-22",
+      "return_date": "2026-12-26",
+      "days_left": 3,
       "trip_duration_days": 4,
       "currency_requested": "HKD"
     },
-    "outbound_raw": [],
-    "inbound_raw": []
+    "outbound_raw": [
+      {
+        "price": 1144.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "Chicago",
+          "Los Angeles",
+          "Feb 20 — Feb 27",
+          "Nonstop",
+          "from HK$1,144"
+        ]
+      },
+      {
+        "price": 1800.0,
+        "duration_mins": 0,
+        "stops": 1,
+        "raw_card_lines": [
+          "Chicago",
+          "San Francisco",
+          "Feb 20 — Feb 27",
+          "1 stop",
+          "from HK$1,800"
+        ]
+      },
+      {
+        "price": 1134.0,
+        "duration_mins": 0,
+        "stops": 1,
+        "raw_card_lines": [
+          "Chicago",
+          "Las Vegas",
+          "Feb 6 — Feb 13",
+          "1 stop",
+          "from HK$1,134"
+        ]
+      },
+      {
+        "price": 337.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "DallasLas VegasJan 28 — Feb 3Nonstopfrom HK$337"
+        ]
+      },
+      {
+        "price": 856.0,
+        "duration_mins": 0,
+        "stops": 91,
+        "raw_card_lines": [
+          "DallasLos AngelesFeb 1 — Feb 91 stopfrom HK$856"
+        ]
+      },
+      {
+        "price": 298.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "DallasDenverFeb 27 — Mar 6Nonstopfrom HK$298"
+        ]
+      },
+      {
+        "price": 962.0,
+        "duration_mins": 0,
+        "stops": 31,
+        "raw_card_lines": [
+          "AtlantaLas VegasJan 28 — Feb 31 stopfrom HK$962"
+        ]
+      },
+      {
+        "price": 1479.0,
+        "duration_mins": 0,
+        "stops": 91,
+        "raw_card_lines": [
+          "AtlantaLos AngelesFeb 1 — Feb 91 stopfrom HK$1,479"
+        ]
+      },
+      {
+        "price": 298.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "AtlantaTampaJan 23 — Jan 30Nonstopfrom HK$298"
+        ]
+      },
+      {
+        "price": 298.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "Los AngelesSan FranciscoJan 23 — Jan 30Nonstopfrom HK$298"
+        ]
+      },
+      {
+        "price": 431.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "Los AngelesLas VegasJan 11 — Jan 19Nonstopfrom HK$431"
+        ]
+      },
+      {
+        "price": 3104.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "Los AngelesHonoluluFeb 28 — Mar 9Nonstopfrom HK$3,104"
+        ]
+      }
+    ],
+    "inbound_raw": [
+      {
+        "price": 1144.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "Chicago",
+          "Los Angeles",
+          "Feb 20 — Feb 27",
+          "Nonstop",
+          "from HK$1,144"
+        ]
+      },
+      {
+        "price": 1800.0,
+        "duration_mins": 0,
+        "stops": 1,
+        "raw_card_lines": [
+          "Chicago",
+          "San Francisco",
+          "Feb 20 — Feb 27",
+          "1 stop",
+          "from HK$1,800"
+        ]
+      },
+      {
+        "price": 1134.0,
+        "duration_mins": 0,
+        "stops": 1,
+        "raw_card_lines": [
+          "Chicago",
+          "Las Vegas",
+          "Feb 6 — Feb 13",
+          "1 stop",
+          "from HK$1,134"
+        ]
+      },
+      {
+        "price": 337.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "DallasLas VegasJan 28 — Feb 3Nonstopfrom HK$337"
+        ]
+      },
+      {
+        "price": 856.0,
+        "duration_mins": 0,
+        "stops": 91,
+        "raw_card_lines": [
+          "DallasLos AngelesFeb 1 — Feb 91 stopfrom HK$856"
+        ]
+      },
+      {
+        "price": 298.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "DallasDenverFeb 27 — Mar 6Nonstopfrom HK$298"
+        ]
+      },
+      {
+        "price": 962.0,
+        "duration_mins": 0,
+        "stops": 31,
+        "raw_card_lines": [
+          "AtlantaLas VegasJan 28 — Feb 31 stopfrom HK$962"
+        ]
+      },
+      {
+        "price": 1479.0,
+        "duration_mins": 0,
+        "stops": 91,
+        "raw_card_lines": [
+          "AtlantaLos AngelesFeb 1 — Feb 91 stopfrom HK$1,479"
+        ]
+      },
+      {
+        "price": 298.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "AtlantaTampaJan 23 — Jan 30Nonstopfrom HK$298"
+        ]
+      },
+      {
+        "price": 298.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "Los AngelesSan FranciscoJan 23 — Jan 30Nonstopfrom HK$298"
+        ]
+      },
+      {
+        "price": 431.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "Los AngelesLas VegasJan 11 — Jan 19Nonstopfrom HK$431"
+        ]
+      },
+      {
+        "price": 3104.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "Los AngelesHonoluluFeb 28 — Mar 9Nonstopfrom HK$3,104"
+        ]
+      }
+    ]
   },
   {
     "meta": {
       "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
+      "scrape_timestamp": "2026-12-19T17:51:38.685648+08:00",
       "origin": "HKG",
-      "destination": "KIX",
-      "departure_date": "2026-12-31",
-      "return_date": "2027-01-04",
-      "days_left": 12,
-      "trip_duration_days": 4,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": []
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "KIX",
-      "departure_date": "2027-01-02",
-      "return_date": "2027-01-08",
-      "days_left": 14,
-      "trip_duration_days": 6,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": []
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "KIX",
+      "destination": "NRT",
       "departure_date": "2027-01-15",
       "return_date": "2027-01-19",
       "days_left": 27,
@@ -1942,911 +1148,7 @@
   {
     "meta": {
       "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "KIX",
-      "departure_date": "2027-01-27",
-      "return_date": "2027-01-31",
-      "days_left": 39,
-      "trip_duration_days": 4,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": []
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "KIX",
-      "departure_date": "2027-02-17",
-      "return_date": "2027-02-21",
-      "days_left": 60,
-      "trip_duration_days": 4,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": []
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "NRT",
-      "departure_date": "2026-12-22",
-      "return_date": "2026-12-26",
-      "days_left": 3,
-      "trip_duration_days": 4,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": []
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "NRT",
-      "departure_date": "2026-12-26",
-      "return_date": "2027-01-01",
-      "days_left": 7,
-      "trip_duration_days": 6,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": []
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "NRT",
-      "departure_date": "2026-12-27",
-      "return_date": "2026-12-31",
-      "days_left": 8,
-      "trip_duration_days": 4,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": []
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "NRT",
-      "departure_date": "2026-12-30",
-      "return_date": "2027-01-03",
-      "days_left": 11,
-      "trip_duration_days": 4,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": []
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "NRT",
-      "departure_date": "2027-01-01",
-      "return_date": "2027-01-07",
-      "days_left": 13,
-      "trip_duration_days": 6,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": [
-      {
-        "price": 1145.0,
-        "duration_mins": 315,
-        "stops": 0,
-        "raw_card_lines": [
-          "7:30 PM",
-          "–",
-          "11:45 PM",
-          "Jetstar",
-          "5 hr 15 min",
-          "NRT–HKG",
-          "Nonstop",
-          "228 kg CO2e",
-          "-20% emissions",
-          "HK$1,145",
-          "Avoids as much CO2e as 3,409 trees absorb in a day"
-        ]
-      },
-      {
-        "price": 1269.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:05 PM",
-          "–",
-          "12:30 AM+1",
-          "Hong Kong Express",
-          "5 hr 25 min",
-          "NRT–HKG",
-          "Nonstop",
-          "229 kg CO2e",
-          "-19% emissions",
-          "HK$1,269"
-        ]
-      },
-      {
-        "price": 1757.0,
-        "duration_mins": 340,
-        "stops": 0,
-        "raw_card_lines": [
-          "3:10 PM",
-          "–",
-          "7:50 PM",
-          "Greater Bay Airlines",
-          "5 hr 40 min",
-          "NRT–HKG",
-          "Nonstop",
-          "285 kg CO2e",
-          "Avg emissions",
-          "HK$1,757"
-        ]
-      },
-      {
-        "price": 1269.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:15 AM",
-          "–",
-          "12:40 PM",
-          "Hong Kong Express",
-          "5 hr 25 min",
-          "NRT–HKG",
-          "Nonstop",
-          "229 kg CO2e",
-          "-19% emissions",
-          "HK$1,269"
-        ]
-      },
-      {
-        "price": 1269.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:55 PM",
-          "–",
-          "1:20 AM+1",
-          "Hong Kong Express",
-          "5 hr 25 min",
-          "NRT–HKG",
-          "Nonstop",
-          "229 kg CO2e",
-          "-19% emissions",
-          "HK$1,269"
-        ]
-      },
-      {
-        "price": 1414.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "7:00 PM",
-          "–",
-          "11:25 PM",
-          "Hong Kong Express",
-          "5 hr 25 min",
-          "NRT–HKG",
-          "Nonstop",
-          "229 kg CO2e",
-          "-19% emissions",
-          "HK$1,414"
-        ]
-      },
-      {
-        "price": 1772.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "3:25 PM",
-          "–",
-          "7:50 PM",
-          "Hong Kong Express",
-          "5 hr 25 min",
-          "NRT–HKG",
-          "Nonstop",
-          "229 kg CO2e",
-          "-19% emissions",
-          "HK$1,772"
-        ]
-      },
-      {
-        "price": 1772.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "4:55 PM",
-          "–",
-          "9:20 PM",
-          "Hong Kong Express",
-          "5 hr 25 min",
-          "NRT–HKG",
-          "Nonstop",
-          "229 kg CO2e",
-          "-19% emissions",
-          "HK$1,772"
-        ]
-      },
-      {
-        "price": 3642.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "6:30 PM",
-          "–",
-          "10:55 PM",
-          "JALCathay Pacific",
-          "5 hr 25 min",
-          "NRT–HKG",
-          "Nonstop",
-          "321 kg CO2e",
-          "+13% emissions",
-          "HK$3,642"
-        ]
-      },
-      {
-        "price": 4040.0,
-        "duration_mins": 335,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:50 AM",
-          "–",
-          "1:25 PM",
-          "Cathay PacificJAL",
-          "5 hr 35 min",
-          "NRT–HKG",
-          "Nonstop",
-          "254 kg CO2e",
-          "-11% emissions",
-          "HK$4,040"
-        ]
-      },
-      {
-        "price": 4040.0,
-        "duration_mins": 330,
-        "stops": 0,
-        "raw_card_lines": [
-          "2:25 PM",
-          "–",
-          "6:55 PM",
-          "Cathay PacificJAL",
-          "5 hr 30 min",
-          "NRT–HKG",
-          "Nonstop",
-          "270 kg CO2e",
-          "Avg emissions",
-          "HK$4,040"
-        ]
-      },
-      {
-        "price": 4040.0,
-        "duration_mins": 320,
-        "stops": 0,
-        "raw_card_lines": [
-          "4:50 PM",
-          "–",
-          "9:10 PM",
-          "Cathay PacificJAL",
-          "5 hr 20 min",
-          "NRT–HKG",
-          "Nonstop",
-          "240 kg CO2e",
-          "-15% emissions",
-          "HK$4,040"
-        ]
-      },
-      {
-        "price": 4040.0,
-        "duration_mins": 320,
-        "stops": 0,
-        "raw_card_lines": [
-          "6:10 PM",
-          "–",
-          "10:30 PM",
-          "Cathay PacificJAL",
-          "5 hr 20 min",
-          "NRT–HKG",
-          "Nonstop",
-          "240 kg CO2e",
-          "-15% emissions",
-          "HK$4,040"
-        ]
-      },
-      {
-        "price": 4040.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "9:35 PM",
-          "–",
-          "2:00 AM+1",
-          "Cathay PacificJAL",
-          "5 hr 25 min",
-          "NRT–HKG",
-          "Nonstop",
-          "276 kg CO2e",
-          "Avg emissions",
-          "HK$4,040"
-        ]
-      },
-      {
-        "price": 8153.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "6:25 PM",
-          "–",
-          "10:50 PM",
-          "ANAOperated by Air Japan",
-          "5 hr 25 min",
-          "NRT–HKG",
-          "Nonstop",
-          "250 kg CO2e",
-          "-12% emissions",
-          "HK$8,153"
-        ]
-      },
-      {
-        "price": 1145.0,
-        "duration_mins": 315,
-        "stops": 0,
-        "raw_card_lines": [
-          "7:30 PM7:30 PM on Thu, Jan 7 – 11:45 PM11:45 PM on Thu, Jan 7Jetstar5 hr 15 minNRTNarita International Airport–HKGHong Kong International AirportNonstop228 kg CO2e-20% emissions-20% emissionsHK$1,145DepartureThu, Jan 7228 kg CO2e-20% emissions-20% emissionsHK$1,1457:30 PMNRT11:45 PMHKGHK$1,145NonstopNonstop5 hr 15 minJetstar228 kg CO2e-20% emissions-20% emissionsAvoids as much CO2e as 3,409 trees absorb in a day"
-        ]
-      },
-      {
-        "price": 1269.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:05 PM8:05 PM on Thu, Jan 7 – 12:30 AM+112:30 AM on Fri, Jan 8Hong Kong Express5 hr 25 minNRTNarita International Airport–HKGHong Kong International AirportNonstop229 kg CO2e-19% emissions-19% emissionsHK$1,269DepartureThu, Jan 7229 kg CO2e-19% emissions-19% emissionsHK$1,2698:05 PMNRT12:30 AM+1HKGHK$1,269NonstopNonstop5 hr 25 minHong Kong Express229 kg CO2e-19% emissions-19% emissions"
-        ]
-      },
-      {
-        "price": 1757.0,
-        "duration_mins": 340,
-        "stops": 0,
-        "raw_card_lines": [
-          "3:10 PM3:10 PM on Thu, Jan 7 – 7:50 PM7:50 PM on Thu, Jan 7Greater Bay Airlines5 hr 40 minNRTNarita International Airport–HKGHong Kong International AirportNonstop285 kg CO2eAvg emissionsAvg emissionsHK$1,757DepartureThu, Jan 7285 kg CO2eAvg emissionsAvg emissionsHK$1,7573:10 PMNRT7:50 PMHKGHK$1,757NonstopNonstop5 hr 40 minGreater Bay Airlines285 kg CO2eAvg emissionsAvg emissions"
-        ]
-      },
-      {
-        "price": 1269.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:15 AM8:15 AM on Thu, Jan 7 – 12:40 PM12:40 PM on Thu, Jan 7Hong Kong Express5 hr 25 minNRTNarita International Airport–HKGHong Kong International AirportNonstop229 kg CO2e-19% emissions-19% emissionsHK$1,269DepartureThu, Jan 7229 kg CO2e-19% emissions-19% emissionsHK$1,2698:15 AMNRT12:40 PMHKGHK$1,269NonstopNonstop5 hr 25 minHong Kong Express229 kg CO2e-19% emissions-19% emissions"
-        ]
-      },
-      {
-        "price": 1269.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:55 PM8:55 PM on Thu, Jan 7 – 1:20 AM+11:20 AM on Fri, Jan 8Hong Kong Express5 hr 25 minNRTNarita International Airport–HKGHong Kong International AirportNonstop229 kg CO2e-19% emissions-19% emissionsHK$1,269DepartureThu, Jan 7229 kg CO2e-19% emissions-19% emissionsHK$1,2698:55 PMNRT1:20 AM+1HKGHK$1,269NonstopNonstop5 hr 25 minHong Kong Express229 kg CO2e-19% emissions-19% emissions"
-        ]
-      },
-      {
-        "price": 1414.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "7:00 PM7:00 PM on Thu, Jan 7 – 11:25 PM11:25 PM on Thu, Jan 7Hong Kong Express5 hr 25 minNRTNarita International Airport–HKGHong Kong International AirportNonstop229 kg CO2e-19% emissions-19% emissionsHK$1,414DepartureThu, Jan 7229 kg CO2e-19% emissions-19% emissionsHK$1,4147:00 PMNRT11:25 PMHKGHK$1,414NonstopNonstop5 hr 25 minHong Kong Express229 kg CO2e-19% emissions-19% emissions"
-        ]
-      },
-      {
-        "price": 1772.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "3:25 PM3:25 PM on Thu, Jan 7 – 7:50 PM7:50 PM on Thu, Jan 7Hong Kong Express5 hr 25 minNRTNarita International Airport–HKGHong Kong International AirportNonstop229 kg CO2e-19% emissions-19% emissionsHK$1,772DepartureThu, Jan 7229 kg CO2e-19% emissions-19% emissionsHK$1,7723:25 PMNRT7:50 PMHKGHK$1,772NonstopNonstop5 hr 25 minHong Kong Express229 kg CO2e-19% emissions-19% emissions"
-        ]
-      },
-      {
-        "price": 1772.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "4:55 PM4:55 PM on Thu, Jan 7 – 9:20 PM9:20 PM on Thu, Jan 7Hong Kong Express5 hr 25 minNRTNarita International Airport–HKGHong Kong International AirportNonstop229 kg CO2e-19% emissions-19% emissionsHK$1,772DepartureThu, Jan 7229 kg CO2e-19% emissions-19% emissionsHK$1,7724:55 PMNRT9:20 PMHKGHK$1,772NonstopNonstop5 hr 25 minHong Kong Express229 kg CO2e-19% emissions-19% emissions"
-        ]
-      },
-      {
-        "price": 3642.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "6:30 PM6:30 PM on Thu, Jan 7 – 10:55 PM10:55 PM on Thu, Jan 7JALCathay Pacific5 hr 25 minNRTNarita International Airport–HKGHong Kong International AirportNonstop321 kg CO2e+13% emissions+13% emissionsHK$3,642DepartureThu, Jan 7321 kg CO2e+13% emissions+13% emissionsHK$3,6426:30 PMNRT10:55 PMHKGHK$3,642NonstopNonstop5 hr 25 minJALCathay Pacific321 kg CO2e+13% emissions+13% emissions"
-        ]
-      },
-      {
-        "price": 4040.0,
-        "duration_mins": 335,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:50 AM8:50 AM on Thu, Jan 7 – 1:25 PM1:25 PM on Thu, Jan 7Cathay PacificJAL5 hr 35 minNRTNarita International Airport–HKGHong Kong International AirportNonstop254 kg CO2e-11% emissions-11% emissionsHK$4,040DepartureThu, Jan 7254 kg CO2e-11% emissions-11% emissionsHK$4,0408:50 AMNRT1:25 PMHKGHK$4,040NonstopNonstop5 hr 35 minCathay PacificJAL254 kg CO2e-11% emissions-11% emissions"
-        ]
-      },
-      {
-        "price": 4040.0,
-        "duration_mins": 330,
-        "stops": 0,
-        "raw_card_lines": [
-          "2:25 PM2:25 PM on Thu, Jan 7 – 6:55 PM6:55 PM on Thu, Jan 7Cathay PacificJAL5 hr 30 minNRTNarita International Airport–HKGHong Kong International AirportNonstop270 kg CO2eAvg emissionsAvg emissionsHK$4,040DepartureThu, Jan 7270 kg CO2eAvg emissionsAvg emissionsHK$4,0402:25 PMNRT6:55 PMHKGHK$4,040NonstopNonstop5 hr 30 minCathay PacificJAL270 kg CO2eAvg emissionsAvg emissions"
-        ]
-      },
-      {
-        "price": 4040.0,
-        "duration_mins": 320,
-        "stops": 0,
-        "raw_card_lines": [
-          "4:50 PM4:50 PM on Thu, Jan 7 – 9:10 PM9:10 PM on Thu, Jan 7Cathay PacificJAL5 hr 20 minNRTNarita International Airport–HKGHong Kong International AirportNonstop240 kg CO2e-15% emissions-15% emissionsHK$4,040DepartureThu, Jan 7240 kg CO2e-15% emissions-15% emissionsHK$4,0404:50 PMNRT9:10 PMHKGHK$4,040NonstopNonstop5 hr 20 minCathay PacificJAL240 kg CO2e-15% emissions-15% emissions"
-        ]
-      },
-      {
-        "price": 4040.0,
-        "duration_mins": 320,
-        "stops": 0,
-        "raw_card_lines": [
-          "6:10 PM6:10 PM on Thu, Jan 7 – 10:30 PM10:30 PM on Thu, Jan 7Cathay PacificJAL5 hr 20 minNRTNarita International Airport–HKGHong Kong International AirportNonstop240 kg CO2e-15% emissions-15% emissionsHK$4,040DepartureThu, Jan 7240 kg CO2e-15% emissions-15% emissionsHK$4,0406:10 PMNRT10:30 PMHKGHK$4,040NonstopNonstop5 hr 20 minCathay PacificJAL240 kg CO2e-15% emissions-15% emissions"
-        ]
-      },
-      {
-        "price": 4040.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "9:35 PM9:35 PM on Thu, Jan 7 – 2:00 AM+12:00 AM on Fri, Jan 8Cathay PacificJAL5 hr 25 minNRTNarita International Airport–HKGHong Kong International AirportNonstop276 kg CO2eAvg emissionsAvg emissionsHK$4,040DepartureThu, Jan 7276 kg CO2eAvg emissionsAvg emissionsHK$4,0409:35 PMNRT2:00 AM+1HKGHK$4,040NonstopNonstop5 hr 25 minCathay PacificJAL276 kg CO2eAvg emissionsAvg emissions"
-        ]
-      },
-      {
-        "price": 8153.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "6:25 PM6:25 PM on Thu, Jan 7 – 10:50 PM10:50 PM on Thu, Jan 7ANAOperated by Air Japan5 hr 25 minNRTNarita International Airport–HKGHong Kong International AirportNonstop250 kg CO2e-12% emissions-12% emissionsHK$8,153DepartureThu, Jan 7250 kg CO2e-12% emissions-12% emissionsHK$8,1536:25 PMNRT10:50 PMHKGHK$8,153NonstopNonstop5 hr 25 minANAOperated by Air Japan250 kg CO2e-12% emissions-12% emissions"
-        ]
-      }
-    ]
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "NRT",
-      "departure_date": "2027-01-03",
-      "return_date": "2027-01-07",
-      "days_left": 15,
-      "trip_duration_days": 4,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": [
-      {
-        "price": 1145.0,
-        "duration_mins": 315,
-        "stops": 0,
-        "raw_card_lines": [
-          "7:30 PM",
-          "–",
-          "11:45 PM",
-          "Jetstar",
-          "5 hr 15 min",
-          "NRT–HKG",
-          "Nonstop",
-          "228 kg CO2e",
-          "-20% emissions",
-          "HK$1,145",
-          "Avoids as much CO2e as 3,409 trees absorb in a day"
-        ]
-      },
-      {
-        "price": 1269.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:05 PM",
-          "–",
-          "12:30 AM+1",
-          "Hong Kong Express",
-          "5 hr 25 min",
-          "NRT–HKG",
-          "Nonstop",
-          "229 kg CO2e",
-          "-19% emissions",
-          "HK$1,269"
-        ]
-      },
-      {
-        "price": 1757.0,
-        "duration_mins": 340,
-        "stops": 0,
-        "raw_card_lines": [
-          "3:10 PM",
-          "–",
-          "7:50 PM",
-          "Greater Bay Airlines",
-          "5 hr 40 min",
-          "NRT–HKG",
-          "Nonstop",
-          "285 kg CO2e",
-          "Avg emissions",
-          "HK$1,757"
-        ]
-      },
-      {
-        "price": 1269.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:15 AM",
-          "–",
-          "12:40 PM",
-          "Hong Kong Express",
-          "5 hr 25 min",
-          "NRT–HKG",
-          "Nonstop",
-          "229 kg CO2e",
-          "-19% emissions",
-          "HK$1,269"
-        ]
-      },
-      {
-        "price": 1269.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:55 PM",
-          "–",
-          "1:20 AM+1",
-          "Hong Kong Express",
-          "5 hr 25 min",
-          "NRT–HKG",
-          "Nonstop",
-          "229 kg CO2e",
-          "-19% emissions",
-          "HK$1,269"
-        ]
-      },
-      {
-        "price": 1414.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "7:00 PM",
-          "–",
-          "11:25 PM",
-          "Hong Kong Express",
-          "5 hr 25 min",
-          "NRT–HKG",
-          "Nonstop",
-          "229 kg CO2e",
-          "-19% emissions",
-          "HK$1,414"
-        ]
-      },
-      {
-        "price": 1772.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "3:25 PM",
-          "–",
-          "7:50 PM",
-          "Hong Kong Express",
-          "5 hr 25 min",
-          "NRT–HKG",
-          "Nonstop",
-          "229 kg CO2e",
-          "-19% emissions",
-          "HK$1,772"
-        ]
-      },
-      {
-        "price": 1772.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "4:55 PM",
-          "–",
-          "9:20 PM",
-          "Hong Kong Express",
-          "5 hr 25 min",
-          "NRT–HKG",
-          "Nonstop",
-          "229 kg CO2e",
-          "-19% emissions",
-          "HK$1,772"
-        ]
-      },
-      {
-        "price": 3642.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "6:30 PM",
-          "–",
-          "10:55 PM",
-          "JALCathay Pacific",
-          "5 hr 25 min",
-          "NRT–HKG",
-          "Nonstop",
-          "321 kg CO2e",
-          "+13% emissions",
-          "HK$3,642"
-        ]
-      },
-      {
-        "price": 4040.0,
-        "duration_mins": 335,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:50 AM",
-          "–",
-          "1:25 PM",
-          "Cathay PacificJAL",
-          "5 hr 35 min",
-          "NRT–HKG",
-          "Nonstop",
-          "254 kg CO2e",
-          "-11% emissions",
-          "HK$4,040"
-        ]
-      },
-      {
-        "price": 4040.0,
-        "duration_mins": 330,
-        "stops": 0,
-        "raw_card_lines": [
-          "2:25 PM",
-          "–",
-          "6:55 PM",
-          "Cathay PacificJAL",
-          "5 hr 30 min",
-          "NRT–HKG",
-          "Nonstop",
-          "270 kg CO2e",
-          "Avg emissions",
-          "HK$4,040"
-        ]
-      },
-      {
-        "price": 4040.0,
-        "duration_mins": 320,
-        "stops": 0,
-        "raw_card_lines": [
-          "4:50 PM",
-          "–",
-          "9:10 PM",
-          "Cathay PacificJAL",
-          "5 hr 20 min",
-          "NRT–HKG",
-          "Nonstop",
-          "240 kg CO2e",
-          "-15% emissions",
-          "HK$4,040"
-        ]
-      },
-      {
-        "price": 4040.0,
-        "duration_mins": 320,
-        "stops": 0,
-        "raw_card_lines": [
-          "6:10 PM",
-          "–",
-          "10:30 PM",
-          "Cathay PacificJAL",
-          "5 hr 20 min",
-          "NRT–HKG",
-          "Nonstop",
-          "240 kg CO2e",
-          "-15% emissions",
-          "HK$4,040"
-        ]
-      },
-      {
-        "price": 4040.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "9:35 PM",
-          "–",
-          "2:00 AM+1",
-          "Cathay PacificJAL",
-          "5 hr 25 min",
-          "NRT–HKG",
-          "Nonstop",
-          "276 kg CO2e",
-          "Avg emissions",
-          "HK$4,040"
-        ]
-      },
-      {
-        "price": 8153.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "6:25 PM",
-          "–",
-          "10:50 PM",
-          "ANAOperated by Air Japan",
-          "5 hr 25 min",
-          "NRT–HKG",
-          "Nonstop",
-          "250 kg CO2e",
-          "-12% emissions",
-          "HK$8,153"
-        ]
-      },
-      {
-        "price": 1145.0,
-        "duration_mins": 315,
-        "stops": 0,
-        "raw_card_lines": [
-          "7:30 PM7:30 PM on Thu, Jan 7 – 11:45 PM11:45 PM on Thu, Jan 7Jetstar5 hr 15 minNRTNarita International Airport–HKGHong Kong International AirportNonstop228 kg CO2e-20% emissions-20% emissionsHK$1,145DepartureThu, Jan 7228 kg CO2e-20% emissions-20% emissionsHK$1,1457:30 PMNRT11:45 PMHKGHK$1,145NonstopNonstop5 hr 15 minJetstar228 kg CO2e-20% emissions-20% emissionsAvoids as much CO2e as 3,409 trees absorb in a day"
-        ]
-      },
-      {
-        "price": 1269.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:05 PM8:05 PM on Thu, Jan 7 – 12:30 AM+112:30 AM on Fri, Jan 8Hong Kong Express5 hr 25 minNRTNarita International Airport–HKGHong Kong International AirportNonstop229 kg CO2e-19% emissions-19% emissionsHK$1,269DepartureThu, Jan 7229 kg CO2e-19% emissions-19% emissionsHK$1,2698:05 PMNRT12:30 AM+1HKGHK$1,269NonstopNonstop5 hr 25 minHong Kong Express229 kg CO2e-19% emissions-19% emissions"
-        ]
-      },
-      {
-        "price": 1757.0,
-        "duration_mins": 340,
-        "stops": 0,
-        "raw_card_lines": [
-          "3:10 PM3:10 PM on Thu, Jan 7 – 7:50 PM7:50 PM on Thu, Jan 7Greater Bay Airlines5 hr 40 minNRTNarita International Airport–HKGHong Kong International AirportNonstop285 kg CO2eAvg emissionsAvg emissionsHK$1,757DepartureThu, Jan 7285 kg CO2eAvg emissionsAvg emissionsHK$1,7573:10 PMNRT7:50 PMHKGHK$1,757NonstopNonstop5 hr 40 minGreater Bay Airlines285 kg CO2eAvg emissionsAvg emissions"
-        ]
-      },
-      {
-        "price": 1269.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:15 AM8:15 AM on Thu, Jan 7 – 12:40 PM12:40 PM on Thu, Jan 7Hong Kong Express5 hr 25 minNRTNarita International Airport–HKGHong Kong International AirportNonstop229 kg CO2e-19% emissions-19% emissionsHK$1,269DepartureThu, Jan 7229 kg CO2e-19% emissions-19% emissionsHK$1,2698:15 AMNRT12:40 PMHKGHK$1,269NonstopNonstop5 hr 25 minHong Kong Express229 kg CO2e-19% emissions-19% emissions"
-        ]
-      },
-      {
-        "price": 1269.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:55 PM8:55 PM on Thu, Jan 7 – 1:20 AM+11:20 AM on Fri, Jan 8Hong Kong Express5 hr 25 minNRTNarita International Airport–HKGHong Kong International AirportNonstop229 kg CO2e-19% emissions-19% emissionsHK$1,269DepartureThu, Jan 7229 kg CO2e-19% emissions-19% emissionsHK$1,2698:55 PMNRT1:20 AM+1HKGHK$1,269NonstopNonstop5 hr 25 minHong Kong Express229 kg CO2e-19% emissions-19% emissions"
-        ]
-      },
-      {
-        "price": 1414.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "7:00 PM7:00 PM on Thu, Jan 7 – 11:25 PM11:25 PM on Thu, Jan 7Hong Kong Express5 hr 25 minNRTNarita International Airport–HKGHong Kong International AirportNonstop229 kg CO2e-19% emissions-19% emissionsHK$1,414DepartureThu, Jan 7229 kg CO2e-19% emissions-19% emissionsHK$1,4147:00 PMNRT11:25 PMHKGHK$1,414NonstopNonstop5 hr 25 minHong Kong Express229 kg CO2e-19% emissions-19% emissions"
-        ]
-      },
-      {
-        "price": 1772.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "3:25 PM3:25 PM on Thu, Jan 7 – 7:50 PM7:50 PM on Thu, Jan 7Hong Kong Express5 hr 25 minNRTNarita International Airport–HKGHong Kong International AirportNonstop229 kg CO2e-19% emissions-19% emissionsHK$1,772DepartureThu, Jan 7229 kg CO2e-19% emissions-19% emissionsHK$1,7723:25 PMNRT7:50 PMHKGHK$1,772NonstopNonstop5 hr 25 minHong Kong Express229 kg CO2e-19% emissions-19% emissions"
-        ]
-      },
-      {
-        "price": 1772.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "4:55 PM4:55 PM on Thu, Jan 7 – 9:20 PM9:20 PM on Thu, Jan 7Hong Kong Express5 hr 25 minNRTNarita International Airport–HKGHong Kong International AirportNonstop229 kg CO2e-19% emissions-19% emissionsHK$1,772DepartureThu, Jan 7229 kg CO2e-19% emissions-19% emissionsHK$1,7724:55 PMNRT9:20 PMHKGHK$1,772NonstopNonstop5 hr 25 minHong Kong Express229 kg CO2e-19% emissions-19% emissions"
-        ]
-      },
-      {
-        "price": 3642.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "6:30 PM6:30 PM on Thu, Jan 7 – 10:55 PM10:55 PM on Thu, Jan 7JALCathay Pacific5 hr 25 minNRTNarita International Airport–HKGHong Kong International AirportNonstop321 kg CO2e+13% emissions+13% emissionsHK$3,642DepartureThu, Jan 7321 kg CO2e+13% emissions+13% emissionsHK$3,6426:30 PMNRT10:55 PMHKGHK$3,642NonstopNonstop5 hr 25 minJALCathay Pacific321 kg CO2e+13% emissions+13% emissions"
-        ]
-      },
-      {
-        "price": 4040.0,
-        "duration_mins": 335,
-        "stops": 0,
-        "raw_card_lines": [
-          "8:50 AM8:50 AM on Thu, Jan 7 – 1:25 PM1:25 PM on Thu, Jan 7Cathay PacificJAL5 hr 35 minNRTNarita International Airport–HKGHong Kong International AirportNonstop254 kg CO2e-11% emissions-11% emissionsHK$4,040DepartureThu, Jan 7254 kg CO2e-11% emissions-11% emissionsHK$4,0408:50 AMNRT1:25 PMHKGHK$4,040NonstopNonstop5 hr 35 minCathay PacificJAL254 kg CO2e-11% emissions-11% emissions"
-        ]
-      },
-      {
-        "price": 4040.0,
-        "duration_mins": 330,
-        "stops": 0,
-        "raw_card_lines": [
-          "2:25 PM2:25 PM on Thu, Jan 7 – 6:55 PM6:55 PM on Thu, Jan 7Cathay PacificJAL5 hr 30 minNRTNarita International Airport–HKGHong Kong International AirportNonstop270 kg CO2eAvg emissionsAvg emissionsHK$4,040DepartureThu, Jan 7270 kg CO2eAvg emissionsAvg emissionsHK$4,0402:25 PMNRT6:55 PMHKGHK$4,040NonstopNonstop5 hr 30 minCathay PacificJAL270 kg CO2eAvg emissionsAvg emissions"
-        ]
-      },
-      {
-        "price": 4040.0,
-        "duration_mins": 320,
-        "stops": 0,
-        "raw_card_lines": [
-          "4:50 PM4:50 PM on Thu, Jan 7 – 9:10 PM9:10 PM on Thu, Jan 7Cathay PacificJAL5 hr 20 minNRTNarita International Airport–HKGHong Kong International AirportNonstop240 kg CO2e-15% emissions-15% emissionsHK$4,040DepartureThu, Jan 7240 kg CO2e-15% emissions-15% emissionsHK$4,0404:50 PMNRT9:10 PMHKGHK$4,040NonstopNonstop5 hr 20 minCathay PacificJAL240 kg CO2e-15% emissions-15% emissions"
-        ]
-      },
-      {
-        "price": 4040.0,
-        "duration_mins": 320,
-        "stops": 0,
-        "raw_card_lines": [
-          "6:10 PM6:10 PM on Thu, Jan 7 – 10:30 PM10:30 PM on Thu, Jan 7Cathay PacificJAL5 hr 20 minNRTNarita International Airport–HKGHong Kong International AirportNonstop240 kg CO2e-15% emissions-15% emissionsHK$4,040DepartureThu, Jan 7240 kg CO2e-15% emissions-15% emissionsHK$4,0406:10 PMNRT10:30 PMHKGHK$4,040NonstopNonstop5 hr 20 minCathay PacificJAL240 kg CO2e-15% emissions-15% emissions"
-        ]
-      },
-      {
-        "price": 4040.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "9:35 PM9:35 PM on Thu, Jan 7 – 2:00 AM+12:00 AM on Fri, Jan 8Cathay PacificJAL5 hr 25 minNRTNarita International Airport–HKGHong Kong International AirportNonstop276 kg CO2eAvg emissionsAvg emissionsHK$4,040DepartureThu, Jan 7276 kg CO2eAvg emissionsAvg emissionsHK$4,0409:35 PMNRT2:00 AM+1HKGHK$4,040NonstopNonstop5 hr 25 minCathay PacificJAL276 kg CO2eAvg emissionsAvg emissions"
-        ]
-      },
-      {
-        "price": 8153.0,
-        "duration_mins": 325,
-        "stops": 0,
-        "raw_card_lines": [
-          "6:25 PM6:25 PM on Thu, Jan 7 – 10:50 PM10:50 PM on Thu, Jan 7ANAOperated by Air Japan5 hr 25 minNRTNarita International Airport–HKGHong Kong International AirportNonstop250 kg CO2e-12% emissions-12% emissionsHK$8,153DepartureThu, Jan 7250 kg CO2e-12% emissions-12% emissionsHK$8,1536:25 PMNRT10:50 PMHKGHK$8,153NonstopNonstop5 hr 25 minANAOperated by Air Japan250 kg CO2e-12% emissions-12% emissions"
-        ]
-      }
-    ]
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "NRT",
-      "departure_date": "2027-01-03",
-      "return_date": "2027-01-09",
-      "days_left": 15,
-      "trip_duration_days": 6,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": []
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "NRT",
-      "departure_date": "2027-01-15",
-      "return_date": "2027-01-19",
-      "days_left": 27,
-      "trip_duration_days": 4,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": []
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
+      "scrape_timestamp": "2026-12-19T17:51:38.685648+08:00",
       "origin": "HKG",
       "destination": "NRT",
       "departure_date": "2027-01-15",
@@ -2861,161 +1163,7 @@
   {
     "meta": {
       "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "NRT",
-      "departure_date": "2027-01-27",
-      "return_date": "2027-01-31",
-      "days_left": 39,
-      "trip_duration_days": 4,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": [
-      {
-        "price": 1144.0,
-        "duration_mins": 0,
-        "stops": 0,
-        "raw_card_lines": [
-          "Chicago",
-          "Los Angeles",
-          "Feb 20 — Feb 27",
-          "Nonstop",
-          "from HK$1,144"
-        ]
-      },
-      {
-        "price": 1800.0,
-        "duration_mins": 0,
-        "stops": 1,
-        "raw_card_lines": [
-          "Chicago",
-          "San Francisco",
-          "Feb 20 — Feb 27",
-          "1 stop",
-          "from HK$1,800"
-        ]
-      },
-      {
-        "price": 1134.0,
-        "duration_mins": 0,
-        "stops": 1,
-        "raw_card_lines": [
-          "Chicago",
-          "Las Vegas",
-          "Feb 6 — Feb 13",
-          "1 stop",
-          "from HK$1,134"
-        ]
-      },
-      {
-        "price": 337.0,
-        "duration_mins": 0,
-        "stops": 0,
-        "raw_card_lines": [
-          "DallasLas VegasJan 28 — Feb 3Nonstopfrom HK$337"
-        ]
-      },
-      {
-        "price": 856.0,
-        "duration_mins": 0,
-        "stops": 91,
-        "raw_card_lines": [
-          "DallasLos AngelesFeb 1 — Feb 91 stopfrom HK$856"
-        ]
-      },
-      {
-        "price": 298.0,
-        "duration_mins": 0,
-        "stops": 0,
-        "raw_card_lines": [
-          "DallasDenverFeb 27 — Mar 6Nonstopfrom HK$298"
-        ]
-      },
-      {
-        "price": 962.0,
-        "duration_mins": 0,
-        "stops": 31,
-        "raw_card_lines": [
-          "AtlantaLas VegasJan 28 — Feb 31 stopfrom HK$962"
-        ]
-      },
-      {
-        "price": 1479.0,
-        "duration_mins": 0,
-        "stops": 91,
-        "raw_card_lines": [
-          "AtlantaLos AngelesFeb 1 — Feb 91 stopfrom HK$1,479"
-        ]
-      },
-      {
-        "price": 298.0,
-        "duration_mins": 0,
-        "stops": 0,
-        "raw_card_lines": [
-          "AtlantaTampaJan 23 — Jan 30Nonstopfrom HK$298"
-        ]
-      },
-      {
-        "price": 298.0,
-        "duration_mins": 0,
-        "stops": 0,
-        "raw_card_lines": [
-          "Los AngelesSan FranciscoJan 23 — Jan 30Nonstopfrom HK$298"
-        ]
-      },
-      {
-        "price": 431.0,
-        "duration_mins": 0,
-        "stops": 0,
-        "raw_card_lines": [
-          "Los AngelesLas VegasJan 11 — Jan 19Nonstopfrom HK$431"
-        ]
-      },
-      {
-        "price": 3104.0,
-        "duration_mins": 0,
-        "stops": 0,
-        "raw_card_lines": [
-          "Los AngelesHonoluluFeb 28 — Mar 9Nonstopfrom HK$3,104"
-        ]
-      }
-    ]
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "NRT",
-      "departure_date": "2027-02-27",
-      "return_date": "2027-03-03",
-      "days_left": 70,
-      "trip_duration_days": 4,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": []
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
-      "origin": "HKG",
-      "destination": "NRT",
-      "departure_date": "2027-02-27",
-      "return_date": "2027-03-05",
-      "days_left": 70,
-      "trip_duration_days": 6,
-      "currency_requested": "HKD"
-    },
-    "outbound_raw": [],
-    "inbound_raw": []
-  },
-  {
-    "meta": {
-      "scrape_date": "2026-12-19",
-      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
+      "scrape_timestamp": "2026-12-19T17:51:38.685648+08:00",
       "origin": "HKG",
       "destination": "NRT",
       "departure_date": "2027-03-09",
