@@ -1,10 +1,10 @@
 {
   "scrape_date": "2026-12-19",
   "complete": false,
-  "attempted_combos": 63,
+  "attempted_combos": 65,
   "total_combos": 320,
-  "missing_outbound_count": 295,
-  "missing_outbound_ratio": 0.9219,
+  "missing_outbound_count": 294,
+  "missing_outbound_ratio": 0.9187,
   "missing_inbound_count": 298,
   "missing_outbound": [
     {
@@ -279,13 +279,6 @@
       "return_date": "2027-01-06",
       "days_left": 14,
       "trip_duration_days": 4
-    },
-    {
-      "destination": "CTS",
-      "departure_date": "2027-01-30",
-      "return_date": "2027-02-05",
-      "days_left": 42,
-      "trip_duration_days": 6
     },
     {
       "destination": "NRT",
