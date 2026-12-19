@@ -1,11 +1,11 @@
 {
   "scrape_date": "2026-12-19",
   "complete": false,
-  "attempted_combos": 60,
+  "attempted_combos": 63,
   "total_combos": 320,
-  "missing_outbound_count": 296,
-  "missing_outbound_ratio": 0.925,
-  "missing_inbound_count": 299,
+  "missing_outbound_count": 295,
+  "missing_outbound_ratio": 0.9219,
+  "missing_inbound_count": 298,
   "missing_outbound": [
     {
       "destination": "HND",
@@ -257,13 +257,6 @@
       "departure_date": "2026-12-31",
       "return_date": "2027-01-04",
       "days_left": 12,
-      "trip_duration_days": 4
-    },
-    {
-      "destination": "FUK",
-      "departure_date": "2027-02-17",
-      "return_date": "2027-02-21",
-      "days_left": 60,
       "trip_duration_days": 4
     },
     {
@@ -2352,13 +2345,6 @@
       "departure_date": "2026-12-31",
       "return_date": "2027-01-04",
       "days_left": 12,
-      "trip_duration_days": 4
-    },
-    {
-      "destination": "FUK",
-      "departure_date": "2027-02-17",
-      "return_date": "2027-02-21",
-      "days_left": 60,
       "trip_duration_days": 4
     },
     {
