@@ -174,6 +174,21 @@
       "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
       "origin": "HKG",
       "destination": "CTS",
+      "departure_date": "2027-01-24",
+      "return_date": "2027-01-30",
+      "days_left": 36,
+      "trip_duration_days": 6,
+      "currency_requested": "HKD"
+    },
+    "outbound_raw": [],
+    "inbound_raw": []
+  },
+  {
+    "meta": {
+      "scrape_date": "2026-12-19",
+      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
+      "origin": "HKG",
+      "destination": "CTS",
       "departure_date": "2027-01-27",
       "return_date": "2027-02-02",
       "days_left": 39,
@@ -1011,6 +1026,328 @@
     },
     "outbound_raw": [],
     "inbound_raw": []
+  },
+  {
+    "meta": {
+      "scrape_date": "2026-12-19",
+      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
+      "origin": "HKG",
+      "destination": "HND",
+      "departure_date": "2027-01-09",
+      "return_date": "2027-01-13",
+      "days_left": 21,
+      "trip_duration_days": 4,
+      "currency_requested": "HKD"
+    },
+    "outbound_raw": [],
+    "inbound_raw": [
+      {
+        "price": 1415.0,
+        "duration_mins": 315,
+        "stops": 0,
+        "raw_card_lines": [
+          "1:55 AM",
+          "–",
+          "6:10 AM",
+          "Hong Kong Express",
+          "5 hr 15 min",
+          "HND–HKG",
+          "Nonstop",
+          "223 kg CO2e",
+          "-21% emissions",
+          "HK$1,415"
+        ]
+      },
+      {
+        "price": 1415.0,
+        "duration_mins": 315,
+        "stops": 0,
+        "raw_card_lines": [
+          "6:35 AM",
+          "–",
+          "10:50 AM",
+          "Hong Kong Express",
+          "5 hr 15 min",
+          "HND–HKG",
+          "Nonstop",
+          "223 kg CO2e",
+          "-21% emissions",
+          "HK$1,415"
+        ]
+      },
+      {
+        "price": 1415.0,
+        "duration_mins": 320,
+        "stops": 0,
+        "raw_card_lines": [
+          "11:55 PM",
+          "–",
+          "4:15 AM+1",
+          "Hong Kong Express",
+          "5 hr 20 min",
+          "HND–HKG",
+          "Nonstop",
+          "223 kg CO2e",
+          "-21% emissions",
+          "HK$1,415"
+        ]
+      },
+      {
+        "price": 3002.0,
+        "duration_mins": 1240,
+        "stops": 1,
+        "raw_card_lines": [
+          "5:00 AM",
+          "–",
+          "12:40 AM+1",
+          "Trinity Airways",
+          "20 hr 40 min",
+          "HND–HKG",
+          "1 stop",
+          "14 hr 20 min PUS",
+          "328 kg CO2e",
+          "+15% emissions",
+          "HK$3,002"
+        ]
+      },
+      {
+        "price": 3218.0,
+        "duration_mins": 1330,
+        "stops": 1,
+        "raw_card_lines": [
+          "3:40 PM",
+          "–",
+          "12:50 PM+1",
+          "China Southern",
+          "22 hr 10 min",
+          "HND–HKG",
+          "1 stop",
+          "14 hr 25 min PKX",
+          "405 kg CO2e",
+          "+43% emissions",
+          "HK$3,218"
+        ]
+      },
+      {
+        "price": 3279.0,
+        "duration_mins": 640,
+        "stops": 1,
+        "raw_card_lines": [
+          "10:25 AM",
+          "–",
+          "8:05 PM",
+          "EVA Air",
+          "10 hr 40 min",
+          "HND–HKG",
+          "1 stop",
+          "Change of airport",
+          "277 kg CO2e",
+          "Avg emissions",
+          "HK$3,279"
+        ]
+      },
+      {
+        "price": 3471.0,
+        "duration_mins": 675,
+        "stops": 1,
+        "raw_card_lines": [
+          "12:25 PM",
+          "–",
+          "10:40 PM",
+          "Korean Air",
+          "11 hr 15 min",
+          "HND–HKG",
+          "1 stop",
+          "Change of airport",
+          "315 kg CO2e",
+          "+11% emissions",
+          "HK$3,471"
+        ]
+      },
+      {
+        "price": 4961.0,
+        "duration_mins": 315,
+        "stops": 0,
+        "raw_card_lines": [
+          "10:10 AM",
+          "–",
+          "2:25 PM",
+          "Cathay PacificJAL",
+          "5 hr 15 min",
+          "HND–HKG",
+          "Nonstop",
+          "233 kg CO2e",
+          "-18% emissions",
+          "HK$4,961"
+        ]
+      },
+      {
+        "price": 4961.0,
+        "duration_mins": 315,
+        "stops": 0,
+        "raw_card_lines": [
+          "4:00 PM",
+          "–",
+          "8:15 PM",
+          "Cathay PacificJAL",
+          "5 hr 15 min",
+          "HND–HKG",
+          "Nonstop",
+          "287 kg CO2e",
+          "Avg emissions",
+          "HK$4,961"
+        ]
+      },
+      {
+        "price": 6249.0,
+        "duration_mins": 315,
+        "stops": 0,
+        "raw_card_lines": [
+          "9:35 AM",
+          "–",
+          "1:50 PM",
+          "JALCathay Pacific",
+          "5 hr 15 min",
+          "HND–HKG",
+          "Nonstop",
+          "277 kg CO2e",
+          "Avg emissions",
+          "HK$6,249"
+        ]
+      },
+      {
+        "price": 8095.0,
+        "duration_mins": 300,
+        "stops": 0,
+        "raw_card_lines": [
+          "1:45 AM",
+          "–",
+          "5:45 AM",
+          "ANA",
+          "5 hr",
+          "HND–HKG",
+          "Nonstop",
+          "972 kg CO2e",
+          "+242% emissions",
+          "HK$8,095",
+          "Business Class"
+        ]
+      },
+      {
+        "price": 8337.0,
+        "duration_mins": 305,
+        "stops": 0,
+        "raw_card_lines": [
+          "8:50 AM",
+          "–",
+          "12:55 PM",
+          "ANA",
+          "5 hr 5 min",
+          "HND–HKG",
+          "Nonstop",
+          "1,275 kg CO2e",
+          "+349% emissions",
+          "HK$8,337",
+          "Business Class"
+        ]
+      },
+      {
+        "price": 1415.0,
+        "duration_mins": 315,
+        "stops": 0,
+        "raw_card_lines": [
+          "1:55 AM1:55 AM on Wed, Jan 13 – 6:10 AM6:10 AM on Wed, Jan 13Hong Kong Express5 hr 15 minHNDHaneda Airport–HKGHong Kong International AirportNonstop223 kg CO2e-21% emissions-21% emissionsHK$1,415DepartureWed, Jan 13223 kg CO2e-21% emissions-21% emissionsHK$1,4151:55 AMHND6:10 AMHKGHK$1,415NonstopNonstop5 hr 15 minHong Kong Express223 kg CO2e-21% emissions-21% emissions"
+        ]
+      },
+      {
+        "price": 1415.0,
+        "duration_mins": 315,
+        "stops": 0,
+        "raw_card_lines": [
+          "6:35 AM6:35 AM on Wed, Jan 13 – 10:50 AM10:50 AM on Wed, Jan 13Hong Kong Express5 hr 15 minHNDHaneda Airport–HKGHong Kong International AirportNonstop223 kg CO2e-21% emissions-21% emissionsHK$1,415DepartureWed, Jan 13223 kg CO2e-21% emissions-21% emissionsHK$1,4156:35 AMHND10:50 AMHKGHK$1,415NonstopNonstop5 hr 15 minHong Kong Express223 kg CO2e-21% emissions-21% emissions"
+        ]
+      },
+      {
+        "price": 1415.0,
+        "duration_mins": 320,
+        "stops": 0,
+        "raw_card_lines": [
+          "11:55 PM11:55 PM on Wed, Jan 13 – 4:15 AM+14:15 AM on Thu, Jan 14Hong Kong Express5 hr 20 minHNDHaneda Airport–HKGHong Kong International AirportNonstop223 kg CO2e-21% emissions-21% emissionsHK$1,415DepartureWed, Jan 13223 kg CO2e-21% emissions-21% emissionsHK$1,41511:55 PMHND4:15 AM+1HKGHK$1,415NonstopNonstop5 hr 20 minHong Kong Express223 kg CO2e-21% emissions-21% emissions"
+        ]
+      },
+      {
+        "price": 3002.0,
+        "duration_mins": 1240,
+        "stops": 1,
+        "raw_card_lines": [
+          "5:00 AM5:00 AM on Wed, Jan 13 – 12:40 AM+112:40 AM on Thu, Jan 14Trinity Airways20 hr 40 minHNDHaneda Airport–HKGHong Kong International Airport1 stop14 hr 20 min layoverLong layover14 hr 20 min PUSGimhae International Airport328 kg CO2e+15% emissions+15% emissionsHK$3,002DepartureWed, Jan 13328 kg CO2e+15% emissions+15% emissionsHK$3,0025:00 AMHND12:40 AM+1HKGHK$3,0021 stop in PUS1 stop20 hr 40 minTrinity Airways328 kg CO2e+15% emissions+15% emissions"
+        ]
+      },
+      {
+        "price": 3218.0,
+        "duration_mins": 1330,
+        "stops": 1,
+        "raw_card_lines": [
+          "3:40 PM3:40 PM on Wed, Jan 13 – 12:50 PM+112:50 PM on Thu, Jan 14China Southern22 hr 10 minHNDHaneda Airport–HKGHong Kong International Airport1 stop14 hr 25 min layoverLong layover14 hr 25 min PKXBeijing Daxing International Airport405 kg CO2e+43% emissions+43% emissionsHK$3,218DepartureWed, Jan 13405 kg CO2e+43% emissions+43% emissionsHK$3,2183:40 PMHND12:50 PM+1HKGHK$3,2181 stop in PKX1 stop22 hr 10 minChina Southern405 kg CO2e+43% emissions+43% emissions"
+        ]
+      },
+      {
+        "price": 3279.0,
+        "duration_mins": 640,
+        "stops": 1,
+        "raw_card_lines": [
+          "10:25 AM10:25 AM on Wed, Jan 13 – 8:05 PM8:05 PM on Wed, Jan 13EVA Air10 hr 40 minHNDHaneda Airport–HKGHong Kong International Airport1 stop4 hr 45 min layoverTransfer from TSA to TPEChange of airport277 kg CO2eAvg emissionsAvg emissionsHK$3,279DepartureWed, Jan 13277 kg CO2eAvg emissionsAvg emissionsHK$3,27910:25 AMHND8:05 PMHKGHK$3,2791 stop in TPE1 stop10 hr 40 minEVA Air277 kg CO2eAvg emissionsAvg emissions"
+        ]
+      },
+      {
+        "price": 3471.0,
+        "duration_mins": 675,
+        "stops": 1,
+        "raw_card_lines": [
+          "12:25 PM12:25 PM on Wed, Jan 13 – 10:40 PM10:40 PM on Wed, Jan 13Korean Air11 hr 15 minHNDHaneda Airport–HKGHong Kong International Airport1 stop4 hr 25 min layoverTransfer from GMP to ICNChange of airport315 kg CO2e+11% emissions+11% emissionsHK$3,471DepartureWed, Jan 13315 kg CO2e+11% emissions+11% emissionsHK$3,47112:25 PMHND10:40 PMHKGHK$3,4711 stop in ICN1 stop11 hr 15 minKorean Air315 kg CO2e+11% emissions+11% emissions"
+        ]
+      },
+      {
+        "price": 4961.0,
+        "duration_mins": 315,
+        "stops": 0,
+        "raw_card_lines": [
+          "10:10 AM10:10 AM on Wed, Jan 13 – 2:25 PM2:25 PM on Wed, Jan 13Cathay PacificJAL5 hr 15 minHNDHaneda Airport–HKGHong Kong International AirportNonstop233 kg CO2e-18% emissions-18% emissionsHK$4,961DepartureWed, Jan 13233 kg CO2e-18% emissions-18% emissionsHK$4,96110:10 AMHND2:25 PMHKGHK$4,961NonstopNonstop5 hr 15 minCathay PacificJAL233 kg CO2e-18% emissions-18% emissions"
+        ]
+      },
+      {
+        "price": 4961.0,
+        "duration_mins": 315,
+        "stops": 0,
+        "raw_card_lines": [
+          "4:00 PM4:00 PM on Wed, Jan 13 – 8:15 PM8:15 PM on Wed, Jan 13Cathay PacificJAL5 hr 15 minHNDHaneda Airport–HKGHong Kong International AirportNonstop287 kg CO2eAvg emissionsAvg emissionsHK$4,961DepartureWed, Jan 13287 kg CO2eAvg emissionsAvg emissionsHK$4,9614:00 PMHND8:15 PMHKGHK$4,961NonstopNonstop5 hr 15 minCathay PacificJAL287 kg CO2eAvg emissionsAvg emissions"
+        ]
+      },
+      {
+        "price": 6249.0,
+        "duration_mins": 315,
+        "stops": 0,
+        "raw_card_lines": [
+          "9:35 AM9:35 AM on Wed, Jan 13 – 1:50 PM1:50 PM on Wed, Jan 13JALCathay Pacific5 hr 15 minHNDHaneda Airport–HKGHong Kong International AirportNonstop277 kg CO2eAvg emissionsAvg emissionsHK$6,249DepartureWed, Jan 13277 kg CO2eAvg emissionsAvg emissionsHK$6,2499:35 AMHND1:50 PMHKGHK$6,249NonstopNonstop5 hr 15 minJALCathay Pacific277 kg CO2eAvg emissionsAvg emissions"
+        ]
+      },
+      {
+        "price": 8095.0,
+        "duration_mins": 300,
+        "stops": 0,
+        "raw_card_lines": [
+          "1:45 AM1:45 AM on Wed, Jan 13 – 5:45 AM5:45 AM on Wed, Jan 13ANA5 hrHNDHaneda Airport–HKGHong Kong International AirportNonstop972 kg CO2e+242% emissions+242% emissionsHK$8,095Business ClassDepartureWed, Jan 13972 kg CO2e+242% emissions+242% emissionsHK$8,0951:45 AMHND5:45 AMHKGBusiness ClassHK$8,095NonstopNonstop5 hrANA972 kg CO2e+242% emissions+242% emissions"
+        ]
+      },
+      {
+        "price": 8337.0,
+        "duration_mins": 305,
+        "stops": 0,
+        "raw_card_lines": [
+          "8:50 AM8:50 AM on Wed, Jan 13 – 12:55 PM12:55 PM on Wed, Jan 13ANA5 hr 5 minHNDHaneda Airport–HKGHong Kong International AirportNonstop1,275 kg CO2e+349% emissions+349% emissionsHK$8,337Business ClassDepartureWed, Jan 131,275 kg CO2e+349% emissions+349% emissionsHK$8,3378:50 AMHND12:55 PMHKGBusiness ClassHK$8,337NonstopNonstop5 hr 5 minANA1,275 kg CO2e+349% emissions+349% emissions"
+        ]
+      }
+    ]
   },
   {
     "meta": {
