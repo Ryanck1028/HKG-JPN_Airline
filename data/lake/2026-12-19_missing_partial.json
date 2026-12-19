@@ -1,11 +1,11 @@
 {
   "scrape_date": "2026-12-19",
   "complete": false,
-  "attempted_combos": 71,
+  "attempted_combos": 73,
   "total_combos": 320,
   "missing_outbound_count": 292,
   "missing_outbound_ratio": 0.9125,
-  "missing_inbound_count": 295,
+  "missing_inbound_count": 294,
   "missing_outbound": [
     {
       "destination": "HND",
@@ -2373,13 +2373,6 @@
       "departure_date": "2027-03-14",
       "return_date": "2027-03-18",
       "days_left": 85,
-      "trip_duration_days": 4
-    },
-    {
-      "destination": "NRT",
-      "departure_date": "2027-01-18",
-      "return_date": "2027-01-22",
-      "days_left": 30,
       "trip_duration_days": 4
     },
     {
