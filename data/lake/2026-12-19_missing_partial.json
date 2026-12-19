@@ -1,10 +1,10 @@
 {
   "scrape_date": "2026-12-19",
   "complete": false,
-  "attempted_combos": 47,
+  "attempted_combos": 50,
   "total_combos": 320,
-  "missing_outbound_count": 301,
-  "missing_outbound_ratio": 0.9406,
+  "missing_outbound_count": 300,
+  "missing_outbound_ratio": 0.9375,
   "missing_inbound_count": 300,
   "missing_outbound": [
     {
@@ -209,13 +209,6 @@
       "return_date": "2026-12-31",
       "days_left": 6,
       "trip_duration_days": 6
-    },
-    {
-      "destination": "HND",
-      "departure_date": "2027-03-19",
-      "return_date": "2027-03-23",
-      "days_left": 90,
-      "trip_duration_days": 4
     },
     {
       "destination": "CTS",
