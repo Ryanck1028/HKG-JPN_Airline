@@ -1,11 +1,11 @@
 {
   "scrape_date": "2026-12-19",
   "complete": false,
-  "attempted_combos": 32,
+  "attempted_combos": 36,
   "total_combos": 320,
-  "missing_outbound_count": 310,
-  "missing_outbound_ratio": 0.9688,
-  "missing_inbound_count": 310,
+  "missing_outbound_count": 308,
+  "missing_outbound_ratio": 0.9625,
+  "missing_inbound_count": 306,
   "missing_outbound": [
     {
       "destination": "HND",
@@ -166,20 +166,6 @@
       "departure_date": "2026-12-26",
       "return_date": "2027-01-01",
       "days_left": 7,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "HND",
-      "departure_date": "2026-12-28",
-      "return_date": "2027-01-01",
-      "days_left": 9,
-      "trip_duration_days": 4
-    },
-    {
-      "destination": "NRT",
-      "departure_date": "2027-01-01",
-      "return_date": "2027-01-07",
-      "days_left": 13,
       "trip_duration_days": 6
     },
     {
@@ -2331,34 +2317,6 @@
       "departure_date": "2027-01-02",
       "return_date": "2027-01-08",
       "days_left": 14,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "NRT",
-      "departure_date": "2026-12-26",
-      "return_date": "2027-01-01",
-      "days_left": 7,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "HND",
-      "departure_date": "2026-12-28",
-      "return_date": "2027-01-01",
-      "days_left": 9,
-      "trip_duration_days": 4
-    },
-    {
-      "destination": "NRT",
-      "departure_date": "2027-01-01",
-      "return_date": "2027-01-07",
-      "days_left": 13,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "CTS",
-      "departure_date": "2027-02-12",
-      "return_date": "2027-02-18",
-      "days_left": 55,
       "trip_duration_days": 6
     },
     {
