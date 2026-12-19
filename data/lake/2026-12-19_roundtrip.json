@@ -719,6 +719,21 @@
       "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
       "origin": "HKG",
       "destination": "FUK",
+      "departure_date": "2027-01-24",
+      "return_date": "2027-01-28",
+      "days_left": 36,
+      "trip_duration_days": 4,
+      "currency_requested": "HKD"
+    },
+    "outbound_raw": [],
+    "inbound_raw": []
+  },
+  {
+    "meta": {
+      "scrape_date": "2026-12-19",
+      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
+      "origin": "HKG",
+      "destination": "FUK",
       "departure_date": "2027-01-27",
       "return_date": "2027-01-31",
       "days_left": 39,
@@ -1806,6 +1821,130 @@
       "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
       "origin": "HKG",
       "destination": "KIX",
+      "departure_date": "2027-01-15",
+      "return_date": "2027-01-19",
+      "days_left": 27,
+      "trip_duration_days": 4,
+      "currency_requested": "HKD"
+    },
+    "outbound_raw": [
+      {
+        "price": 1144.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "Chicago",
+          "Los Angeles",
+          "Feb 20 — Feb 27",
+          "Nonstop",
+          "from HK$1,144"
+        ]
+      },
+      {
+        "price": 1800.0,
+        "duration_mins": 0,
+        "stops": 1,
+        "raw_card_lines": [
+          "Chicago",
+          "San Francisco",
+          "Feb 20 — Feb 27",
+          "1 stop",
+          "from HK$1,800"
+        ]
+      },
+      {
+        "price": 1134.0,
+        "duration_mins": 0,
+        "stops": 1,
+        "raw_card_lines": [
+          "Chicago",
+          "Las Vegas",
+          "Feb 6 — Feb 13",
+          "1 stop",
+          "from HK$1,134"
+        ]
+      },
+      {
+        "price": 337.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "DallasLas VegasJan 28 — Feb 3Nonstopfrom HK$337"
+        ]
+      },
+      {
+        "price": 856.0,
+        "duration_mins": 0,
+        "stops": 91,
+        "raw_card_lines": [
+          "DallasLos AngelesFeb 1 — Feb 91 stopfrom HK$856"
+        ]
+      },
+      {
+        "price": 298.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "DallasDenverFeb 27 — Mar 6Nonstopfrom HK$298"
+        ]
+      },
+      {
+        "price": 962.0,
+        "duration_mins": 0,
+        "stops": 31,
+        "raw_card_lines": [
+          "AtlantaLas VegasJan 28 — Feb 31 stopfrom HK$962"
+        ]
+      },
+      {
+        "price": 1479.0,
+        "duration_mins": 0,
+        "stops": 91,
+        "raw_card_lines": [
+          "AtlantaLos AngelesFeb 1 — Feb 91 stopfrom HK$1,479"
+        ]
+      },
+      {
+        "price": 298.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "AtlantaTampaJan 23 — Jan 30Nonstopfrom HK$298"
+        ]
+      },
+      {
+        "price": 298.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "Los AngelesSan FranciscoJan 23 — Jan 30Nonstopfrom HK$298"
+        ]
+      },
+      {
+        "price": 431.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "Los AngelesLas VegasJan 11 — Jan 19Nonstopfrom HK$431"
+        ]
+      },
+      {
+        "price": 3104.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "Los AngelesHonoluluFeb 28 — Mar 9Nonstopfrom HK$3,104"
+        ]
+      }
+    ],
+    "inbound_raw": []
+  },
+  {
+    "meta": {
+      "scrape_date": "2026-12-19",
+      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
+      "origin": "HKG",
+      "destination": "KIX",
       "departure_date": "2027-01-27",
       "return_date": "2027-01-31",
       "days_left": 39,
@@ -2718,6 +2857,130 @@
     },
     "outbound_raw": [],
     "inbound_raw": []
+  },
+  {
+    "meta": {
+      "scrape_date": "2026-12-19",
+      "scrape_timestamp": "2026-12-19T14:11:18.382205+08:00",
+      "origin": "HKG",
+      "destination": "NRT",
+      "departure_date": "2027-01-27",
+      "return_date": "2027-01-31",
+      "days_left": 39,
+      "trip_duration_days": 4,
+      "currency_requested": "HKD"
+    },
+    "outbound_raw": [],
+    "inbound_raw": [
+      {
+        "price": 1144.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "Chicago",
+          "Los Angeles",
+          "Feb 20 — Feb 27",
+          "Nonstop",
+          "from HK$1,144"
+        ]
+      },
+      {
+        "price": 1800.0,
+        "duration_mins": 0,
+        "stops": 1,
+        "raw_card_lines": [
+          "Chicago",
+          "San Francisco",
+          "Feb 20 — Feb 27",
+          "1 stop",
+          "from HK$1,800"
+        ]
+      },
+      {
+        "price": 1134.0,
+        "duration_mins": 0,
+        "stops": 1,
+        "raw_card_lines": [
+          "Chicago",
+          "Las Vegas",
+          "Feb 6 — Feb 13",
+          "1 stop",
+          "from HK$1,134"
+        ]
+      },
+      {
+        "price": 337.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "DallasLas VegasJan 28 — Feb 3Nonstopfrom HK$337"
+        ]
+      },
+      {
+        "price": 856.0,
+        "duration_mins": 0,
+        "stops": 91,
+        "raw_card_lines": [
+          "DallasLos AngelesFeb 1 — Feb 91 stopfrom HK$856"
+        ]
+      },
+      {
+        "price": 298.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "DallasDenverFeb 27 — Mar 6Nonstopfrom HK$298"
+        ]
+      },
+      {
+        "price": 962.0,
+        "duration_mins": 0,
+        "stops": 31,
+        "raw_card_lines": [
+          "AtlantaLas VegasJan 28 — Feb 31 stopfrom HK$962"
+        ]
+      },
+      {
+        "price": 1479.0,
+        "duration_mins": 0,
+        "stops": 91,
+        "raw_card_lines": [
+          "AtlantaLos AngelesFeb 1 — Feb 91 stopfrom HK$1,479"
+        ]
+      },
+      {
+        "price": 298.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "AtlantaTampaJan 23 — Jan 30Nonstopfrom HK$298"
+        ]
+      },
+      {
+        "price": 298.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "Los AngelesSan FranciscoJan 23 — Jan 30Nonstopfrom HK$298"
+        ]
+      },
+      {
+        "price": 431.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "Los AngelesLas VegasJan 11 — Jan 19Nonstopfrom HK$431"
+        ]
+      },
+      {
+        "price": 3104.0,
+        "duration_mins": 0,
+        "stops": 0,
+        "raw_card_lines": [
+          "Los AngelesHonoluluFeb 28 — Mar 9Nonstopfrom HK$3,104"
+        ]
+      }
+    ]
   },
   {
     "meta": {
