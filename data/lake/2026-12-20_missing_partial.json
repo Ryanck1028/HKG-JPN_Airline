@@ -1,11 +1,11 @@
 {
   "scrape_date": "2026-12-20",
   "complete": false,
-  "attempted_combos": 36,
+  "attempted_combos": 40,
   "total_combos": 320,
-  "missing_outbound_count": 295,
-  "missing_outbound_ratio": 0.9219,
-  "missing_inbound_count": 299,
+  "missing_outbound_count": 291,
+  "missing_outbound_ratio": 0.9094,
+  "missing_inbound_count": 295,
   "missing_outbound": [
     {
       "destination": "CTS",
@@ -82,34 +82,6 @@
       "departure_date": "2026-12-27",
       "return_date": "2026-12-31",
       "days_left": 7,
-      "trip_duration_days": 4
-    },
-    {
-      "destination": "FUK",
-      "departure_date": "2027-01-02",
-      "return_date": "2027-01-08",
-      "days_left": 13,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "NRT",
-      "departure_date": "2027-01-28",
-      "return_date": "2027-02-03",
-      "days_left": 39,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "NRT",
-      "departure_date": "2027-01-13",
-      "return_date": "2027-01-19",
-      "days_left": 24,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "NRT",
-      "departure_date": "2027-01-04",
-      "return_date": "2027-01-08",
-      "days_left": 15,
       "trip_duration_days": 4
     },
     {
@@ -2177,34 +2149,6 @@
       "departure_date": "2026-12-27",
       "return_date": "2026-12-31",
       "days_left": 7,
-      "trip_duration_days": 4
-    },
-    {
-      "destination": "FUK",
-      "departure_date": "2027-01-02",
-      "return_date": "2027-01-08",
-      "days_left": 13,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "NRT",
-      "departure_date": "2027-01-28",
-      "return_date": "2027-02-03",
-      "days_left": 39,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "NRT",
-      "departure_date": "2027-01-13",
-      "return_date": "2027-01-19",
-      "days_left": 24,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "NRT",
-      "departure_date": "2027-01-04",
-      "return_date": "2027-01-08",
-      "days_left": 15,
       "trip_duration_days": 4
     },
     {
