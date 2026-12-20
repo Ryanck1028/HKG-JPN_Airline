@@ -1,11 +1,11 @@
 {
   "scrape_date": "2026-12-20",
   "complete": false,
-  "attempted_combos": 86,
+  "attempted_combos": 89,
   "total_combos": 320,
-  "missing_outbound_count": 260,
-  "missing_outbound_ratio": 0.8125,
-  "missing_inbound_count": 256,
+  "missing_outbound_count": 258,
+  "missing_outbound_ratio": 0.8063,
+  "missing_inbound_count": 254,
   "missing_outbound": [
     {
       "destination": "CTS",
@@ -191,23 +191,9 @@
     },
     {
       "destination": "KIX",
-      "departure_date": "2027-01-22",
-      "return_date": "2027-01-26",
-      "days_left": 33,
-      "trip_duration_days": 4
-    },
-    {
-      "destination": "KIX",
       "departure_date": "2026-12-27",
       "return_date": "2027-01-02",
       "days_left": 7,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "KIX",
-      "departure_date": "2027-03-15",
-      "return_date": "2027-03-21",
-      "days_left": 85,
       "trip_duration_days": 6
     },
     {
@@ -1985,23 +1971,9 @@
     },
     {
       "destination": "KIX",
-      "departure_date": "2027-01-22",
-      "return_date": "2027-01-26",
-      "days_left": 33,
-      "trip_duration_days": 4
-    },
-    {
-      "destination": "KIX",
       "departure_date": "2026-12-27",
       "return_date": "2027-01-02",
       "days_left": 7,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "KIX",
-      "departure_date": "2027-03-15",
-      "return_date": "2027-03-21",
-      "days_left": 85,
       "trip_duration_days": 6
     },
     {
