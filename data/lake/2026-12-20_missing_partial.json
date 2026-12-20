@@ -1,10 +1,10 @@
 {
   "scrape_date": "2026-12-20",
   "complete": false,
-  "attempted_combos": 108,
+  "attempted_combos": 110,
   "total_combos": 320,
-  "missing_outbound_count": 251,
-  "missing_outbound_ratio": 0.7844,
+  "missing_outbound_count": 250,
+  "missing_outbound_ratio": 0.7812,
   "missing_inbound_count": 246,
   "missing_outbound": [
     {
@@ -286,13 +286,6 @@
       "return_date": "2027-02-03",
       "days_left": 39,
       "trip_duration_days": 6
-    },
-    {
-      "destination": "FUK",
-      "departure_date": "2027-03-10",
-      "return_date": "2027-03-14",
-      "days_left": 80,
-      "trip_duration_days": 4
     },
     {
       "destination": "NRT",
