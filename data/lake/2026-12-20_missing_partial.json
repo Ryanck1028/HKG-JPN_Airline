@@ -1,11 +1,11 @@
 {
   "scrape_date": "2026-12-20",
   "complete": false,
-  "attempted_combos": 23,
+  "attempted_combos": 27,
   "total_combos": 320,
-  "missing_outbound_count": 303,
-  "missing_outbound_ratio": 0.9469,
-  "missing_inbound_count": 305,
+  "missing_outbound_count": 301,
+  "missing_outbound_ratio": 0.9406,
+  "missing_inbound_count": 303,
   "missing_outbound": [
     {
       "destination": "CTS",
@@ -47,20 +47,6 @@
       "departure_date": "2027-02-13",
       "return_date": "2027-02-17",
       "days_left": 55,
-      "trip_duration_days": 4
-    },
-    {
-      "destination": "CTS",
-      "departure_date": "2026-12-28",
-      "return_date": "2027-01-03",
-      "days_left": 8,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "CTS",
-      "departure_date": "2027-01-22",
-      "return_date": "2027-01-26",
-      "days_left": 33,
       "trip_duration_days": 4
     },
     {
@@ -2188,23 +2174,9 @@
     },
     {
       "destination": "CTS",
-      "departure_date": "2026-12-28",
-      "return_date": "2027-01-03",
-      "days_left": 8,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "CTS",
       "departure_date": "2027-01-22",
       "return_date": "2027-01-26",
       "days_left": 33,
-      "trip_duration_days": 4
-    },
-    {
-      "destination": "KIX",
-      "departure_date": "2027-03-20",
-      "return_date": "2027-03-24",
-      "days_left": 90,
       "trip_duration_days": 4
     },
     {
