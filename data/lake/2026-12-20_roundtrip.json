@@ -15105,6 +15105,21 @@
       "scrape_date": "2026-12-20",
       "scrape_timestamp": "2026-12-20T16:05:59.108366+08:00",
       "origin": "HKG",
+      "destination": "FUK",
+      "departure_date": "2027-03-20",
+      "return_date": "2027-03-26",
+      "days_left": 90,
+      "trip_duration_days": 6,
+      "currency_requested": "HKD"
+    },
+    "outbound_raw": [],
+    "inbound_raw": []
+  },
+  {
+    "meta": {
+      "scrape_date": "2026-12-20",
+      "scrape_timestamp": "2026-12-20T16:05:59.108366+08:00",
+      "origin": "HKG",
       "destination": "HND",
       "departure_date": "2026-12-23",
       "return_date": "2026-12-29",
@@ -26280,6 +26295,422 @@
         "stops": 0,
         "raw_card_lines": [
           "7:05 PM7:05 PM on Fri, Jan 29 – 10:40 PM10:40 PM on Fri, Jan 29Cathay PacificJAL4 hr 35 minKIXKansai International Airport–HKGHong Kong International AirportNonstop228 kg CO2e-21% emissions-21% emissionsHK$3,674DepartureFri, Jan 29228 kg CO2e-21% emissions-21% emissionsHK$3,6747:05 PMKIX10:40 PMHKGHK$3,674NonstopNonstop4 hr 35 minCathay PacificJAL228 kg CO2e-21% emissions-21% emissions"
+        ]
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scrape_date": "2026-12-20",
+      "scrape_timestamp": "2026-12-20T16:05:59.108366+08:00",
+      "origin": "HKG",
+      "destination": "KIX",
+      "departure_date": "2027-01-25",
+      "return_date": "2027-01-31",
+      "days_left": 36,
+      "trip_duration_days": 6,
+      "currency_requested": "HKD"
+    },
+    "outbound_raw": [],
+    "inbound_raw": [
+      {
+        "price": 1601.0,
+        "duration_mins": 280,
+        "stops": 0,
+        "raw_card_lines": [
+          "9:05 PM",
+          "–",
+          "12:45 AM+1",
+          "Peach Aviation",
+          "4 hr 40 min",
+          "KIX–HKG",
+          "Nonstop",
+          "198 kg CO2e",
+          "-31% emissions",
+          "HK$1,601"
+        ]
+      },
+      {
+        "price": 1617.0,
+        "duration_mins": 290,
+        "stops": 0,
+        "raw_card_lines": [
+          "9:50 AM",
+          "–",
+          "1:40 PM",
+          "Hong Kong Airlines",
+          "4 hr 50 min",
+          "KIX–HKG",
+          "Nonstop",
+          "263 kg CO2e",
+          "-9% emissions",
+          "HK$1,617"
+        ]
+      },
+      {
+        "price": 1670.0,
+        "duration_mins": 280,
+        "stops": 0,
+        "raw_card_lines": [
+          "5:20 PM",
+          "–",
+          "9:00 PM",
+          "Hong Kong Express",
+          "4 hr 40 min",
+          "KIX–HKG",
+          "Nonstop",
+          "198 kg CO2e",
+          "-31% emissions",
+          "HK$1,670"
+        ]
+      },
+      {
+        "price": 1670.0,
+        "duration_mins": 280,
+        "stops": 0,
+        "raw_card_lines": [
+          "2:00 PM",
+          "–",
+          "5:40 PM",
+          "Hong Kong Express",
+          "4 hr 40 min",
+          "KIX–HKG",
+          "Nonstop",
+          "198 kg CO2e",
+          "-31% emissions",
+          "HK$1,670"
+        ]
+      },
+      {
+        "price": 1670.0,
+        "duration_mins": 280,
+        "stops": 0,
+        "raw_card_lines": [
+          "3:15 PM",
+          "–",
+          "6:55 PM",
+          "Hong Kong Express",
+          "4 hr 40 min",
+          "KIX–HKG",
+          "Nonstop",
+          "198 kg CO2e",
+          "-31% emissions",
+          "HK$1,670"
+        ]
+      },
+      {
+        "price": 1670.0,
+        "duration_mins": 280,
+        "stops": 0,
+        "raw_card_lines": [
+          "9:15 PM",
+          "–",
+          "12:55 AM+1",
+          "Hong Kong Express",
+          "4 hr 40 min",
+          "KIX–HKG",
+          "Nonstop",
+          "260 kg CO2e",
+          "-10% emissions",
+          "HK$1,670"
+        ]
+      },
+      {
+        "price": 1815.0,
+        "duration_mins": 280,
+        "stops": 0,
+        "raw_card_lines": [
+          "8:15 PM",
+          "–",
+          "11:55 PM",
+          "Hong Kong Express",
+          "4 hr 40 min",
+          "KIX–HKG",
+          "Nonstop",
+          "260 kg CO2e",
+          "-10% emissions",
+          "HK$1,815"
+        ]
+      },
+      {
+        "price": 1908.0,
+        "duration_mins": 275,
+        "stops": 0,
+        "raw_card_lines": [
+          "8:05 PM",
+          "–",
+          "11:40 PM",
+          "Hong Kong Airlines",
+          "4 hr 35 min",
+          "KIX–HKG",
+          "Nonstop",
+          "263 kg CO2e",
+          "-9% emissions",
+          "HK$1,908"
+        ]
+      },
+      {
+        "price": 2032.0,
+        "duration_mins": 285,
+        "stops": 0,
+        "raw_card_lines": [
+          "1:30 PM",
+          "–",
+          "5:15 PM",
+          "Greater Bay Airlines",
+          "4 hr 45 min",
+          "KIX–HKG",
+          "Nonstop",
+          "246 kg CO2e",
+          "-15% emissions",
+          "HK$2,032"
+        ]
+      },
+      {
+        "price": 2371.0,
+        "duration_mins": 295,
+        "stops": 0,
+        "raw_card_lines": [
+          "2:15 PM",
+          "–",
+          "6:10 PM",
+          "Hong Kong Airlines",
+          "4 hr 55 min",
+          "KIX–HKG",
+          "Nonstop",
+          "270 kg CO2e",
+          "-7% emissions",
+          "HK$2,371"
+        ]
+      },
+      {
+        "price": 2371.0,
+        "duration_mins": 295,
+        "stops": 0,
+        "raw_card_lines": [
+          "5:00 PM",
+          "–",
+          "8:55 PM",
+          "Hong Kong Airlines",
+          "4 hr 55 min",
+          "KIX–HKG",
+          "Nonstop",
+          "270 kg CO2e",
+          "-7% emissions",
+          "HK$2,371"
+        ]
+      },
+      {
+        "price": 3674.0,
+        "duration_mins": 275,
+        "stops": 0,
+        "raw_card_lines": [
+          "9:25 AM",
+          "–",
+          "1:00 PM",
+          "Cathay PacificJAL",
+          "4 hr 35 min",
+          "KIX–HKG",
+          "Nonstop",
+          "215 kg CO2e",
+          "-26% emissions",
+          "HK$3,674"
+        ]
+      },
+      {
+        "price": 3674.0,
+        "duration_mins": 285,
+        "stops": 0,
+        "raw_card_lines": [
+          "9:50 AM",
+          "–",
+          "1:35 PM",
+          "Cathay PacificJAL",
+          "4 hr 45 min",
+          "KIX–HKG",
+          "Nonstop",
+          "222 kg CO2e",
+          "-23% emissions",
+          "HK$3,674"
+        ]
+      },
+      {
+        "price": 3674.0,
+        "duration_mins": 265,
+        "stops": 0,
+        "raw_card_lines": [
+          "5:00 PM",
+          "–",
+          "8:25 PM",
+          "Cathay PacificJAL",
+          "4 hr 25 min",
+          "KIX–HKG",
+          "Nonstop",
+          "238 kg CO2e",
+          "-18% emissions",
+          "HK$3,674"
+        ]
+      },
+      {
+        "price": 3674.0,
+        "duration_mins": 270,
+        "stops": 0,
+        "raw_card_lines": [
+          "6:05 PM",
+          "–",
+          "9:35 PM",
+          "Cathay PacificJAL",
+          "4 hr 30 min",
+          "KIX–HKG",
+          "Nonstop",
+          "207 kg CO2e",
+          "-28% emissions",
+          "HK$3,674"
+        ]
+      },
+      {
+        "price": 3674.0,
+        "duration_mins": 275,
+        "stops": 0,
+        "raw_card_lines": [
+          "7:05 PM",
+          "–",
+          "10:40 PM",
+          "Cathay PacificJAL",
+          "4 hr 35 min",
+          "KIX–HKG",
+          "Nonstop",
+          "228 kg CO2e",
+          "-21% emissions",
+          "HK$3,674"
+        ]
+      },
+      {
+        "price": 1601.0,
+        "duration_mins": 280,
+        "stops": 0,
+        "raw_card_lines": [
+          "9:05 PM9:05 PM on Sun, Jan 31 – 12:45 AM+112:45 AM on Mon, Feb 1Peach Aviation4 hr 40 minKIXKansai International Airport–HKGHong Kong International AirportNonstop198 kg CO2e-31% emissions-31% emissionsHK$1,601DepartureSun, Jan 31198 kg CO2e-31% emissions-31% emissionsHK$1,6019:05 PMKIX12:45 AM+1HKGHK$1,601NonstopNonstop4 hr 40 minPeach Aviation198 kg CO2e-31% emissions-31% emissions"
+        ]
+      },
+      {
+        "price": 1617.0,
+        "duration_mins": 290,
+        "stops": 0,
+        "raw_card_lines": [
+          "9:50 AM9:50 AM on Sun, Jan 31 – 1:40 PM1:40 PM on Sun, Jan 31Hong Kong Airlines4 hr 50 minKIXKansai International Airport–HKGHong Kong International AirportNonstop263 kg CO2e-9% emissions-9% emissionsHK$1,617DepartureSun, Jan 31263 kg CO2e-9% emissions-9% emissionsHK$1,6179:50 AMKIX1:40 PMHKGHK$1,617NonstopNonstop4 hr 50 minHong Kong Airlines263 kg CO2e-9% emissions-9% emissions"
+        ]
+      },
+      {
+        "price": 1670.0,
+        "duration_mins": 280,
+        "stops": 0,
+        "raw_card_lines": [
+          "5:20 PM5:20 PM on Sun, Jan 31 – 9:00 PM9:00 PM on Sun, Jan 31Hong Kong Express4 hr 40 minKIXKansai International Airport–HKGHong Kong International AirportNonstop198 kg CO2e-31% emissions-31% emissionsHK$1,670DepartureSun, Jan 31198 kg CO2e-31% emissions-31% emissionsHK$1,6705:20 PMKIX9:00 PMHKGHK$1,670NonstopNonstop4 hr 40 minHong Kong Express198 kg CO2e-31% emissions-31% emissions"
+        ]
+      },
+      {
+        "price": 1670.0,
+        "duration_mins": 280,
+        "stops": 0,
+        "raw_card_lines": [
+          "2:00 PM2:00 PM on Sun, Jan 31 – 5:40 PM5:40 PM on Sun, Jan 31Hong Kong Express4 hr 40 minKIXKansai International Airport–HKGHong Kong International AirportNonstop198 kg CO2e-31% emissions-31% emissionsHK$1,670DepartureSun, Jan 31198 kg CO2e-31% emissions-31% emissionsHK$1,6702:00 PMKIX5:40 PMHKGHK$1,670NonstopNonstop4 hr 40 minHong Kong Express198 kg CO2e-31% emissions-31% emissions"
+        ]
+      },
+      {
+        "price": 1670.0,
+        "duration_mins": 280,
+        "stops": 0,
+        "raw_card_lines": [
+          "3:15 PM3:15 PM on Sun, Jan 31 – 6:55 PM6:55 PM on Sun, Jan 31Hong Kong Express4 hr 40 minKIXKansai International Airport–HKGHong Kong International AirportNonstop198 kg CO2e-31% emissions-31% emissionsHK$1,670DepartureSun, Jan 31198 kg CO2e-31% emissions-31% emissionsHK$1,6703:15 PMKIX6:55 PMHKGHK$1,670NonstopNonstop4 hr 40 minHong Kong Express198 kg CO2e-31% emissions-31% emissions"
+        ]
+      },
+      {
+        "price": 1670.0,
+        "duration_mins": 280,
+        "stops": 0,
+        "raw_card_lines": [
+          "9:15 PM9:15 PM on Sun, Jan 31 – 12:55 AM+112:55 AM on Mon, Feb 1Hong Kong Express4 hr 40 minKIXKansai International Airport–HKGHong Kong International AirportNonstop260 kg CO2e-10% emissions-10% emissionsHK$1,670DepartureSun, Jan 31260 kg CO2e-10% emissions-10% emissionsHK$1,6709:15 PMKIX12:55 AM+1HKGHK$1,670NonstopNonstop4 hr 40 minHong Kong Express260 kg CO2e-10% emissions-10% emissions"
+        ]
+      },
+      {
+        "price": 1815.0,
+        "duration_mins": 280,
+        "stops": 0,
+        "raw_card_lines": [
+          "8:15 PM8:15 PM on Sun, Jan 31 – 11:55 PM11:55 PM on Sun, Jan 31Hong Kong Express4 hr 40 minKIXKansai International Airport–HKGHong Kong International AirportNonstop260 kg CO2e-10% emissions-10% emissionsHK$1,815DepartureSun, Jan 31260 kg CO2e-10% emissions-10% emissionsHK$1,8158:15 PMKIX11:55 PMHKGHK$1,815NonstopNonstop4 hr 40 minHong Kong Express260 kg CO2e-10% emissions-10% emissions"
+        ]
+      },
+      {
+        "price": 1908.0,
+        "duration_mins": 275,
+        "stops": 0,
+        "raw_card_lines": [
+          "8:05 PM8:05 PM on Sun, Jan 31 – 11:40 PM11:40 PM on Sun, Jan 31Hong Kong Airlines4 hr 35 minKIXKansai International Airport–HKGHong Kong International AirportNonstop263 kg CO2e-9% emissions-9% emissionsHK$1,908DepartureSun, Jan 31263 kg CO2e-9% emissions-9% emissionsHK$1,9088:05 PMKIX11:40 PMHKGHK$1,908NonstopNonstop4 hr 35 minHong Kong Airlines263 kg CO2e-9% emissions-9% emissions"
+        ]
+      },
+      {
+        "price": 2032.0,
+        "duration_mins": 285,
+        "stops": 0,
+        "raw_card_lines": [
+          "1:30 PM1:30 PM on Sun, Jan 31 – 5:15 PM5:15 PM on Sun, Jan 31Greater Bay Airlines4 hr 45 minKIXKansai International Airport–HKGHong Kong International AirportNonstop246 kg CO2e-15% emissions-15% emissionsHK$2,032DepartureSun, Jan 31246 kg CO2e-15% emissions-15% emissionsHK$2,0321:30 PMKIX5:15 PMHKGHK$2,032NonstopNonstop4 hr 45 minGreater Bay Airlines246 kg CO2e-15% emissions-15% emissions"
+        ]
+      },
+      {
+        "price": 2371.0,
+        "duration_mins": 295,
+        "stops": 0,
+        "raw_card_lines": [
+          "2:15 PM2:15 PM on Sun, Jan 31 – 6:10 PM6:10 PM on Sun, Jan 31Hong Kong Airlines4 hr 55 minKIXKansai International Airport–HKGHong Kong International AirportNonstop270 kg CO2e-7% emissions-7% emissionsHK$2,371DepartureSun, Jan 31270 kg CO2e-7% emissions-7% emissionsHK$2,3712:15 PMKIX6:10 PMHKGHK$2,371NonstopNonstop4 hr 55 minHong Kong Airlines270 kg CO2e-7% emissions-7% emissions"
+        ]
+      },
+      {
+        "price": 2371.0,
+        "duration_mins": 295,
+        "stops": 0,
+        "raw_card_lines": [
+          "5:00 PM5:00 PM on Sun, Jan 31 – 8:55 PM8:55 PM on Sun, Jan 31Hong Kong Airlines4 hr 55 minKIXKansai International Airport–HKGHong Kong International AirportNonstop270 kg CO2e-7% emissions-7% emissionsHK$2,371DepartureSun, Jan 31270 kg CO2e-7% emissions-7% emissionsHK$2,3715:00 PMKIX8:55 PMHKGHK$2,371NonstopNonstop4 hr 55 minHong Kong Airlines270 kg CO2e-7% emissions-7% emissions"
+        ]
+      },
+      {
+        "price": 3674.0,
+        "duration_mins": 275,
+        "stops": 0,
+        "raw_card_lines": [
+          "9:25 AM9:25 AM on Sun, Jan 31 – 1:00 PM1:00 PM on Sun, Jan 31Cathay PacificJAL4 hr 35 minKIXKansai International Airport–HKGHong Kong International AirportNonstop215 kg CO2e-26% emissions-26% emissionsHK$3,674DepartureSun, Jan 31215 kg CO2e-26% emissions-26% emissionsHK$3,6749:25 AMKIX1:00 PMHKGHK$3,674NonstopNonstop4 hr 35 minCathay PacificJAL215 kg CO2e-26% emissions-26% emissions"
+        ]
+      },
+      {
+        "price": 3674.0,
+        "duration_mins": 285,
+        "stops": 0,
+        "raw_card_lines": [
+          "9:50 AM9:50 AM on Sun, Jan 31 – 1:35 PM1:35 PM on Sun, Jan 31Cathay PacificJAL4 hr 45 minKIXKansai International Airport–HKGHong Kong International AirportNonstop222 kg CO2e-23% emissions-23% emissionsHK$3,674DepartureSun, Jan 31222 kg CO2e-23% emissions-23% emissionsHK$3,6749:50 AMKIX1:35 PMHKGHK$3,674NonstopNonstop4 hr 45 minCathay PacificJAL222 kg CO2e-23% emissions-23% emissions"
+        ]
+      },
+      {
+        "price": 3674.0,
+        "duration_mins": 265,
+        "stops": 0,
+        "raw_card_lines": [
+          "5:00 PM5:00 PM on Sun, Jan 31 – 8:25 PM8:25 PM on Sun, Jan 31Cathay PacificJAL4 hr 25 minKIXKansai International Airport–HKGHong Kong International AirportNonstop238 kg CO2e-18% emissions-18% emissionsHK$3,674DepartureSun, Jan 31238 kg CO2e-18% emissions-18% emissionsHK$3,6745:00 PMKIX8:25 PMHKGHK$3,674NonstopNonstop4 hr 25 minCathay PacificJAL238 kg CO2e-18% emissions-18% emissions"
+        ]
+      },
+      {
+        "price": 3674.0,
+        "duration_mins": 270,
+        "stops": 0,
+        "raw_card_lines": [
+          "6:05 PM6:05 PM on Sun, Jan 31 – 9:35 PM9:35 PM on Sun, Jan 31Cathay PacificJAL4 hr 30 minKIXKansai International Airport–HKGHong Kong International AirportNonstop207 kg CO2e-28% emissions-28% emissionsHK$3,674DepartureSun, Jan 31207 kg CO2e-28% emissions-28% emissionsHK$3,6746:05 PMKIX9:35 PMHKGHK$3,674NonstopNonstop4 hr 30 minCathay PacificJAL207 kg CO2e-28% emissions-28% emissions"
+        ]
+      },
+      {
+        "price": 3674.0,
+        "duration_mins": 275,
+        "stops": 0,
+        "raw_card_lines": [
+          "7:05 PM7:05 PM on Sun, Jan 31 – 10:40 PM10:40 PM on Sun, Jan 31Cathay PacificJAL4 hr 35 minKIXKansai International Airport–HKGHong Kong International AirportNonstop228 kg CO2e-21% emissions-21% emissionsHK$3,674DepartureSun, Jan 31228 kg CO2e-21% emissions-21% emissionsHK$3,6747:05 PMKIX10:40 PMHKGHK$3,674NonstopNonstop4 hr 35 minCathay PacificJAL228 kg CO2e-21% emissions-21% emissions"
         ]
       }
     ]
@@ -38765,6 +39196,21 @@
         ]
       }
     ]
+  },
+  {
+    "meta": {
+      "scrape_date": "2026-12-20",
+      "scrape_timestamp": "2026-12-20T16:05:59.108366+08:00",
+      "origin": "HKG",
+      "destination": "NRT",
+      "departure_date": "2027-02-03",
+      "return_date": "2027-02-09",
+      "days_left": 45,
+      "trip_duration_days": 6,
+      "currency_requested": "HKD"
+    },
+    "outbound_raw": [],
+    "inbound_raw": []
   },
   {
     "meta": {
