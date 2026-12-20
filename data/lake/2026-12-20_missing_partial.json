@@ -1,11 +1,11 @@
 {
   "scrape_date": "2026-12-20",
   "complete": false,
-  "attempted_combos": 103,
+  "attempted_combos": 108,
   "total_combos": 320,
-  "missing_outbound_count": 254,
-  "missing_outbound_ratio": 0.7937,
-  "missing_inbound_count": 250,
+  "missing_outbound_count": 251,
+  "missing_outbound_ratio": 0.7844,
+  "missing_inbound_count": 246,
   "missing_outbound": [
     {
       "destination": "CTS",
@@ -271,27 +271,6 @@
       "departure_date": "2027-02-08",
       "return_date": "2027-02-12",
       "days_left": 50,
-      "trip_duration_days": 4
-    },
-    {
-      "destination": "NRT",
-      "departure_date": "2027-03-15",
-      "return_date": "2027-03-19",
-      "days_left": 85,
-      "trip_duration_days": 4
-    },
-    {
-      "destination": "HND",
-      "departure_date": "2027-02-08",
-      "return_date": "2027-02-12",
-      "days_left": 50,
-      "trip_duration_days": 4
-    },
-    {
-      "destination": "HND",
-      "departure_date": "2026-12-23",
-      "return_date": "2026-12-27",
-      "days_left": 3,
       "trip_duration_days": 4
     },
     {
@@ -2019,38 +1998,10 @@
       "trip_duration_days": 4
     },
     {
-      "destination": "FUK",
-      "departure_date": "2027-02-08",
-      "return_date": "2027-02-12",
-      "days_left": 50,
-      "trip_duration_days": 4
-    },
-    {
       "destination": "NRT",
       "departure_date": "2027-03-15",
       "return_date": "2027-03-19",
       "days_left": 85,
-      "trip_duration_days": 4
-    },
-    {
-      "destination": "HND",
-      "departure_date": "2027-02-08",
-      "return_date": "2027-02-12",
-      "days_left": 50,
-      "trip_duration_days": 4
-    },
-    {
-      "destination": "HND",
-      "departure_date": "2026-12-23",
-      "return_date": "2026-12-27",
-      "days_left": 3,
-      "trip_duration_days": 4
-    },
-    {
-      "destination": "FUK",
-      "departure_date": "2027-03-20",
-      "return_date": "2027-03-24",
-      "days_left": 90,
       "trip_duration_days": 4
     },
     {
