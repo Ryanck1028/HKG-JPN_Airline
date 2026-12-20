@@ -6,7 +6,7 @@ import random
 import subprocess
 import re
 import time
-from urllib.parse import urlencode
+import base64
 from playwright.sync_api import sync_playwright
 
 # ==============================================================================
@@ -88,7 +88,52 @@ HKT = timezone(timedelta(hours=8))
 now_hkt = datetime.now(HKT)
 scrape_date = now_hkt.strftime("%Y-%m-%d")
 
-BASE_FLIGHTS_URL = "https://google.com" + "/travel/flights"
+BASE_FLIGHTS_URL = "https://www.google.com/travel/flights/search"
+
+
+# --- Google Flights tfs URL (2026-12-20) ---
+# The old natural-language ?q=Flights+to+... URL now lands on the Google
+# Flights homepage without executing the search (verified locally: 0 cards,
+# homepage title/body). The real search URL carries the query as a
+# base64 protobuf in the `tfs` parameter. Encoded by hand here (pure
+# stdlib, no new dependency); verified byte-identical to fast-flights
+# output for HKG<->NRT round-trip and one-way queries.
+def _varint(n):
+  out = b""
+  while True:
+    b = n & 0x7F
+    n >>= 7
+    if n:
+      out += bytes([b | 0x80])
+    else:
+      return out + bytes([b])
+
+
+def _pb_field(num, payload):
+  """Length-delimited protobuf field."""
+  return _varint((num << 3) | 2) + _varint(len(payload)) + payload
+
+
+def _pb_airport(code):
+  return _pb_field(2, code.encode())
+
+
+def _pb_segment(date, frm, to):
+  return (
+      _pb_field(2, date.encode())
+      + _pb_field(13, _pb_airport(frm))
+      + _pb_field(14, _pb_airport(to))
+  )
+
+
+def flights_search_url(segments, trip_type):
+  """segments: [(date, from, to), ...]; trip_type 1=round-trip, 2=one-way."""
+  body = b"".join(_pb_field(3, _pb_segment(*seg)) for seg in segments)
+  body += _pb_field(8, b"\x01")  # 1 adult passenger
+  body += _varint((9 << 3) | 0) + _varint(1)  # seat: economy
+  body += _varint((19 << 3) | 0) + _varint(trip_type)
+  tfs = base64.urlsafe_b64encode(body).decode()
+  return f"{BASE_FLIGHTS_URL}?tfs={tfs}&hl=en&curr={CURRENCY}"
 
 
 # ==============================================================================
@@ -117,7 +162,8 @@ def scrape_google_flights_page(page, url: str, max_retries: int = MAX_RETRIES):
       撞正 Google 擋幾分鐘的窗口就全軍覆沒。
     - 向下捲動直至卡片數量不再增加，確保懶載入 (Lazy-load) 的航班卡片
       全部渲染出來（原版只碌兩次固定距離，凌晨班等較後的卡片可能未出現）。
-    - 同時支援 li.pIav2d 與通用 role='listitem' 選擇器，確保抓齊綠色最低價與一般航班。
+    - 主要用 li.pIav2d；fallback 只接受同時有 HK$ 價錢、出發/到達時間
+      同飛行時長嘅 listitem，避免首頁「熱門目的地」卡被當成航班結果。
     """
   for attempt in range(1, max_retries + 1):
     try:
@@ -152,14 +198,21 @@ def scrape_google_flights_page(page, url: str, max_retries: int = MAX_RETRIES):
           stable_rounds = 0
         prev_count = count
 
-      # 優先抓取 li.pIav2d，若無則退回抓取包含 HK$ 的列表項目
+      # 優先抓取 li.pIav2d。Fallback 必須同時有價錢、時間同飛行時長：
+      # 2026-12-20 實測舊 fallback 會喺首頁撈到「熱門目的地」卡
+      # （例如 Hong Kong | Singapore | Nonstop | from HK$2,101），
+      # 嗰啲冇時間/時長，唔可以當航班結果落地。
       cards = page.locator("li.pIav2d").all()
       if not cards:
-        cards = [
-            c
-            for c in page.locator("div[role='listitem'], li").all()
-            if "HK$" in c.inner_text()
-        ]
+        cards = []
+        for c in page.locator("div[role='listitem'], li").all():
+          text = c.inner_text()
+          if (
+              "HK$" in text
+              and re.search(r"\d{1,2}:\d{2}\s?[AP]M", text)
+              and re.search(r"\d+\s?hr", text)
+          ):
+            cards.append(c)
 
       flights_data = []
       for card in cards:
@@ -260,15 +313,10 @@ def scrape_combo(page, dest, days, duration, inbound_cache, inbound_empty):
   error = None
   try:
     # 1. 去程來回查詢
-    out_params = urlencode({
-        "q": (
-            f"Flights to {dest} from {ORIGIN} on {dep_date_str} through"
-            f" {ret_date_str}"
-        ),
-        "curr": CURRENCY,
-        "hl": "en",
-    })
-    out_url = f"{BASE_FLIGHTS_URL}?{out_params}"
+    out_url = flights_search_url(
+        [(dep_date_str, ORIGIN, dest), (ret_date_str, dest, ORIGIN)],
+        trip_type=1,
+    )
     out_flights = scrape_google_flights_page(page, out_url)
 
     time.sleep(random.uniform(*INTER_QUERY_SLEEP))
@@ -282,12 +330,9 @@ def scrape_combo(page, dest, days, duration, inbound_cache, inbound_empty):
       in_flights = []
       cache_tag = "(空結果快取命中)"
     else:
-      in_params = urlencode({
-          "q": f"Flights to {ORIGIN} from {dest} on {ret_date_str} oneway",
-          "curr": CURRENCY,
-          "hl": "en",
-      })
-      in_url = f"{BASE_FLIGHTS_URL}?{in_params}"
+      in_url = flights_search_url(
+          [(ret_date_str, dest, ORIGIN)], trip_type=2
+      )
       in_flights = scrape_google_flights_page(page, in_url)
       if len(in_flights) > 0:
         inbound_cache[cache_key] = in_flights
@@ -469,8 +514,14 @@ inbound_cache = {}
 inbound_empty = set()
 
 with sync_playwright() as p:
+  # channel="chromium" 用完整版 Chromium 嘅新 headless 模式，唔用預設
+  # headless shell：2026-12-20 本地實測 Google 認得出 headless shell，
+  # 只俾返首頁（0 卡）；channel="chromium" headless 同 headed 一樣
+  # 正常出結果（44 卡，約 22 秒完成一個組合）。
   browser = p.chromium.launch(
-      headless=True, args=["--disable-blink-features=AutomationControlled"]
+      channel="chromium",
+      headless=True,
+      args=["--disable-blink-features=AutomationControlled"],
   )
   context = browser.new_context(
       locale="en-US",
