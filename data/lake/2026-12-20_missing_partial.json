@@ -1,11 +1,11 @@
 {
   "scrape_date": "2026-12-20",
   "complete": false,
-  "attempted_combos": 2,
+  "attempted_combos": 7,
   "total_combos": 320,
-  "missing_outbound_count": 319,
-  "missing_outbound_ratio": 0.9969,
-  "missing_inbound_count": 320,
+  "missing_outbound_count": 315,
+  "missing_outbound_ratio": 0.9844,
+  "missing_inbound_count": 316,
   "missing_outbound": [
     {
       "destination": "CTS",
@@ -15,38 +15,10 @@
       "trip_duration_days": 6
     },
     {
-      "destination": "HND",
-      "departure_date": "2027-02-08",
-      "return_date": "2027-02-14",
-      "days_left": 50,
-      "trip_duration_days": 6
-    },
-    {
       "destination": "FUK",
       "departure_date": "2027-01-31",
       "return_date": "2027-02-06",
       "days_left": 42,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "FUK",
-      "departure_date": "2026-12-30",
-      "return_date": "2027-01-05",
-      "days_left": 10,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "CTS",
-      "departure_date": "2027-01-16",
-      "return_date": "2027-01-22",
-      "days_left": 27,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "CTS",
-      "departure_date": "2027-03-05",
-      "return_date": "2027-03-11",
-      "days_left": 75,
       "trip_duration_days": 6
     },
     {
@@ -2257,38 +2229,10 @@
       "trip_duration_days": 6
     },
     {
-      "destination": "HND",
-      "departure_date": "2027-02-08",
-      "return_date": "2027-02-14",
-      "days_left": 50,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "FUK",
-      "departure_date": "2027-01-31",
-      "return_date": "2027-02-06",
-      "days_left": 42,
-      "trip_duration_days": 6
-    },
-    {
       "destination": "FUK",
       "departure_date": "2026-12-30",
       "return_date": "2027-01-05",
       "days_left": 10,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "CTS",
-      "departure_date": "2027-01-16",
-      "return_date": "2027-01-22",
-      "days_left": 27,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "CTS",
-      "departure_date": "2027-03-05",
-      "return_date": "2027-03-11",
-      "days_left": 75,
       "trip_duration_days": 6
     },
     {
