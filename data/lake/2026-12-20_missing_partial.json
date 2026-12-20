@@ -1,11 +1,11 @@
 {
   "scrape_date": "2026-12-20",
   "complete": false,
-  "attempted_combos": 14,
+  "attempted_combos": 20,
   "total_combos": 320,
-  "missing_outbound_count": 309,
-  "missing_outbound_ratio": 0.9656,
-  "missing_inbound_count": 310,
+  "missing_outbound_count": 304,
+  "missing_outbound_ratio": 0.95,
+  "missing_inbound_count": 306,
   "missing_outbound": [
     {
       "destination": "CTS",
@@ -30,45 +30,10 @@
     },
     {
       "destination": "FUK",
-      "departure_date": "2027-03-05",
-      "return_date": "2027-03-11",
-      "days_left": 75,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "CTS",
-      "departure_date": "2027-01-04",
-      "return_date": "2027-01-08",
-      "days_left": 15,
-      "trip_duration_days": 4
-    },
-    {
-      "destination": "HND",
-      "departure_date": "2027-01-01",
-      "return_date": "2027-01-07",
-      "days_left": 12,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "NRT",
-      "departure_date": "2027-01-16",
-      "return_date": "2027-01-22",
-      "days_left": 27,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "FUK",
       "departure_date": "2027-02-08",
       "return_date": "2027-02-14",
       "days_left": 50,
       "trip_duration_days": 6
-    },
-    {
-      "destination": "NRT",
-      "departure_date": "2027-02-23",
-      "return_date": "2027-02-27",
-      "days_left": 65,
-      "trip_duration_days": 4
     },
     {
       "destination": "KIX",
@@ -2199,34 +2164,6 @@
       "return_date": "2027-01-02",
       "days_left": 9,
       "trip_duration_days": 4
-    },
-    {
-      "destination": "FUK",
-      "departure_date": "2027-03-05",
-      "return_date": "2027-03-11",
-      "days_left": 75,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "CTS",
-      "departure_date": "2027-01-04",
-      "return_date": "2027-01-08",
-      "days_left": 15,
-      "trip_duration_days": 4
-    },
-    {
-      "destination": "HND",
-      "departure_date": "2027-01-01",
-      "return_date": "2027-01-07",
-      "days_left": 12,
-      "trip_duration_days": 6
-    },
-    {
-      "destination": "NRT",
-      "departure_date": "2027-01-16",
-      "return_date": "2027-01-22",
-      "days_left": 27,
-      "trip_duration_days": 6
     },
     {
       "destination": "FUK",
