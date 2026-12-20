@@ -1,11 +1,11 @@
 {
   "scrape_date": "2026-12-20",
   "complete": false,
-  "attempted_combos": 83,
+  "attempted_combos": 86,
   "total_combos": 320,
-  "missing_outbound_count": 261,
-  "missing_outbound_ratio": 0.8156,
-  "missing_inbound_count": 257,
+  "missing_outbound_count": 260,
+  "missing_outbound_ratio": 0.8125,
+  "missing_inbound_count": 256,
   "missing_outbound": [
     {
       "destination": "CTS",
@@ -174,13 +174,6 @@
       "return_date": "2027-01-29",
       "days_left": 36,
       "trip_duration_days": 4
-    },
-    {
-      "destination": "HND",
-      "departure_date": "2027-03-10",
-      "return_date": "2027-03-16",
-      "days_left": 80,
-      "trip_duration_days": 6
     },
     {
       "destination": "CTS",
@@ -1982,13 +1975,6 @@
       "return_date": "2027-03-16",
       "days_left": 80,
       "trip_duration_days": 6
-    },
-    {
-      "destination": "CTS",
-      "departure_date": "2027-02-08",
-      "return_date": "2027-02-12",
-      "days_left": 50,
-      "trip_duration_days": 4
     },
     {
       "destination": "KIX",
